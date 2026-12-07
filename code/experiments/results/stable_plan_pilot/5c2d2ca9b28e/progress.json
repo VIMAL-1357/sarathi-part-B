@@ -1,0 +1,272 @@
+[
+  {
+    "stage": "train",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s22\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "train",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s11\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "train",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s33\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\001_message_maxp_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\000_maxp_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\002_finetuned_s11_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\003_finetuned_s22_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\004_finetuned_s33_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\005_maxp_s4107_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\006_message_maxp_s4107_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\007_finetuned_s11_s4107_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\008_finetuned_s22_s4107_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\009_finetuned_s33_s4107_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\010_maxp_s4107_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\011_message_maxp_s4107_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\012_finetuned_s11_s4107_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\015_maxp_s4108_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\016_message_maxp_s4108_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\013_finetuned_s22_s4107_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\014_finetuned_s33_s4107_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\017_finetuned_s11_s4108_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\018_finetuned_s22_s4108_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\019_finetuned_s33_s4108_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\020_maxp_s4108_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\021_message_maxp_s4108_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\022_finetuned_s11_s4108_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\023_finetuned_s22_s4108_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\024_finetuned_s33_s4108_d4\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\025_maxp_s4108_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\026_message_maxp_s4108_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\027_finetuned_s11_s4108_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\030_ambulance_wind_tunnel_frozen_s11_False_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\031_ambulance_wind_tunnel_frozen_s11_True_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\028_finetuned_s22_s4108_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\032_ambulance_wind_tunnel_finetuned_s11_False_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\033_ambulance_wind_tunnel_finetuned_s11_True_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\029_finetuned_s33_s4108_d8\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\034_ambulance_doddanekundi_frozen_s11_False_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\035_ambulance_doddanekundi_frozen_s11_True_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\036_ambulance_doddanekundi_finetuned_s11_False_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\037_ambulance_doddanekundi_finetuned_s11_True_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\038_ambulance_yamlur_frozen_s11_False_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\039_ambulance_yamlur_frozen_s11_True_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\040_ambulance_yamlur_finetuned_s11_False_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  },
+  {
+    "stage": "evaluate",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\041_ambulance_yamlur_finetuned_s11_True_s4107_d1\\spec.json",
+    "return_code": 0,
+    "passed": true
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "old_airport_road": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\old_airport_road\\corridor.net.xml",
+    "network_sha256": "c129325543cc8b8a6a1417758c7ff64606810a6001cb04dff7c4655cf03d9af7",
+    "ratio_threshold": 1.5,
+    "flagged_connections": 0,
+    "transitions": [],
+    "interpretation": "Screening flags only; source tags and physical measurements are required before correction."
+  },
+  "trinity": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\trinity\\corridor.net.xml",
+    "network_sha256": "df2d0e1b3a8a2dc05c4a9b5c6898d5a6ff9a79329d272a38198f4f726ffa9ea8",
+    "ratio_threshold": 1.5,
+    "flagged_connections": 6,
+    "transitions": [
+      {
+        "from_lane": "124316968#2-AddedOffRampEdge_0",
+        "to_lane": "146588537_0",
+        "from_width_m": 7.5,
+        "to_width_m": 3.2,
+        "ratio": 2.3438,
+        "narrowing": true,
+        "junction": "251146209",
+        "traffic_light": null,
+        "via": ":251146209_0_0"
+      },
+      {
+        "from_lane": "464465170#2_0",
+        "to_lane": "638531681#0_0",
+        "from_width_m": 3.2,
+        "to_width_m": 7.5,
+        "ratio": 2.3438,
+        "narrowing": false,
+        "junction": "cluster_1434179298_1592757557",
+        "traffic_light": "GS_cluster_1434179298_1592757557",
+        "via": ":cluster_1434179298_1592757557_0_0"
+      },
+      {
+        "from_lane": "464465170#2_1",
+        "to_lane": "638531681#0_1",
+        "from_width_m": 3.2,
+        "to_width_m": 7.5,
+        "ratio": 2.3438,
+        "narrowing": false,
+        "junction": "cluster_1434179298_1592757557",
+        "traffic_light": "GS_cluster_1434179298_1592757557",
+        "via": ":cluster_1434179298_1592757557_0_1"
+      },
+      {
+        "from_lane": "638531674_0",
+        "to_lane": "1113090753#0_0",
+        "from_width_m": 7.5,
+        "to_width_m": 3.2,
+        "ratio": 2.3438,
+        "narrowing": true,
+        "junction": "1434179296",
+        "traffic_light": null,
+        "via": ":1434179296_2_0"
+      },
+      {
+        "from_lane": "638531674_1",
+        "to_lane": "1113090753#0_1",
+        "from_width_m": 7.5,
+        "to_width_m": 3.2,
+        "ratio": 2.3438,
+        "narrowing": true,
+        "junction": "1434179296",
+        "traffic_light": null,
+        "via": ":1434179296_2_1"
+      },
+      {
+        "from_lane": "638531683_0",
+        "to_lane": "638531677_0",
+        "from_width_m": 7.5,
+        "to_width_m": 3.2,
+        "ratio": 2.3438,
+        "narrowing": true,
+        "junction": "cluster_1434179298_1592757557",
+        "traffic_light": "GS_cluster_1434179298_1592757557",
+        "via": ":cluster_1434179298_1592757557_3_0"
+      }
+    ],
+    "interpretation": "Screening flags only; source tags and physical measurements are required before correction."
+  },
+  "domlur": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\domlur\\corridor.net.xml",
+    "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+    "ratio_threshold": 1.5,
+    "flagged_connections": 3,
+    "transitions": [
+      {
+        "from_lane": "1199674749#0_0",
+        "to_lane": "1202767853_0",
+        "from_width_m": 7.5,
+        "to_width_m": 3.2,
+        "ratio": 2.3438,
+        "narrowing": true,
+        "junction": "cluster_11337846009_11337846011",
+        "traffic_light": "GS_cluster_11337846009_11337846011",
+        "via": ":cluster_11337846009_11337846011_3_0"
+      },
+      {
+        "from_lane": "1199674749#0_1",
+        "to_lane": "-1148450815#1_0",
+        "from_width_m": 7.5,
+        "to_width_m": 3.2,
+        "ratio": 2.3438,
+        "narrowing": true,
+        "junction": "cluster_11337846009_11337846011",
+        "traffic_light": "GS_cluster_11337846009_11337846011",
+        "via": ":cluster_11337846009_11337846011_5_0"
+      },
+      {
+        "from_lane": "1199674749#0_1",
+        "to_lane": "1202767853_1",
+        "from_width_m": 7.5,
+        "to_width_m": 3.2,
+        "ratio": 2.3438,
+        "narrowing": true,
+        "junction": "cluster_11337846009_11337846011",
+        "traffic_light": "GS_cluster_11337846009_11337846011",
+        "via": ":cluster_11337846009_11337846011_3_1"
+      }
+    ],
+    "interpretation": "Screening flags only; source tags and physical measurements are required before correction."
+  },
+  "silk_board": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\silk_board\\corridor.net.xml",
+    "network_sha256": "b3a07cba7c69ee3569a61d9e5fd6962c184375618119b69f5b7b4330e339c9ab",
+    "ratio_threshold": 1.5,
+    "flagged_connections": 0,
+    "transitions": [],
+    "interpretation": "Screening flags only; source tags and physical measurements are required before correction."
+  }
+}

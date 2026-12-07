@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "seed": 22,
+  "requested_steps": 1024,
+  "actual_steps": 1024,
+  "visits": {
+    "13392231547": 3,
+    "GS_cluster_11155831177_11228965364_11228965365_11228965373": 3,
+    "cluster_4703745979_6884057005": 3,
+    "GS_cluster_1454651919_3776848084": 2,
+    "GS_cluster_10034231484_10034231485_10034231486_10034231487": 2,
+    "GS_cluster_12134224862_12134224863_3806514512_3806514513": 2,
+    "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": 2
+  },
+  "training_diagnostics": {
+    "decisions": 1024,
+    "actionable_starts": 6,
+    "rule_disagreements": 161,
+    "rule_comparisons": 7168
+  },
+  "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s22\\finetuned.zip",
+  "checkpoint_sha256": "c1e57f915a2bde979a354a95ede350e72696a78ebc3b5b0f2152c8cdb75b6e82",
+  "limit": "Short Old Airport Road-only fine-tuning pilot from prior multi-area policies; not convergence or a balanced multi-area retraining claim"
+}

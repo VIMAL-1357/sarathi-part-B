@@ -1,0 +1,13 @@
+{
+  "id": "002_smoke_trinity",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4001,
+  "controller": "ppo",
+  "category": "smoke",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\ea1b4098a673\\routes\\trinity_d1_s4001_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\ea1b4098a673\\models\\s33.zip"
+}

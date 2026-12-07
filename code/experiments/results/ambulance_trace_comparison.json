@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ambulance_reverse_s203_d03\\ambulance_trace_ab5da07b4fa6.json",
+      "routes_sha256": "6bbd9d87bfda05ace6907d9ca62a550faa4ddb62f8c94a91f761fee1a0f637cd",
+      "seed": 203,
+      "horizon_s": 260,
+      "classic_lanes": false,
+      "collisions": 1,
+      "teleports": 0,
+      "events": [
+        {
+          "time_s": 239.0,
+          "lane": "J3_J2_1",
+          "collider": "f6_main_ew_auto_h8.1",
+          "victim": "ambulance_probe",
+          "same_lane_axis_lateral_clearance_m": -0.0009999999999994458,
+          "note": "Axis projection only; vehicle yaw and longitudinal overlap are not evaluated"
+        }
+      ]
+    },
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ambulance_reverse_s203_d03\\ambulance_trace_f7cf4c471526.json",
+      "routes_sha256": "6bbd9d87bfda05ace6907d9ca62a550faa4ddb62f8c94a91f761fee1a0f637cd",
+      "seed": 203,
+      "horizon_s": 260,
+      "classic_lanes": true,
+      "collisions": 0,
+      "teleports": 0,
+      "events": []
+    }
+  ],
+  "limitation": "Truncated single-seed driving-model sensitivity, not a calibrated correction or safety validation"
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-06T20:54:35.095696+05:30 by Eclipse SUMO libsumo 1.29.0
+<libsumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="E:\final yr project\zorvik-plume-7q\code\scenarios\domlur\corridor.net.xml"/>
+        <route-files value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\ea1b4098a673\routes\domlur_d0_s4001_c300_normal.xml"/>
+        <additional-files value="E:\final yr project\zorvik-plume-7q\code\scenarios\domlur\vtypes.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\ea1b4098a673\000_zero_domlur\trips_0.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+    </output>
+
+    <time>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <lateral-resolution value="0.4"/>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <collision.mingap-factor value="0"/>
+        <time-to-teleport value="600"/>
+    </processing>
+
+    <report>
+        <no-warnings value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="4001"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+    </gui_only>
+
+</libsumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+</tripinfos>

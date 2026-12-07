@@ -1,0 +1,1424 @@
+{
+  "ranking": [
+    {
+      "node": "cluster_10034231484_10034231485_10034231486_10034231487",
+      "type": "traffic_light",
+      "distinct_records": 17,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 521.0,
+          "collider": "h8_148",
+          "victim": "h8_732",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+        },
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 291.0,
+          "collider": "h8_60",
+          "victim": "h8_49",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 402.0,
+          "collider": "h8_1514",
+          "victim": "h8_1400",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 503.0,
+          "collider": "h8_342",
+          "victim": "h8_327",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 362.0,
+          "collider": "h8_730",
+          "victim": "h8_887",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_1_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 343.0,
+          "collider": "h8_91",
+          "victim": "h8_424",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 873.0,
+          "collider": "h8_340",
+          "victim": "h8_985",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 830.0,
+          "collider": "h8_759",
+          "victim": "h8_162",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 793.0,
+          "collider": "h8_143",
+          "victim": "h8_503",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 698.0,
+          "collider": "h8_791",
+          "victim": "h8_685",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 703.0,
+          "collider": "h8_969",
+          "victim": "h8_1494",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 653.0,
+          "collider": "h8_300",
+          "victim": "h8_408",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 540.0,
+          "collider": "h8_1807",
+          "victim": "h8_1522",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 498.0,
+          "collider": "h8_1561",
+          "victim": "h8_1527",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 462.0,
+          "collider": "h8_433",
+          "victim": "h8_539",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 476.0,
+          "collider": "h8_247",
+          "victim": "h8_433",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 466.0,
+          "collider": "h8_184",
+          "victim": "h8_433",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+        }
+      ]
+    },
+    {
+      "node": "cluster_253180008_298830842",
+      "type": "priority",
+      "distinct_records": 7,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 194.0,
+          "collider": "h8_18",
+          "victim": "h8_194",
+          "lane": ":cluster_253180008_298830842_2_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 837.0,
+          "collider": "h8_412",
+          "victim": "h8_855",
+          "lane": ":cluster_253180008_298830842_2_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 531.0,
+          "collider": "h8_744",
+          "victim": "h8_733",
+          "lane": ":cluster_253180008_298830842_3_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 636.0,
+          "collider": "h8_1475",
+          "victim": "h8_320",
+          "lane": ":cluster_253180008_298830842_0_1"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 629.0,
+          "collider": "h8_320",
+          "victim": "h8_1475",
+          "lane": ":cluster_253180008_298830842_2_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 625.0,
+          "collider": "h8_260",
+          "victim": "h8_439",
+          "lane": ":cluster_253180008_298830842_2_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 360.0,
+          "collider": "h8_782",
+          "victim": "h8_497",
+          "lane": ":cluster_253180008_298830842_0_1"
+        }
+      ]
+    },
+    {
+      "node": "cluster_13392488509_347261831",
+      "type": "priority",
+      "distinct_records": 6,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 199.0,
+          "collider": "h8_577",
+          "victim": "h8_460",
+          "lane": ":cluster_13392488509_347261831_7_0"
+        },
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 197.0,
+          "collider": "h8_631",
+          "victim": "h8_323",
+          "lane": ":cluster_13392488509_347261831_9_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 742.0,
+          "collider": "h8_875",
+          "victim": "h8_354",
+          "lane": ":cluster_13392488509_347261831_2_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 210.0,
+          "collider": "h8_618",
+          "victim": "h8_497",
+          "lane": ":cluster_13392488509_347261831_9_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 246.0,
+          "collider": "h8_259",
+          "victim": "h8_795",
+          "lane": ":cluster_13392488509_347261831_4_1"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 190.0,
+          "collider": "h8_51",
+          "victim": "h8_632",
+          "lane": ":cluster_13392488509_347261831_4_0"
+        }
+      ]
+    },
+    {
+      "node": "4558992269",
+      "type": "priority",
+      "distinct_records": 6,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 461.0,
+          "collider": "h8_685",
+          "victim": "h8_1277",
+          "lane": ":4558992269_3_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 106.0,
+          "collider": "h8_11",
+          "victim": "h8_468",
+          "lane": ":4558992269_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 405.0,
+          "collider": "h8_737",
+          "victim": "h8_497",
+          "lane": ":4558992269_3_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 382.0,
+          "collider": "h8_293",
+          "victim": "h8_737",
+          "lane": ":4558992269_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 223.0,
+          "collider": "h8_201",
+          "victim": "h8_737",
+          "lane": ":4558992269_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 223.0,
+          "collider": "h8_201",
+          "victim": "h8_980",
+          "lane": ":4558992269_0_0"
+        }
+      ]
+    },
+    {
+      "node": "10588579709",
+      "type": "priority",
+      "distinct_records": 5,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 758.0,
+          "collider": "h8_217",
+          "victim": "h8_426",
+          "lane": ":10588579709_2_0"
+        },
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 378.0,
+          "collider": "h8_105",
+          "victim": "h8_55",
+          "lane": ":10588579709_2_0"
+        },
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 318.0,
+          "collider": "h8_409",
+          "victim": "h8_584",
+          "lane": ":10588579709_0_1"
+        },
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 282.0,
+          "collider": "h8_375",
+          "victim": "h8_826",
+          "lane": ":10588579709_0_1"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 573.0,
+          "collider": "h8_944",
+          "victim": "h8_259",
+          "lane": ":10588579709_0_1"
+        }
+      ]
+    },
+    {
+      "node": "10588574300",
+      "type": "priority",
+      "distinct_records": 5,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 740.0,
+          "collider": "h8_938",
+          "victim": "h8_609",
+          "lane": ":10588574300_2_1"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 886.0,
+          "collider": "h8_359",
+          "victim": "h8_1239",
+          "lane": ":10588574300_0_1"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 803.0,
+          "collider": "h8_398",
+          "victim": "h8_1080",
+          "lane": ":10588574300_0_1"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 529.0,
+          "collider": "h8_749",
+          "victim": "h8_201",
+          "lane": ":10588574300_2_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 167.0,
+          "collider": "h8_288",
+          "victim": "h8_55",
+          "lane": ":10588574300_0_1"
+        }
+      ]
+    },
+    {
+      "node": "cluster_4703745979_6884057005",
+      "type": "traffic_light",
+      "distinct_records": 5,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 315.0,
+          "collider": "h8_301",
+          "victim": "h8_453",
+          "lane": ":cluster_4703745979_6884057005_3_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 668.0,
+          "collider": "h8_259",
+          "victim": "h8_613",
+          "lane": ":cluster_4703745979_6884057005_6_1"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 827.0,
+          "collider": "h8_886",
+          "victim": "h8_419",
+          "lane": ":cluster_4703745979_6884057005_8_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 324.0,
+          "collider": "h8_237",
+          "victim": "h8_619",
+          "lane": ":cluster_4703745979_6884057005_3_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 282.0,
+          "collider": "h8_416",
+          "victim": "h8_29",
+          "lane": ":cluster_4703745979_6884057005_5_0"
+        }
+      ]
+    },
+    {
+      "node": "1169047169",
+      "type": "priority",
+      "distinct_records": 5,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 180.0,
+          "collider": "h8_495",
+          "victim": "h8_478",
+          "lane": ":1169047169_0_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 698.0,
+          "collider": "h8_9",
+          "victim": "h8_1235",
+          "lane": ":1169047169_6_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 136.0,
+          "collider": "h8_527",
+          "victim": "h8_539",
+          "lane": ":1169047169_0_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 70.0,
+          "collider": "h8_141",
+          "victim": "h8_173",
+          "lane": ":1169047169_1_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 239.0,
+          "collider": "h8_599",
+          "victim": "h8_122",
+          "lane": ":1169047169_1_0"
+        }
+      ]
+    },
+    {
+      "node": "13392488511",
+      "type": "priority",
+      "distinct_records": 5,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 236.0,
+          "collider": "h8_289",
+          "victim": "h8_535",
+          "lane": ":13392488511_2_1"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 148.0,
+          "collider": "h8_530",
+          "victim": "h8_535",
+          "lane": ":13392488511_2_1"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 145.0,
+          "collider": "h8_419",
+          "victim": "h8_535",
+          "lane": ":13392488511_2_1"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 137.0,
+          "collider": "h8_153",
+          "victim": "h8_535",
+          "lane": ":13392488511_2_1"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 210.0,
+          "collider": "h8_618",
+          "victim": "h8_495",
+          "lane": ":13392488511_1_0"
+        }
+      ]
+    },
+    {
+      "node": "cluster_12134224862_12134224863_3806514512_3806514513",
+      "type": "traffic_light",
+      "distinct_records": 4,
+      "nominal_records": 1,
+      "cohorts": [
+        [
+          4102,
+          1
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4102,
+          "load": 1,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\001_s4102_d1\\spec.json",
+          "time_s": 384.0,
+          "collider": "h8_203",
+          "victim": "h8_116",
+          "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 543.0,
+          "collider": "h8_1289",
+          "victim": "h8_947",
+          "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 455.0,
+          "collider": "h8_721",
+          "victim": "h8_429",
+          "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 294.0,
+          "collider": "h8_307",
+          "victim": "h8_64",
+          "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+        }
+      ]
+    },
+    {
+      "node": "11337845996",
+      "type": "priority",
+      "distinct_records": 4,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 734.0,
+          "collider": "h8_331",
+          "victim": "h8_375",
+          "lane": ":11337845996_0_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 301.0,
+          "collider": "h8_212",
+          "victim": "h8_375",
+          "lane": ":11337845996_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 767.0,
+          "collider": "h8_240",
+          "victim": "h8_55",
+          "lane": ":11337845996_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 261.0,
+          "collider": "h8_1027",
+          "victim": "h8_500",
+          "lane": ":11337845996_3_0"
+        }
+      ]
+    },
+    {
+      "node": "256093160",
+      "type": "priority",
+      "distinct_records": 3,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          4
+        ],
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 535.0,
+          "collider": "h8_275",
+          "victim": "h8_315",
+          "lane": ":256093160_6_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 668.0,
+          "collider": "h8_90",
+          "victim": "h8_22",
+          "lane": ":256093160_6_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 747.0,
+          "collider": "h8_121",
+          "victim": "h8_1756",
+          "lane": ":256093160_4_0"
+        }
+      ]
+    },
+    {
+      "node": "11399572672",
+      "type": "priority",
+      "distinct_records": 3,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 216.0,
+          "collider": "h8_543",
+          "victim": "h8_584",
+          "lane": ":11399572672_2_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 144.0,
+          "collider": "h8_246",
+          "victim": "h8_179",
+          "lane": ":11399572672_0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 212.0,
+          "collider": "h8_347",
+          "victim": "h8_469",
+          "lane": ":11399572672_2_0"
+        }
+      ]
+    },
+    {
+      "node": "cluster_2130361900_343334152",
+      "type": "priority",
+      "distinct_records": 3,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 845.0,
+          "collider": "h8_539",
+          "victim": "h8_244",
+          "lane": ":cluster_2130361900_343334152_5_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 451.0,
+          "collider": "h8_172",
+          "victim": "h8_170",
+          "lane": ":cluster_2130361900_343334152_6_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 263.0,
+          "collider": "h8_275",
+          "victim": "h8_986",
+          "lane": ":cluster_2130361900_343334152_5_0"
+        }
+      ]
+    },
+    {
+      "node": "4017395228",
+      "type": "priority",
+      "distinct_records": 3,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 284.0,
+          "collider": "h8_741",
+          "victim": "h8_1308",
+          "lane": ":4017395228_0_1"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 282.0,
+          "collider": "h8_329",
+          "victim": "h8_1308",
+          "lane": ":4017395228_0_1"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 279.0,
+          "collider": "h8_334",
+          "victim": "h8_1308",
+          "lane": ":4017395228_0_1"
+        }
+      ]
+    },
+    {
+      "node": "1259593805#6_1",
+      "type": "ordinary_edge",
+      "distinct_records": 2,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ],
+        [
+          4106,
+          4
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 769.0,
+          "collider": "h8_1295",
+          "victim": "h8_1408",
+          "lane": "1259593805#6_1"
+        },
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 242.0,
+          "collider": "h8_190",
+          "victim": "h8_247",
+          "lane": "1259593805#6_1"
+        }
+      ]
+    },
+    {
+      "node": "11337845995",
+      "type": "priority",
+      "distinct_records": 2,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 95.0,
+          "collider": "h8_50",
+          "victim": "h8_535",
+          "lane": ":11337845995_5_0"
+        },
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 95.0,
+          "collider": "h8_280",
+          "victim": "h8_535",
+          "lane": ":11337845995_5_0"
+        }
+      ]
+    },
+    {
+      "node": "1259593804#0_0",
+      "type": "ordinary_edge",
+      "distinct_records": 2,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 635.0,
+          "collider": "h8_314",
+          "victim": "h8_339",
+          "lane": "1259593804#0_0"
+        },
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 634.0,
+          "collider": "h8_339",
+          "victim": "h8_966",
+          "lane": "1259593804#0_0"
+        }
+      ]
+    },
+    {
+      "node": "1497089834#0_0",
+      "type": "ordinary_edge",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 802.0,
+          "collider": "h8_644",
+          "victim": "h8_1245",
+          "lane": "1497089834#0_0"
+        }
+      ]
+    },
+    {
+      "node": "13392231547",
+      "type": "traffic_light",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 640.0,
+          "collider": "h8_1405",
+          "victim": "h8_34",
+          "lane": ":13392231547_0_0"
+        }
+      ]
+    },
+    {
+      "node": "1194673414_0",
+      "type": "ordinary_edge",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 622.0,
+          "collider": "h8_529",
+          "victim": "h8_623",
+          "lane": "1194673414_0"
+        }
+      ]
+    },
+    {
+      "node": "1194673414_1",
+      "type": "ordinary_edge",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 544.0,
+          "collider": "h8_1215",
+          "victim": "h8_1198",
+          "lane": "1194673414_1"
+        }
+      ]
+    },
+    {
+      "node": "1497089834#0-AddedOffRampNode",
+      "type": "priority",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 518.0,
+          "collider": "h8_1662",
+          "victim": "h8_1589",
+          "lane": ":1497089834#0-AddedOffRampNode_0_1"
+        }
+      ]
+    },
+    {
+      "node": "1594751047",
+      "type": "priority",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 361.0,
+          "collider": "h8_337",
+          "victim": "h8_559",
+          "lane": ":1594751047_1_0"
+        }
+      ]
+    },
+    {
+      "node": "1312040399#0_0",
+      "type": "ordinary_edge",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4105,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4105,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+          "time_s": 359.0,
+          "collider": "h8_310",
+          "victim": "h8_505",
+          "lane": "1312040399#0_0"
+        }
+      ]
+    },
+    {
+      "node": "546327978#0_1",
+      "type": "ordinary_edge",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          4
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 502.0,
+          "collider": "h8_654",
+          "victim": "h8_342",
+          "lane": "546327978#0_1"
+        }
+      ]
+    },
+    {
+      "node": "29147905#0_1",
+      "type": "ordinary_edge",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          4
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+          "time_s": 493.0,
+          "collider": "h8_83",
+          "victim": "h8_249",
+          "lane": "29147905#0_1"
+        }
+      ]
+    },
+    {
+      "node": "1259593805#6_0",
+      "type": "ordinary_edge",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 482.0,
+          "collider": "h8_495",
+          "victim": "h8_578",
+          "lane": "1259593805#6_0"
+        }
+      ]
+    },
+    {
+      "node": "9109685179",
+      "type": "priority",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 303.0,
+          "collider": "h8_238",
+          "victim": "h8_1272",
+          "lane": ":9109685179_7_0"
+        }
+      ]
+    },
+    {
+      "node": "cluster_12000439030_1259504152",
+      "type": "priority",
+      "distinct_records": 1,
+      "nominal_records": 0,
+      "cohorts": [
+        [
+          4106,
+          8
+        ]
+      ],
+      "events": [
+        {
+          "seed": 4106,
+          "load": 8,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+          "time_s": 255.0,
+          "collider": "h8_841",
+          "victim": "h8_1269",
+          "lane": ":cluster_12000439030_1259504152_4_0"
+        }
+      ]
+    }
+  ],
+  "limit": "Eight finite-horizon cohorts; counts are not exposure-normalized crash rates or real-road risk estimates"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "mode": "capture",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\old_airport_road\\capture\\spec.json",
+    "return_code": 0
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\old_airport_road\\308_control\\spec.json",
+    "return_code": 1
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\old_airport_road\\308_remove_active_surroundings\\spec.json",
+    "return_code": 0
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\old_airport_road\\312_control\\spec.json",
+    "return_code": 1
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\old_airport_road\\312_remove_active_surroundings\\spec.json",
+    "return_code": 0
+  },
+  {
+    "mode": "capture",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\trinity\\capture\\spec.json",
+    "return_code": 0
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\trinity\\202_control\\spec.json",
+    "return_code": 1
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\trinity\\202_remove_active_surroundings\\spec.json",
+    "return_code": 0
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\trinity\\206_control\\spec.json",
+    "return_code": 1
+  },
+  {
+    "mode": "replay",
+    "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\54a6032341de\\trinity\\206_remove_active_surroundings\\spec.json",
+    "return_code": 0
+  }
+]

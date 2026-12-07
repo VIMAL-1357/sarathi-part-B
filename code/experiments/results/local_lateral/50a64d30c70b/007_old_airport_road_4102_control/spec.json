@@ -1,0 +1,17 @@
+{
+  "id": "007_old_airport_road_4102_control",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4102,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\old_airport_road_d1_s4102_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\local_lateral\\50a64d30c70b\\007_old_airport_road_4102_control\\spec.json",
+  "treatment": "control",
+  "node": "cluster_11155831177_11228965364_11228965365_11228965373",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json"
+}

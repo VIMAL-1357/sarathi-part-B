@@ -1,0 +1,46 @@
+{
+  "started_utc": "20261206T074359Z_542d7d7d",
+  "source_sha256": {
+    "src/saarathi/emergency.py": "5a5e55988f18da9461b3e67c41e78e2ca8e6762e87b919701192fe22b3b0c0d3",
+    "src/saarathi/controllers.py": "b5219d8f78221a6c413d7b29f9e8cafd5d2e26e50617563d8064c54fb6eabe2c",
+    "pilot_ambulance.py": "b231d359d258d7c7877498b17a41f6d048b055cf0bb49c1ca9e4be25c37e0f03",
+    "scenarios/corridor4/corridor.net.xml": "14014d73b43ec394bf7db8dbf22184d022d281dd4f10b6da0066694cc3a07f27",
+    "scenarios/corridor4/vtypes.add.xml": "0da11e08075da6b5b0e895a035ecd03c64e2d2ebe1d9a27ecb759bf94a16cb2d"
+  },
+  "cases": [
+    {
+      "route_id": "r84",
+      "operational_success": true,
+      "safety_clean": true,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": true,
+      "route_edges": "N4_J4 J4_E5",
+      "ambulance_time_off_s": 417.0,
+      "ambulance_time_on_s": 112.0,
+      "extra_time_loss_s": -3431.0,
+      "recovery_s": 57.0,
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        0,
+        0
+      ]
+    }
+  ],
+  "seed": 207,
+  "planned_routes": [
+    "r84"
+  ],
+  "scope": "Synthetic routes, load 0.6, one simulator seed; diagnostic stress checks",
+  "operational_success": true,
+  "validation_passed": true,
+  "sources_unchanged": true
+}

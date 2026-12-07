@@ -1,0 +1,29 @@
+{
+  "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\scenarios\\extra_gap\\corridor.yaml",
+  "events": [
+    {
+      "time_s": 652.0,
+      "collider": "h8_49",
+      "victim": "h8_106",
+      "lane": ":13392231547_2_1"
+    },
+    {
+      "time_s": 653.0,
+      "collider": "h8_49",
+      "victim": "h8_106",
+      "lane": ":13392231547_2_1"
+    },
+    {
+      "time_s": 696.0,
+      "collider": "h8_117",
+      "victim": "h8_93",
+      "lane": ":cluster_253180008_298830842_2_0"
+    },
+    {
+      "time_s": 697.0,
+      "collider": "h8_117",
+      "victim": "h8_93",
+      "lane": ":cluster_253180008_298830842_2_0"
+    }
+  ]
+}

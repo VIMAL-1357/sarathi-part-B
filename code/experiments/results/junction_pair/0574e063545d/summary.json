@@ -1,0 +1,134 @@
+{
+  "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\domlur_original_classic_diagnostic.json",
+  "source_snapshot": {
+    "time": 560.0,
+    "vehicles": {
+      "h8_462": {
+        "road": "-105318887",
+        "lane": "-105318887_0",
+        "position": 238.9591993575914,
+        "lateral": 0.859,
+        "speed": 14.854219632588396,
+        "type": "bike",
+        "route": [
+          "208944724#3",
+          "208944724#4",
+          "1302988907",
+          "1314297629",
+          "1286537527",
+          "1286537527-AddedOffRampEdge",
+          "1458672911",
+          "1109947893#0",
+          "128510750#0",
+          "-105318887",
+          "-133881870"
+        ],
+        "xy": [
+          1093.355277755558,
+          2133.396734441104
+        ]
+      },
+      "h8_718": {
+        "road": "-1527722112",
+        "lane": "-1527722112_0",
+        "position": 405.382574970421,
+        "lateral": 0.1569,
+        "speed": 10.77069842601798,
+        "type": "bus",
+        "route": [
+          "-1527722112",
+          "26284196",
+          "364688017#1",
+          "1109947892#0",
+          "1286537540",
+          "15802887#1",
+          "15802887#2-AddedOnRampEdge",
+          "15802887#2",
+          "1314297630",
+          "217565204#0-AddedOnRampEdge",
+          "217565204#0",
+          "217565204#1"
+        ],
+        "xy": [
+          1079.5107397025981,
+          2100.757803256897
+        ]
+      }
+    }
+  },
+  "source_collision_time_s": 564.0,
+  "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+  "results": [
+    {
+      "gap_s": 0.5,
+      "no_advance": true,
+      "initialized": {
+        "h8_462": {
+          "road": "-105318887",
+          "lane": "-105318887_0",
+          "position": 238.9591993575914,
+          "lateral": 0.859,
+          "xy": [
+            1093.355277755558,
+            2133.396734441104
+          ],
+          "angle": 230.1801282018005,
+          "speed": 14.854219632588396,
+          "length": 2.0,
+          "width": 0.75
+        },
+        "h8_718": {
+          "road": "-1527722112",
+          "lane": "-1527722112_0",
+          "position": 405.382574970421,
+          "lateral": 0.1569,
+          "xy": [
+            1079.5107397025981,
+            2100.757803256897
+          ],
+          "angle": 319.36951749225636,
+          "speed": 10.77069842601798,
+          "length": 12.0,
+          "width": 2.5
+        }
+      },
+      "collision_events": 0
+    },
+    {
+      "gap_s": 1.0,
+      "no_advance": true,
+      "initialized": {
+        "h8_462": {
+          "road": "-105318887",
+          "lane": "-105318887_0",
+          "position": 238.9591993575914,
+          "lateral": 0.859,
+          "xy": [
+            1093.355277755558,
+            2133.396734441104
+          ],
+          "angle": 230.1801282018005,
+          "speed": 14.854219632588396,
+          "length": 2.0,
+          "width": 0.75
+        },
+        "h8_718": {
+          "road": "-1527722112",
+          "lane": "-1527722112_0",
+          "position": 405.382574970421,
+          "lateral": 0.1569,
+          "xy": [
+            1079.5107397025981,
+            2100.757803256897
+          ],
+          "angle": 319.36951749225636,
+          "speed": 10.77069842601798,
+          "length": 12.0,
+          "width": 2.5
+        }
+      },
+      "collision_events": 0
+    }
+  ],
+  "limitation": "Reduced pair only; surrounding traffic, sampled speed factors and exact yaw history are not preserved. Initial speed is imposed once, then normal SUMO behavior resumes."
+}

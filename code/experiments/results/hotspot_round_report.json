@@ -1,0 +1,4513 @@
+{
+  "expected_runs": 94,
+  "completed_runs": 94,
+  "failures": [],
+  "integrity_failures": [],
+  "ranking": {
+    "ranking": [
+      {
+        "node": "cluster_10034231484_10034231485_10034231486_10034231487",
+        "type": "traffic_light",
+        "distinct_records": 17,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 521.0,
+            "collider": "h8_148",
+            "victim": "h8_732",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+          },
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 291.0,
+            "collider": "h8_60",
+            "victim": "h8_49",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 402.0,
+            "collider": "h8_1514",
+            "victim": "h8_1400",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 503.0,
+            "collider": "h8_342",
+            "victim": "h8_327",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 362.0,
+            "collider": "h8_730",
+            "victim": "h8_887",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_1_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 343.0,
+            "collider": "h8_91",
+            "victim": "h8_424",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 873.0,
+            "collider": "h8_340",
+            "victim": "h8_985",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 830.0,
+            "collider": "h8_759",
+            "victim": "h8_162",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 793.0,
+            "collider": "h8_143",
+            "victim": "h8_503",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 698.0,
+            "collider": "h8_791",
+            "victim": "h8_685",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 703.0,
+            "collider": "h8_969",
+            "victim": "h8_1494",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 653.0,
+            "collider": "h8_300",
+            "victim": "h8_408",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 540.0,
+            "collider": "h8_1807",
+            "victim": "h8_1522",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 498.0,
+            "collider": "h8_1561",
+            "victim": "h8_1527",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 462.0,
+            "collider": "h8_433",
+            "victim": "h8_539",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 476.0,
+            "collider": "h8_247",
+            "victim": "h8_433",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 466.0,
+            "collider": "h8_184",
+            "victim": "h8_433",
+            "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+          }
+        ]
+      },
+      {
+        "node": "cluster_253180008_298830842",
+        "type": "priority",
+        "distinct_records": 7,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 194.0,
+            "collider": "h8_18",
+            "victim": "h8_194",
+            "lane": ":cluster_253180008_298830842_2_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 837.0,
+            "collider": "h8_412",
+            "victim": "h8_855",
+            "lane": ":cluster_253180008_298830842_2_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 531.0,
+            "collider": "h8_744",
+            "victim": "h8_733",
+            "lane": ":cluster_253180008_298830842_3_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 636.0,
+            "collider": "h8_1475",
+            "victim": "h8_320",
+            "lane": ":cluster_253180008_298830842_0_1"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 629.0,
+            "collider": "h8_320",
+            "victim": "h8_1475",
+            "lane": ":cluster_253180008_298830842_2_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 625.0,
+            "collider": "h8_260",
+            "victim": "h8_439",
+            "lane": ":cluster_253180008_298830842_2_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 360.0,
+            "collider": "h8_782",
+            "victim": "h8_497",
+            "lane": ":cluster_253180008_298830842_0_1"
+          }
+        ]
+      },
+      {
+        "node": "cluster_13392488509_347261831",
+        "type": "priority",
+        "distinct_records": 6,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 199.0,
+            "collider": "h8_577",
+            "victim": "h8_460",
+            "lane": ":cluster_13392488509_347261831_7_0"
+          },
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 197.0,
+            "collider": "h8_631",
+            "victim": "h8_323",
+            "lane": ":cluster_13392488509_347261831_9_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 742.0,
+            "collider": "h8_875",
+            "victim": "h8_354",
+            "lane": ":cluster_13392488509_347261831_2_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 210.0,
+            "collider": "h8_618",
+            "victim": "h8_497",
+            "lane": ":cluster_13392488509_347261831_9_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 246.0,
+            "collider": "h8_259",
+            "victim": "h8_795",
+            "lane": ":cluster_13392488509_347261831_4_1"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 190.0,
+            "collider": "h8_51",
+            "victim": "h8_632",
+            "lane": ":cluster_13392488509_347261831_4_0"
+          }
+        ]
+      },
+      {
+        "node": "4558992269",
+        "type": "priority",
+        "distinct_records": 6,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 461.0,
+            "collider": "h8_685",
+            "victim": "h8_1277",
+            "lane": ":4558992269_3_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 106.0,
+            "collider": "h8_11",
+            "victim": "h8_468",
+            "lane": ":4558992269_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 405.0,
+            "collider": "h8_737",
+            "victim": "h8_497",
+            "lane": ":4558992269_3_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 382.0,
+            "collider": "h8_293",
+            "victim": "h8_737",
+            "lane": ":4558992269_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 223.0,
+            "collider": "h8_201",
+            "victim": "h8_737",
+            "lane": ":4558992269_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 223.0,
+            "collider": "h8_201",
+            "victim": "h8_980",
+            "lane": ":4558992269_0_0"
+          }
+        ]
+      },
+      {
+        "node": "10588579709",
+        "type": "priority",
+        "distinct_records": 5,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 758.0,
+            "collider": "h8_217",
+            "victim": "h8_426",
+            "lane": ":10588579709_2_0"
+          },
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 378.0,
+            "collider": "h8_105",
+            "victim": "h8_55",
+            "lane": ":10588579709_2_0"
+          },
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 318.0,
+            "collider": "h8_409",
+            "victim": "h8_584",
+            "lane": ":10588579709_0_1"
+          },
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 282.0,
+            "collider": "h8_375",
+            "victim": "h8_826",
+            "lane": ":10588579709_0_1"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 573.0,
+            "collider": "h8_944",
+            "victim": "h8_259",
+            "lane": ":10588579709_0_1"
+          }
+        ]
+      },
+      {
+        "node": "10588574300",
+        "type": "priority",
+        "distinct_records": 5,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 740.0,
+            "collider": "h8_938",
+            "victim": "h8_609",
+            "lane": ":10588574300_2_1"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 886.0,
+            "collider": "h8_359",
+            "victim": "h8_1239",
+            "lane": ":10588574300_0_1"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 803.0,
+            "collider": "h8_398",
+            "victim": "h8_1080",
+            "lane": ":10588574300_0_1"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 529.0,
+            "collider": "h8_749",
+            "victim": "h8_201",
+            "lane": ":10588574300_2_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 167.0,
+            "collider": "h8_288",
+            "victim": "h8_55",
+            "lane": ":10588574300_0_1"
+          }
+        ]
+      },
+      {
+        "node": "cluster_4703745979_6884057005",
+        "type": "traffic_light",
+        "distinct_records": 5,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 315.0,
+            "collider": "h8_301",
+            "victim": "h8_453",
+            "lane": ":cluster_4703745979_6884057005_3_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 668.0,
+            "collider": "h8_259",
+            "victim": "h8_613",
+            "lane": ":cluster_4703745979_6884057005_6_1"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 827.0,
+            "collider": "h8_886",
+            "victim": "h8_419",
+            "lane": ":cluster_4703745979_6884057005_8_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 324.0,
+            "collider": "h8_237",
+            "victim": "h8_619",
+            "lane": ":cluster_4703745979_6884057005_3_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 282.0,
+            "collider": "h8_416",
+            "victim": "h8_29",
+            "lane": ":cluster_4703745979_6884057005_5_0"
+          }
+        ]
+      },
+      {
+        "node": "1169047169",
+        "type": "priority",
+        "distinct_records": 5,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 180.0,
+            "collider": "h8_495",
+            "victim": "h8_478",
+            "lane": ":1169047169_0_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 698.0,
+            "collider": "h8_9",
+            "victim": "h8_1235",
+            "lane": ":1169047169_6_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 136.0,
+            "collider": "h8_527",
+            "victim": "h8_539",
+            "lane": ":1169047169_0_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 70.0,
+            "collider": "h8_141",
+            "victim": "h8_173",
+            "lane": ":1169047169_1_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 239.0,
+            "collider": "h8_599",
+            "victim": "h8_122",
+            "lane": ":1169047169_1_0"
+          }
+        ]
+      },
+      {
+        "node": "13392488511",
+        "type": "priority",
+        "distinct_records": 5,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 236.0,
+            "collider": "h8_289",
+            "victim": "h8_535",
+            "lane": ":13392488511_2_1"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 148.0,
+            "collider": "h8_530",
+            "victim": "h8_535",
+            "lane": ":13392488511_2_1"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 145.0,
+            "collider": "h8_419",
+            "victim": "h8_535",
+            "lane": ":13392488511_2_1"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 137.0,
+            "collider": "h8_153",
+            "victim": "h8_535",
+            "lane": ":13392488511_2_1"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 210.0,
+            "collider": "h8_618",
+            "victim": "h8_495",
+            "lane": ":13392488511_1_0"
+          }
+        ]
+      },
+      {
+        "node": "cluster_12134224862_12134224863_3806514512_3806514513",
+        "type": "traffic_light",
+        "distinct_records": 4,
+        "nominal_records": 1,
+        "cohorts": [
+          [
+            4102,
+            1
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4102,
+            "load": 1,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\001_s4102_d1\\spec.json",
+            "time_s": 384.0,
+            "collider": "h8_203",
+            "victim": "h8_116",
+            "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 543.0,
+            "collider": "h8_1289",
+            "victim": "h8_947",
+            "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 455.0,
+            "collider": "h8_721",
+            "victim": "h8_429",
+            "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 294.0,
+            "collider": "h8_307",
+            "victim": "h8_64",
+            "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+          }
+        ]
+      },
+      {
+        "node": "11337845996",
+        "type": "priority",
+        "distinct_records": 4,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 734.0,
+            "collider": "h8_331",
+            "victim": "h8_375",
+            "lane": ":11337845996_0_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 301.0,
+            "collider": "h8_212",
+            "victim": "h8_375",
+            "lane": ":11337845996_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 767.0,
+            "collider": "h8_240",
+            "victim": "h8_55",
+            "lane": ":11337845996_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 261.0,
+            "collider": "h8_1027",
+            "victim": "h8_500",
+            "lane": ":11337845996_3_0"
+          }
+        ]
+      },
+      {
+        "node": "256093160",
+        "type": "priority",
+        "distinct_records": 3,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            4
+          ],
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+            "time_s": 535.0,
+            "collider": "h8_275",
+            "victim": "h8_315",
+            "lane": ":256093160_6_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 668.0,
+            "collider": "h8_90",
+            "victim": "h8_22",
+            "lane": ":256093160_6_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 747.0,
+            "collider": "h8_121",
+            "victim": "h8_1756",
+            "lane": ":256093160_4_0"
+          }
+        ]
+      },
+      {
+        "node": "11399572672",
+        "type": "priority",
+        "distinct_records": 3,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 216.0,
+            "collider": "h8_543",
+            "victim": "h8_584",
+            "lane": ":11399572672_2_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 144.0,
+            "collider": "h8_246",
+            "victim": "h8_179",
+            "lane": ":11399572672_0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 212.0,
+            "collider": "h8_347",
+            "victim": "h8_469",
+            "lane": ":11399572672_2_0"
+          }
+        ]
+      },
+      {
+        "node": "cluster_2130361900_343334152",
+        "type": "priority",
+        "distinct_records": 3,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 845.0,
+            "collider": "h8_539",
+            "victim": "h8_244",
+            "lane": ":cluster_2130361900_343334152_5_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 451.0,
+            "collider": "h8_172",
+            "victim": "h8_170",
+            "lane": ":cluster_2130361900_343334152_6_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 263.0,
+            "collider": "h8_275",
+            "victim": "h8_986",
+            "lane": ":cluster_2130361900_343334152_5_0"
+          }
+        ]
+      },
+      {
+        "node": "4017395228",
+        "type": "priority",
+        "distinct_records": 3,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 284.0,
+            "collider": "h8_741",
+            "victim": "h8_1308",
+            "lane": ":4017395228_0_1"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 282.0,
+            "collider": "h8_329",
+            "victim": "h8_1308",
+            "lane": ":4017395228_0_1"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 279.0,
+            "collider": "h8_334",
+            "victim": "h8_1308",
+            "lane": ":4017395228_0_1"
+          }
+        ]
+      },
+      {
+        "node": "1259593805#6_1",
+        "type": "ordinary_edge",
+        "distinct_records": 2,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ],
+          [
+            4106,
+            4
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 769.0,
+            "collider": "h8_1295",
+            "victim": "h8_1408",
+            "lane": "1259593805#6_1"
+          },
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 242.0,
+            "collider": "h8_190",
+            "victim": "h8_247",
+            "lane": "1259593805#6_1"
+          }
+        ]
+      },
+      {
+        "node": "11337845995",
+        "type": "priority",
+        "distinct_records": 2,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 95.0,
+            "collider": "h8_50",
+            "victim": "h8_535",
+            "lane": ":11337845995_5_0"
+          },
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 95.0,
+            "collider": "h8_280",
+            "victim": "h8_535",
+            "lane": ":11337845995_5_0"
+          }
+        ]
+      },
+      {
+        "node": "1259593804#0_0",
+        "type": "ordinary_edge",
+        "distinct_records": 2,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 635.0,
+            "collider": "h8_314",
+            "victim": "h8_339",
+            "lane": "1259593804#0_0"
+          },
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 634.0,
+            "collider": "h8_339",
+            "victim": "h8_966",
+            "lane": "1259593804#0_0"
+          }
+        ]
+      },
+      {
+        "node": "1497089834#0_0",
+        "type": "ordinary_edge",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 802.0,
+            "collider": "h8_644",
+            "victim": "h8_1245",
+            "lane": "1497089834#0_0"
+          }
+        ]
+      },
+      {
+        "node": "13392231547",
+        "type": "traffic_light",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 640.0,
+            "collider": "h8_1405",
+            "victim": "h8_34",
+            "lane": ":13392231547_0_0"
+          }
+        ]
+      },
+      {
+        "node": "1194673414_0",
+        "type": "ordinary_edge",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 622.0,
+            "collider": "h8_529",
+            "victim": "h8_623",
+            "lane": "1194673414_0"
+          }
+        ]
+      },
+      {
+        "node": "1194673414_1",
+        "type": "ordinary_edge",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 544.0,
+            "collider": "h8_1215",
+            "victim": "h8_1198",
+            "lane": "1194673414_1"
+          }
+        ]
+      },
+      {
+        "node": "1497089834#0-AddedOffRampNode",
+        "type": "priority",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 518.0,
+            "collider": "h8_1662",
+            "victim": "h8_1589",
+            "lane": ":1497089834#0-AddedOffRampNode_0_1"
+          }
+        ]
+      },
+      {
+        "node": "1594751047",
+        "type": "priority",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 361.0,
+            "collider": "h8_337",
+            "victim": "h8_559",
+            "lane": ":1594751047_1_0"
+          }
+        ]
+      },
+      {
+        "node": "1312040399#0_0",
+        "type": "ordinary_edge",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4105,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4105,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+            "time_s": 359.0,
+            "collider": "h8_310",
+            "victim": "h8_505",
+            "lane": "1312040399#0_0"
+          }
+        ]
+      },
+      {
+        "node": "546327978#0_1",
+        "type": "ordinary_edge",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            4
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 502.0,
+            "collider": "h8_654",
+            "victim": "h8_342",
+            "lane": "546327978#0_1"
+          }
+        ]
+      },
+      {
+        "node": "29147905#0_1",
+        "type": "ordinary_edge",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            4
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 4,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+            "time_s": 493.0,
+            "collider": "h8_83",
+            "victim": "h8_249",
+            "lane": "29147905#0_1"
+          }
+        ]
+      },
+      {
+        "node": "1259593805#6_0",
+        "type": "ordinary_edge",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 482.0,
+            "collider": "h8_495",
+            "victim": "h8_578",
+            "lane": "1259593805#6_0"
+          }
+        ]
+      },
+      {
+        "node": "9109685179",
+        "type": "priority",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 303.0,
+            "collider": "h8_238",
+            "victim": "h8_1272",
+            "lane": ":9109685179_7_0"
+          }
+        ]
+      },
+      {
+        "node": "cluster_12000439030_1259504152",
+        "type": "priority",
+        "distinct_records": 1,
+        "nominal_records": 0,
+        "cohorts": [
+          [
+            4106,
+            8
+          ]
+        ],
+        "events": [
+          {
+            "seed": 4106,
+            "load": 8,
+            "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+            "time_s": 255.0,
+            "collider": "h8_841",
+            "victim": "h8_1269",
+            "lane": ":cluster_12000439030_1259504152_4_0"
+          }
+        ]
+      }
+    ],
+    "limit": "Eight finite-horizon cohorts; counts are not exposure-normalized crash rates or real-road risk estimates"
+  },
+  "reproduction": {
+    "selected": [
+      {
+        "label": "nominal_doddanekundi",
+        "node": "cluster_12134224862_12134224863_3806514512_3806514513",
+        "event": {
+          "seed": 4102,
+          "load": 1,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\001_s4102_d1\\spec.json",
+          "time_s": 384.0,
+          "collider": "h8_203",
+          "victim": "h8_116",
+          "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+        },
+        "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\nominal_doddanekundi\\capture\\spec.json"
+      },
+      {
+        "label": "stress_yamlur",
+        "node": "cluster_10034231484_10034231485_10034231486_10034231487",
+        "event": {
+          "seed": 4105,
+          "load": 4,
+          "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+          "time_s": 291.0,
+          "collider": "h8_60",
+          "victim": "h8_49",
+          "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_6_1"
+        },
+        "spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\stress_yamlur\\capture\\spec.json"
+      }
+    ],
+    "records": [
+      {
+        "mode": "capture",
+        "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\nominal_doddanekundi\\capture\\spec.json",
+        "return_code": 0
+      },
+      {
+        "mode": "continue",
+        "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\nominal_doddanekundi\\control_376\\spec.json",
+        "return_code": 0,
+        "initial_matches": true,
+        "trajectory_matches": true,
+        "target_collision_ticks": 3
+      },
+      {
+        "mode": "continue",
+        "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\nominal_doddanekundi\\control_380\\spec.json",
+        "return_code": 0,
+        "initial_matches": true,
+        "trajectory_matches": true,
+        "target_collision_ticks": 3
+      },
+      {
+        "mode": "capture",
+        "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\stress_yamlur\\capture\\spec.json",
+        "return_code": 0
+      },
+      {
+        "mode": "continue",
+        "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\stress_yamlur\\control_283\\spec.json",
+        "return_code": 0,
+        "initial_matches": true,
+        "trajectory_matches": true,
+        "target_collision_ticks": 2
+      },
+      {
+        "mode": "continue",
+        "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\stress_yamlur\\control_287\\spec.json",
+        "return_code": 0,
+        "initial_matches": true,
+        "trajectory_matches": true,
+        "target_collision_ticks": 2
+      }
+    ],
+    "core_and_network_sha256": {
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\config.py": "4d6a4d57a1e421aca409dc331ccf775fa85f22600acc6bf957c3beb33e69e679",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py": "ab25d1c71b9951214769aa82f736458a6f2464017db2725f5ce1c067595795f7",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\demand.py": "3dcfd5a86a68d3683c40f7514e90ad356b7759528c0eb4d8da911048f817a80c",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\emergency.py": "69a1aebe1a6118194129c418c186a46ad6f3384e59f9bcb133f9b5762aa1fd1e",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py": "b91169a45080a728b7f3feb01f49e6680712ba2c39ef75a291113d6c9c44faed",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py": "3b1622a37d6b3502e3b3a387e81964c4abeefaadd327ba3e94d6cde9689a7ff8",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py": "af86141e38df37bee980cc6ca00d821af29abaaeac5202f1a34d71bf7b5a9d85",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py": "b05a2a032bd174f800db31db353c11ae834631dbb6564de499ba075f8bf326a1",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\recovery.py": "06a2935cc43e338bce463a40c5a0cc37078a60204f6c86e033c57ae736336378",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\runner.py": "0f1fa8a47fd5953d2fd4c1a37455e53c02f15c4c18a0686885ad055678d0dfc7",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\scenario.py": "e83210856a0ce3ea41110534bb4a5a666f26269bf6e2a3ad464bb94f1a5881f0",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\signal_plan.py": "f1500d9f010307b3d446c1a92cfab2a7a6a2909f11e190e797f793f267a54890",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\old_airport_road\\corridor.net.xml": "c129325543cc8b8a6a1417758c7ff64606810a6001cb04dff7c4655cf03d9af7",
+      "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\old_airport_road\\corridor.yaml": "e1c415c6afa038a8e6a7956e67dcfc9034d906ea967eea6d9fd2e326105e2bed"
+    },
+    "passed": true
+  },
+  "plan_comparisons": [
+    {
+      "treatment": "doddanekundi",
+      "seed": 4102,
+      "load": 1,
+      "before": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 21.7,
+        "conditional_completed_delay_s": 56.71203389830509,
+        "recorded_departed_loss_s": 13384.04
+      },
+      "after": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 19.8,
+        "conditional_completed_delay_s": 58.053940677966104,
+        "recorded_departed_loss_s": 13700.73
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 316.6899999999987,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "treatment": "doddanekundi",
+      "seed": 4105,
+      "load": 4,
+      "before": {
+        "scheduled": 946,
+        "completed": 589,
+        "running": 357,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 13,
+        "teleports": 3,
+        "peak_queue_pcu": 160.2,
+        "conditional_completed_delay_s": 117.07378607809848,
+        "recorded_departed_loss_s": 176628.92
+      },
+      "after": {
+        "scheduled": 946,
+        "completed": 569,
+        "running": 377,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 11,
+        "teleports": 3,
+        "peak_queue_pcu": 198.29999999999998,
+        "conditional_completed_delay_s": 124.70003514938489,
+        "recorded_departed_loss_s": 189639.85
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": -2,
+      "completed_delta": -20,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "treatment": "yamlur",
+      "seed": 4102,
+      "load": 1,
+      "before": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 21.7,
+        "conditional_completed_delay_s": 56.71203389830509,
+        "recorded_departed_loss_s": 13384.04
+      },
+      "after": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 15.600000000000001,
+        "conditional_completed_delay_s": 58.63707627118644,
+        "recorded_departed_loss_s": 13838.35
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 454.3099999999995,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "treatment": "yamlur",
+      "seed": 4105,
+      "load": 4,
+      "before": {
+        "scheduled": 946,
+        "completed": 589,
+        "running": 357,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 13,
+        "teleports": 3,
+        "peak_queue_pcu": 160.2,
+        "conditional_completed_delay_s": 117.07378607809848,
+        "recorded_departed_loss_s": 176628.92
+      },
+      "after": {
+        "scheduled": 946,
+        "completed": 574,
+        "running": 372,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 12,
+        "teleports": 2,
+        "peak_queue_pcu": 147.3,
+        "conditional_completed_delay_s": 119.8810975609756,
+        "recorded_departed_loss_s": 181090.83
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": -1,
+      "completed_delta": -15,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "treatment": "combined",
+      "seed": 4102,
+      "load": 1,
+      "before": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 21.7,
+        "conditional_completed_delay_s": 56.71203389830509,
+        "recorded_departed_loss_s": 13384.04
+      },
+      "after": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 21.7,
+        "conditional_completed_delay_s": 59.059322033898304,
+        "recorded_departed_loss_s": 13938.0
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 553.9599999999991,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "treatment": "combined",
+      "seed": 4105,
+      "load": 4,
+      "before": {
+        "scheduled": 946,
+        "completed": 589,
+        "running": 357,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 13,
+        "teleports": 3,
+        "peak_queue_pcu": 160.2,
+        "conditional_completed_delay_s": 117.07378607809848,
+        "recorded_departed_loss_s": 176628.92
+      },
+      "after": {
+        "scheduled": 946,
+        "completed": 495,
+        "running": 451,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 14,
+        "teleports": 6,
+        "peak_queue_pcu": 141.6,
+        "conditional_completed_delay_s": 113.91763636363636,
+        "recorded_departed_loss_s": 223689.67
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": 1,
+      "completed_delta": -94,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "seed": 4107,
+      "load": 1,
+      "before": {
+        "scheduled": 208,
+        "completed": 208,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 32.5,
+        "conditional_completed_delay_s": 57.35019230769231,
+        "recorded_departed_loss_s": 11928.84
+      },
+      "after": {
+        "scheduled": 208,
+        "completed": 208,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 22.9,
+        "conditional_completed_delay_s": 63.30283653846154,
+        "recorded_departed_loss_s": 13166.99
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 1238.1499999999996,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 2,
+      "before": {
+        "scheduled": 487,
+        "completed": 399,
+        "running": 88,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 4,
+        "teleports": 0,
+        "peak_queue_pcu": 54.6,
+        "conditional_completed_delay_s": 69.77408521303258,
+        "recorded_departed_loss_s": 36232.9
+      },
+      "after": {
+        "scheduled": 487,
+        "completed": 386,
+        "running": 101,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 63.6,
+        "conditional_completed_delay_s": 75.3308031088083,
+        "recorded_departed_loss_s": 40726.24
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": -2,
+      "completed_delta": -13,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "before": {
+        "scheduled": 880,
+        "completed": 481,
+        "running": 395,
+        "pending": 4,
+        "fully_drained": false,
+        "collisions": 10,
+        "teleports": 4,
+        "peak_queue_pcu": 141.3,
+        "conditional_completed_delay_s": 107.6954261954262,
+        "recorded_departed_loss_s": 181060.1
+      },
+      "after": {
+        "scheduled": 880,
+        "completed": 426,
+        "running": 446,
+        "pending": 8,
+        "fully_drained": false,
+        "collisions": 9,
+        "teleports": 4,
+        "peak_queue_pcu": 176.4,
+        "conditional_completed_delay_s": 100.70415492957747,
+        "recorded_departed_loss_s": 202281.65
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 1
+      },
+      "collision_delta": -1,
+      "completed_delta": -55,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "before": {
+        "scheduled": 1686,
+        "completed": 607,
+        "running": 1068,
+        "pending": 11,
+        "fully_drained": false,
+        "collisions": 30,
+        "teleports": 7,
+        "peak_queue_pcu": 297.29999999999995,
+        "conditional_completed_delay_s": 168.55125205930807,
+        "recorded_departed_loss_s": 554557.55
+      },
+      "after": {
+        "scheduled": 1686,
+        "completed": 553,
+        "running": 1123,
+        "pending": 10,
+        "fully_drained": false,
+        "collisions": 12,
+        "teleports": 12,
+        "peak_queue_pcu": 309.0,
+        "conditional_completed_delay_s": 156.31945750452078,
+        "recorded_departed_loss_s": 578280.38
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": -18,
+      "completed_delta": -54,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "before": {
+        "scheduled": 237,
+        "completed": 237,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 20.4,
+        "conditional_completed_delay_s": 57.05848101265823,
+        "recorded_departed_loss_s": 13522.86
+      },
+      "after": {
+        "scheduled": 237,
+        "completed": 237,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 25.1,
+        "conditional_completed_delay_s": 61.469071729957804,
+        "recorded_departed_loss_s": 14568.17
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 1
+      },
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 1045.3099999999995,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 2,
+      "before": {
+        "scheduled": 431,
+        "completed": 345,
+        "running": 86,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 50.6,
+        "conditional_completed_delay_s": 63.460608695652176,
+        "recorded_departed_loss_s": 29511.62
+      },
+      "after": {
+        "scheduled": 431,
+        "completed": 339,
+        "running": 92,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 3,
+        "teleports": 0,
+        "peak_queue_pcu": 50.3,
+        "conditional_completed_delay_s": 65.52174041297936,
+        "recorded_departed_loss_s": 31457.87
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": 1,
+      "completed_delta": -6,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "before": {
+        "scheduled": 926,
+        "completed": 553,
+        "running": 371,
+        "pending": 1,
+        "fully_drained": false,
+        "collisions": 17,
+        "teleports": 4,
+        "peak_queue_pcu": 149.29999999999998,
+        "conditional_completed_delay_s": 116.90998191681736,
+        "recorded_departed_loss_s": 159166.97
+      },
+      "after": {
+        "scheduled": 926,
+        "completed": 538,
+        "running": 388,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 18,
+        "teleports": 1,
+        "peak_queue_pcu": 134.7,
+        "conditional_completed_delay_s": 109.04836431226765,
+        "recorded_departed_loss_s": 178944.82
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 0,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": 1,
+      "completed_delta": -15,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "before": {
+        "scheduled": 1738,
+        "completed": 610,
+        "running": 1119,
+        "pending": 8,
+        "fully_drained": false,
+        "collisions": 18,
+        "teleports": 13,
+        "peak_queue_pcu": 260.5,
+        "conditional_completed_delay_s": 158.74965573770493,
+        "recorded_departed_loss_s": 577736.38
+      },
+      "after": {
+        "scheduled": 1738,
+        "completed": 580,
+        "running": 1150,
+        "pending": 7,
+        "fully_drained": false,
+        "collisions": 17,
+        "teleports": 14,
+        "peak_queue_pcu": 318.2,
+        "conditional_completed_delay_s": 165.9899827586207,
+        "recorded_departed_loss_s": 597129.48
+      },
+      "target_counts": {
+        "cluster_12134224862_12134224863_3806514512_3806514513": 1,
+        "cluster_10034231484_10034231485_10034231486_10034231487": 0
+      },
+      "collision_delta": -1,
+      "completed_delta": -30,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    }
+  ],
+  "training": [
+    {
+      "passed": true,
+      "seed": 11,
+      "requested_steps": 1024,
+      "actual_steps": 1024,
+      "visits": {
+        "13392231547": 3,
+        "GS_cluster_11155831177_11228965364_11228965365_11228965373": 3,
+        "cluster_4703745979_6884057005": 3,
+        "GS_cluster_1454651919_3776848084": 2,
+        "GS_cluster_10034231484_10034231485_10034231486_10034231487": 2,
+        "GS_cluster_12134224862_12134224863_3806514512_3806514513": 2,
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": 2
+      },
+      "training_diagnostics": {
+        "decisions": 1024,
+        "actionable_starts": 8,
+        "rule_disagreements": 183,
+        "rule_comparisons": 7168
+      },
+      "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s11\\finetuned.zip",
+      "checkpoint_sha256": "24a2fc07e269ecc5e911f14927fcc8093327b2afc77e9832b44813922773cfbb",
+      "limit": "Short Old Airport Road-only fine-tuning pilot from prior multi-area policies; not convergence or a balanced multi-area retraining claim"
+    },
+    {
+      "passed": true,
+      "seed": 22,
+      "requested_steps": 1024,
+      "actual_steps": 1024,
+      "visits": {
+        "13392231547": 3,
+        "GS_cluster_11155831177_11228965364_11228965365_11228965373": 3,
+        "cluster_4703745979_6884057005": 3,
+        "GS_cluster_1454651919_3776848084": 2,
+        "GS_cluster_10034231484_10034231485_10034231486_10034231487": 2,
+        "GS_cluster_12134224862_12134224863_3806514512_3806514513": 2,
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": 2
+      },
+      "training_diagnostics": {
+        "decisions": 1024,
+        "actionable_starts": 6,
+        "rule_disagreements": 161,
+        "rule_comparisons": 7168
+      },
+      "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s22\\finetuned.zip",
+      "checkpoint_sha256": "c1e57f915a2bde979a354a95ede350e72696a78ebc3b5b0f2152c8cdb75b6e82",
+      "limit": "Short Old Airport Road-only fine-tuning pilot from prior multi-area policies; not convergence or a balanced multi-area retraining claim"
+    },
+    {
+      "passed": true,
+      "seed": 33,
+      "requested_steps": 1024,
+      "actual_steps": 1024,
+      "visits": {
+        "13392231547": 3,
+        "GS_cluster_11155831177_11228965364_11228965365_11228965373": 3,
+        "cluster_4703745979_6884057005": 3,
+        "GS_cluster_1454651919_3776848084": 2,
+        "GS_cluster_10034231484_10034231485_10034231486_10034231487": 2,
+        "GS_cluster_12134224862_12134224863_3806514512_3806514513": 2,
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": 2
+      },
+      "training_diagnostics": {
+        "decisions": 1024,
+        "actionable_starts": 12,
+        "rule_disagreements": 173,
+        "rule_comparisons": 7168
+      },
+      "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s33\\finetuned.zip",
+      "checkpoint_sha256": "6b20190792d6f19a0b5589ab2aca53372791dce714bfddbb7fbdcfd95d2bf377",
+      "limit": "Short Old Airport Road-only fine-tuning pilot from prior multi-area policies; not convergence or a balanced multi-area retraining claim"
+    }
+  ],
+  "evaluations": [
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "maxp",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 32.5,
+      "conditional_completed_delay_s": 57.35019230769231,
+      "recorded_departed_loss_s": 11928.84
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "message_maxp",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 21.9,
+      "conditional_completed_delay_s": 56.37384615384615,
+      "recorded_departed_loss_s": 11725.76
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s11",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 32.5,
+      "conditional_completed_delay_s": 57.35019230769231,
+      "recorded_departed_loss_s": 11928.84
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s22",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 21.9,
+      "conditional_completed_delay_s": 56.37384615384615,
+      "recorded_departed_loss_s": 11725.76
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s33",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 21.9,
+      "conditional_completed_delay_s": 56.37384615384615,
+      "recorded_departed_loss_s": 11725.76
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "maxp",
+      "scheduled": 880,
+      "completed": 449,
+      "running": 425,
+      "pending": 6,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 5,
+      "peak_queue_pcu": 119.39999999999999,
+      "conditional_completed_delay_s": 99.08398663697105,
+      "recorded_departed_loss_s": 189270.64
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "message_maxp",
+      "scheduled": 880,
+      "completed": 458,
+      "running": 414,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 3,
+      "peak_queue_pcu": 144.7,
+      "conditional_completed_delay_s": 97.77554585152838,
+      "recorded_departed_loss_s": 186575.53
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s11",
+      "scheduled": 880,
+      "completed": 449,
+      "running": 425,
+      "pending": 6,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 5,
+      "peak_queue_pcu": 119.39999999999999,
+      "conditional_completed_delay_s": 99.08398663697105,
+      "recorded_departed_loss_s": 189270.64
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s22",
+      "scheduled": 880,
+      "completed": 458,
+      "running": 414,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 3,
+      "peak_queue_pcu": 144.7,
+      "conditional_completed_delay_s": 97.77554585152838,
+      "recorded_departed_loss_s": 186575.53
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s33",
+      "scheduled": 880,
+      "completed": 458,
+      "running": 414,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 3,
+      "peak_queue_pcu": 144.7,
+      "conditional_completed_delay_s": 97.77554585152838,
+      "recorded_departed_loss_s": 186575.53
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "maxp",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "message_maxp",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s11",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s22",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s33",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "maxp",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 1,
+      "teleports": 0,
+      "peak_queue_pcu": 19.1,
+      "conditional_completed_delay_s": 56.231223628691986,
+      "recorded_departed_loss_s": 13326.8
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "message_maxp",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 2,
+      "teleports": 0,
+      "peak_queue_pcu": 20.4,
+      "conditional_completed_delay_s": 57.05848101265823,
+      "recorded_departed_loss_s": 13522.86
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s11",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 1,
+      "teleports": 0,
+      "peak_queue_pcu": 19.1,
+      "conditional_completed_delay_s": 56.231223628691986,
+      "recorded_departed_loss_s": 13326.8
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s22",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 2,
+      "teleports": 0,
+      "peak_queue_pcu": 20.4,
+      "conditional_completed_delay_s": 57.05848101265823,
+      "recorded_departed_loss_s": 13522.86
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s33",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 2,
+      "teleports": 0,
+      "peak_queue_pcu": 20.4,
+      "conditional_completed_delay_s": 57.05848101265823,
+      "recorded_departed_loss_s": 13522.86
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "maxp",
+      "scheduled": 926,
+      "completed": 510,
+      "running": 415,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 14,
+      "teleports": 3,
+      "peak_queue_pcu": 154.1,
+      "conditional_completed_delay_s": 100.06913725490196,
+      "recorded_departed_loss_s": 169739.12
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "message_maxp",
+      "scheduled": 926,
+      "completed": 553,
+      "running": 371,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 4,
+      "peak_queue_pcu": 149.29999999999998,
+      "conditional_completed_delay_s": 116.90998191681736,
+      "recorded_departed_loss_s": 159166.97
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s11",
+      "scheduled": 926,
+      "completed": 510,
+      "running": 415,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 14,
+      "teleports": 3,
+      "peak_queue_pcu": 154.1,
+      "conditional_completed_delay_s": 100.06913725490196,
+      "recorded_departed_loss_s": 169739.12
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s22",
+      "scheduled": 926,
+      "completed": 553,
+      "running": 371,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 4,
+      "peak_queue_pcu": 149.29999999999998,
+      "conditional_completed_delay_s": 116.90998191681736,
+      "recorded_departed_loss_s": 159166.97
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s33",
+      "scheduled": 926,
+      "completed": 553,
+      "running": 371,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 4,
+      "peak_queue_pcu": 149.29999999999998,
+      "conditional_completed_delay_s": 116.90998191681736,
+      "recorded_departed_loss_s": 159166.97
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "maxp",
+      "scheduled": 1738,
+      "completed": 604,
+      "running": 1123,
+      "pending": 10,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 156.4698509933775,
+      "recorded_departed_loss_s": 579472.84
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "message_maxp",
+      "scheduled": 1738,
+      "completed": 610,
+      "running": 1119,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 18,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 158.74965573770493,
+      "recorded_departed_loss_s": 577736.38
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s11",
+      "scheduled": 1738,
+      "completed": 604,
+      "running": 1123,
+      "pending": 10,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 156.4698509933775,
+      "recorded_departed_loss_s": 579472.84
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s22",
+      "scheduled": 1738,
+      "completed": 610,
+      "running": 1119,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 18,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 158.74965573770493,
+      "recorded_departed_loss_s": 577736.38
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s33",
+      "scheduled": 1738,
+      "completed": 610,
+      "running": 1119,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 18,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 158.74965573770493,
+      "recorded_departed_loss_s": 577736.38
+    }
+  ],
+  "model_comparisons": [
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 203.07999999999993,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s22",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -203.07999999999993,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s33",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -203.07999999999993,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s11",
+      "reference": "message_maxp",
+      "collision_delta": -2,
+      "completed_delta": -9,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s22",
+      "reference": "maxp",
+      "collision_delta": 2,
+      "completed_delta": 9,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s33",
+      "reference": "maxp",
+      "collision_delta": 2,
+      "completed_delta": 9,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s22",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s33",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s11",
+      "reference": "message_maxp",
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -196.0600000000013,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s22",
+      "reference": "maxp",
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 196.0600000000013,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s33",
+      "reference": "maxp",
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 196.0600000000013,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s11",
+      "reference": "message_maxp",
+      "collision_delta": -3,
+      "completed_delta": -43,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s22",
+      "reference": "maxp",
+      "collision_delta": 3,
+      "completed_delta": 43,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s33",
+      "reference": "maxp",
+      "collision_delta": 3,
+      "completed_delta": 43,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s11",
+      "reference": "message_maxp",
+      "collision_delta": 1,
+      "completed_delta": -6,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s22",
+      "reference": "maxp",
+      "collision_delta": -1,
+      "completed_delta": 6,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s33",
+      "reference": "maxp",
+      "collision_delta": -1,
+      "completed_delta": 6,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    }
+  ],
+  "focused_training": [
+    {
+      "passed": true,
+      "seed": 11,
+      "steps": 256,
+      "statistics": {
+        "decisions": 256,
+        "actionable_starts": 211,
+        "elapsed_s": 14315.0
+      },
+      "visits": {
+        "cluster_4703745979_6884057005": 45
+      },
+      "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\decision_pilot\\cc1fe8f9ff57\\train_s11\\focused.zip",
+      "sha256": "75beafc4b0f6e618f1f4368a30cbd7abe9e6052a077f444072e26858bf06d28e",
+      "limit": "Decision-focused pilot on eligible message-linked junctions only. Episodic objective/optimizer differs from conventional fine-tuning; no balanced-area or convergence claim"
+    },
+    {
+      "passed": true,
+      "seed": 22,
+      "steps": 256,
+      "statistics": {
+        "decisions": 256,
+        "actionable_starts": 216,
+        "elapsed_s": 12795.0
+      },
+      "visits": {
+        "cluster_4703745979_6884057005": 40
+      },
+      "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\decision_pilot\\cc1fe8f9ff57\\train_s22\\focused.zip",
+      "sha256": "4c7ccd007274c8980eedf9b39ae7215f8bb5ee82cf8a3a5434b50575a432865c",
+      "limit": "Decision-focused pilot on eligible message-linked junctions only. Episodic objective/optimizer differs from conventional fine-tuning; no balanced-area or convergence claim"
+    },
+    {
+      "passed": true,
+      "seed": 33,
+      "steps": 256,
+      "statistics": {
+        "decisions": 256,
+        "actionable_starts": 215,
+        "elapsed_s": 13110.0
+      },
+      "visits": {
+        "cluster_4703745979_6884057005": 41
+      },
+      "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\decision_pilot\\cc1fe8f9ff57\\train_s33\\focused.zip",
+      "sha256": "1a3d9df8dda35596712819f1178b88f64c573cd3e7199cd97f0237205363251b",
+      "limit": "Decision-focused pilot on eligible message-linked junctions only. Episodic objective/optimizer differs from conventional fine-tuning; no balanced-area or convergence claim"
+    }
+  ],
+  "focused_evaluations": [
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s11",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 21.9,
+      "conditional_completed_delay_s": 56.37384615384615,
+      "recorded_departed_loss_s": 11725.76
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s22",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 21.9,
+      "conditional_completed_delay_s": 56.37384615384615,
+      "recorded_departed_loss_s": 11725.76
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s33",
+      "scheduled": 208,
+      "completed": 208,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "peak_queue_pcu": 21.9,
+      "conditional_completed_delay_s": 56.37384615384615,
+      "recorded_departed_loss_s": 11725.76
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s11",
+      "scheduled": 880,
+      "completed": 458,
+      "running": 414,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 3,
+      "peak_queue_pcu": 144.7,
+      "conditional_completed_delay_s": 97.77554585152838,
+      "recorded_departed_loss_s": 186575.53
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s22",
+      "scheduled": 880,
+      "completed": 458,
+      "running": 414,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 3,
+      "peak_queue_pcu": 144.7,
+      "conditional_completed_delay_s": 97.77554585152838,
+      "recorded_departed_loss_s": 186575.53
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s33",
+      "scheduled": 880,
+      "completed": 458,
+      "running": 414,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 19,
+      "teleports": 3,
+      "peak_queue_pcu": 144.7,
+      "conditional_completed_delay_s": 97.77554585152838,
+      "recorded_departed_loss_s": 186575.53
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s11",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s22",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s33",
+      "scheduled": 1686,
+      "completed": 607,
+      "running": 1068,
+      "pending": 11,
+      "fully_drained": false,
+      "collisions": 30,
+      "teleports": 7,
+      "peak_queue_pcu": 297.29999999999995,
+      "conditional_completed_delay_s": 168.55125205930807,
+      "recorded_departed_loss_s": 554557.55
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s11",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 2,
+      "teleports": 0,
+      "peak_queue_pcu": 20.4,
+      "conditional_completed_delay_s": 57.05848101265823,
+      "recorded_departed_loss_s": 13522.86
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s22",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 2,
+      "teleports": 0,
+      "peak_queue_pcu": 20.4,
+      "conditional_completed_delay_s": 57.05848101265823,
+      "recorded_departed_loss_s": 13522.86
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s33",
+      "scheduled": 237,
+      "completed": 237,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 2,
+      "teleports": 0,
+      "peak_queue_pcu": 20.4,
+      "conditional_completed_delay_s": 57.05848101265823,
+      "recorded_departed_loss_s": 13522.86
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s11",
+      "scheduled": 926,
+      "completed": 553,
+      "running": 371,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 4,
+      "peak_queue_pcu": 149.29999999999998,
+      "conditional_completed_delay_s": 116.90998191681736,
+      "recorded_departed_loss_s": 159166.97
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s22",
+      "scheduled": 926,
+      "completed": 553,
+      "running": 371,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 4,
+      "peak_queue_pcu": 149.29999999999998,
+      "conditional_completed_delay_s": 116.90998191681736,
+      "recorded_departed_loss_s": 159166.97
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s33",
+      "scheduled": 926,
+      "completed": 553,
+      "running": 371,
+      "pending": 1,
+      "fully_drained": false,
+      "collisions": 17,
+      "teleports": 4,
+      "peak_queue_pcu": 149.29999999999998,
+      "conditional_completed_delay_s": 116.90998191681736,
+      "recorded_departed_loss_s": 159166.97
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s11",
+      "scheduled": 1738,
+      "completed": 610,
+      "running": 1119,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 18,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 158.74965573770493,
+      "recorded_departed_loss_s": 577736.38
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s22",
+      "scheduled": 1738,
+      "completed": 610,
+      "running": 1119,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 18,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 158.74965573770493,
+      "recorded_departed_loss_s": 577736.38
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s33",
+      "scheduled": 1738,
+      "completed": 610,
+      "running": 1119,
+      "pending": 8,
+      "fully_drained": false,
+      "collisions": 18,
+      "teleports": 13,
+      "peak_queue_pcu": 260.5,
+      "conditional_completed_delay_s": 158.74965573770493,
+      "recorded_departed_loss_s": 577736.38
+    }
+  ],
+  "focused_model_comparisons": [
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -203.07999999999993,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s22",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -203.07999999999993,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s33",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -203.07999999999993,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s11",
+      "reference": "maxp",
+      "collision_delta": 2,
+      "completed_delta": 9,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s22",
+      "reference": "maxp",
+      "collision_delta": 2,
+      "completed_delta": 9,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s33",
+      "reference": "maxp",
+      "collision_delta": 2,
+      "completed_delta": 9,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s11",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s22",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s33",
+      "reference": "maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s11",
+      "reference": "maxp",
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 196.0600000000013,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s22",
+      "reference": "maxp",
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 196.0600000000013,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s33",
+      "reference": "maxp",
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 196.0600000000013,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s11",
+      "reference": "maxp",
+      "collision_delta": 3,
+      "completed_delta": 43,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s22",
+      "reference": "maxp",
+      "collision_delta": 3,
+      "completed_delta": 43,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s33",
+      "reference": "maxp",
+      "collision_delta": 3,
+      "completed_delta": 43,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s11",
+      "reference": "maxp",
+      "collision_delta": -1,
+      "completed_delta": 6,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s11",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s22",
+      "reference": "maxp",
+      "collision_delta": -1,
+      "completed_delta": 6,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s22",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s33",
+      "reference": "maxp",
+      "collision_delta": -1,
+      "completed_delta": 6,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s33",
+      "reference": "message_maxp",
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    }
+  ],
+  "baseline_equivalence": [
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s11",
+      "matching_classical_baselines": [
+        "maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "finetuned_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s11",
+      "matching_classical_baselines": [
+        "maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "finetuned_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s11",
+      "matching_classical_baselines": [
+        "maxp",
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s22",
+      "matching_classical_baselines": [
+        "maxp",
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "finetuned_s33",
+      "matching_classical_baselines": [
+        "maxp",
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s11",
+      "matching_classical_baselines": [
+        "maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "finetuned_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s11",
+      "matching_classical_baselines": [
+        "maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "finetuned_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s11",
+      "matching_classical_baselines": [
+        "maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "finetuned_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s11",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 1,
+      "model": "focused_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s11",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 4,
+      "model": "focused_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s11",
+      "matching_classical_baselines": [
+        "maxp",
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s22",
+      "matching_classical_baselines": [
+        "maxp",
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4107,
+      "load": 8,
+      "model": "focused_s33",
+      "matching_classical_baselines": [
+        "maxp",
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s11",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 1,
+      "model": "focused_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s11",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 4,
+      "model": "focused_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s11",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s22",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    },
+    {
+      "seed": 4108,
+      "load": 8,
+      "model": "focused_s33",
+      "matching_classical_baselines": [
+        "message_maxp"
+      ]
+    }
+  ],
+  "ambulance_pairs": [
+    {
+      "route": "wind_tunnel",
+      "model": "frozen_s11",
+      "durations_off_on_s": [
+        129.0,
+        110.0
+      ],
+      "priority_request_samples": 27,
+      "recovery_minutes": 0.0,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        0,
+        0
+      ],
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 156.75,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "route": "wind_tunnel",
+      "model": "finetuned_s11",
+      "durations_off_on_s": [
+        129.0,
+        110.0
+      ],
+      "priority_request_samples": 27,
+      "recovery_minutes": 0.0,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        0,
+        0
+      ],
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 156.75,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "route": "doddanekundi",
+      "model": "frozen_s11",
+      "durations_off_on_s": [
+        93.0,
+        93.0
+      ],
+      "priority_request_samples": 11,
+      "recovery_minutes": 0.0,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        0,
+        0
+      ],
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "route": "doddanekundi",
+      "model": "finetuned_s11",
+      "durations_off_on_s": [
+        93.0,
+        93.0
+      ],
+      "priority_request_samples": 11,
+      "recovery_minutes": 0.0,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        0,
+        0
+      ],
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "route": "yamlur",
+      "model": "frozen_s11",
+      "durations_off_on_s": [
+        165.0,
+        143.0
+      ],
+      "priority_request_samples": 47,
+      "recovery_minutes": 1.5666666666666667,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        0,
+        0
+      ],
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 361.1399999999994,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "route": "yamlur",
+      "model": "finetuned_s11",
+      "durations_off_on_s": [
+        165.0,
+        143.0
+      ],
+      "priority_request_samples": 47,
+      "recovery_minutes": 1.5666666666666667,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        0,
+        0
+      ],
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 361.1399999999994,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    }
+  ],
+  "default_wind_tunnel_plan_retained": true,
+  "new_plans_enabled": false,
+  "new_models_promoted": false,
+  "limits": [
+    "Simulation cohort counts are not exposure-normalized real-road collision risk",
+    "Combined-plan local improvements coexist with global collision/throughput regressions; no blanket safety claim",
+    "Fine-tuning is 1024 steps per seed in Old Airport Road only; not convergence, balanced multi-area retraining, or a forgetting check",
+    "Decision-focused training is 256 steps per seed, visiting the one eligible ISRO message-linked junction; training distribution, optimizer and episodic discount settings differ",
+    "The decision-focused pilot uses gamma=1/GAE=1 with SB3 default time-limit bootstrap behavior, not a verified finite-horizon Monte Carlo objective",
+    "Evaluation compares three fine-tuned policies with both rule baselines. Frozen traffic-seed references do not provide a matched initial-policy comparison for every training seed",
+    "Traffic seeds and areas have now been inspected; this is not pristine held-out validation",
+    "Censored delay comparisons must not be treated as all-trip delay; ambulance checks cover three constructed real-network routes"
+  ]
+}

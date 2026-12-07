@@ -1,0 +1,17 @@
+{
+  "id": "023_trinity_4102_sham_mode",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4102,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d1_s4102_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\local_lateral\\50a64d30c70b\\023_trinity_4102_sham_mode\\spec.json",
+  "treatment": "sham_mode",
+  "node": "cluster_10560858054_11707460716_1698055324_2694706126",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\058_load_trinity\\spec.json"
+}

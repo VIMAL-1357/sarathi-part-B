@@ -1,0 +1,22 @@
+{
+  "area": "domlur",
+  "mode": "held_out_runtime_check",
+  "seed": 11,
+  "seconds": 700.0,
+  "choices": [
+    0,
+    256
+  ],
+  "reward": -13.554999999999998,
+  "controller": "message_maxp",
+  "eval_seed": 9005,
+  "demand": 1.0,
+  "routes_sha256": "9b58f96ccc04b3c05ac3f733e0b2e6dab472969d2d86b3abc935ab3a0f2c3f6e",
+  "completed": 506,
+  "completed_delay_s": 35.09553781986057,
+  "running": 426,
+  "insertion_backlog": 3,
+  "collision_events": 17,
+  "limitation": "Short fixed horizon, no drain period; completed delay excludes final simulation step",
+  "communication_paths": 2
+}

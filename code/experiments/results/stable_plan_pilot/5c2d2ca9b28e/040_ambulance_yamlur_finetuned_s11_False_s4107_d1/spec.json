@@ -1,0 +1,22 @@
+{
+  "id": "040_ambulance_yamlur_finetuned_s11_False_s4107_d1",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4107,
+  "controller": "ppo",
+  "category": "ambulance_pilot",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\ambulance_yamlur.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\train_s11\\finetuned.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\stable_plan_pilot\\5c2d2ca9b28e\\040_ambulance_yamlur_finetuned_s11_False_s4107_d1\\spec.json",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json",
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\001_s4102_d1\\spec.json",
+  "phase_treatment": "selective_protected_turn",
+  "plan_treatment": "current",
+  "model_label": "ambulance_yamlur_finetuned_s11_False",
+  "priority": false,
+  "ambulance_route": "yamlur"
+}

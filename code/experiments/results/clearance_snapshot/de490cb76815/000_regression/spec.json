@@ -1,0 +1,15 @@
+{
+  "id": "000_regression",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\old_airport_road_d1_s4101_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\clearance_snapshot\\de490cb76815\\000_regression\\spec.json",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\014_load_old_airport_road\\spec.json"
+}

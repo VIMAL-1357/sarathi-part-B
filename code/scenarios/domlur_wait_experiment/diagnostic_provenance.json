@@ -1,0 +1,6 @@
+{
+  "source_scenario": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\domlur_gap1_experiment",
+  "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+  "sole_change": "jmAdvance: default 1 -> explicit 0 for all active vehicle types",
+  "scope": "Reduced pair supports this experiment; full traffic and independent seeds still required"
+}

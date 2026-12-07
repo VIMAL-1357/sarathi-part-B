@@ -1,0 +1,248 @@
+schema_version: 1
+name: trinity
+description: User-selected OpenStreetMap area [12.9665, 77.6125, 12.979500000000002,
+  77.6255] (left-hand traffic), 9 signals named by their streets. Demand, phase splits
+  and behaviour are provisional. Not a calibrated model.
+network:
+  source: osm
+  raw_net_file: osm.net.xml
+  communication_paths:
+  - from: GS_cluster_12452722450_12452722458
+    to: GS_12144693926
+    from_node: cluster_12452722450_12452722458
+    to_node: '12144693926'
+    edges:
+    - '38522161'
+    - 328349209#0
+  - from: GS_cluster_10076140416_11432437452_12632082427_7697940571
+    to: GS_cluster_10075533183_11432437448_11432458994_11432458996
+    from_node: cluster_10076140416_11432437452_12632082427_7697940571
+    to_node: cluster_10075533183_11432437448_11432458994_11432458996
+    edges:
+    - 36967442#0
+  - from: GS_cluster_10123938477_1837783518_4772576249_4772576254
+    to: GS_cluster_10076140416_11432437452_12632082427_7697940571
+    from_node: cluster_10123938477_1837783518_4772576249_4772576254
+    to_node: cluster_10076140416_11432437452_12632082427_7697940571
+    edges:
+    - 91890605#0
+  - from: GS_cluster_10076140416_11432437452_12632082427_7697940571
+    to: GS_cluster_10123938477_1837783518_4772576249_4772576254
+    from_node: cluster_10076140416_11432437452_12632082427_7697940571
+    to_node: cluster_10123938477_1837783518_4772576249_4772576254
+    edges:
+    - 224621537#0
+  - from: cluster_10784153212_11707402967_11707460669_2999494951
+    to: GS_cluster_12452722450_12452722458
+    from_node: cluster_10784153212_11707402967_11707460669_2999494951
+    to_node: cluster_12452722450_12452722458
+    edges:
+    - 638541493#1
+    - '763183692'
+    - 638541497#0
+    - 638541497#2
+  - from: cluster_10784153212_11707402967_11707460669_2999494951
+    to: GS_cluster_12460840938_12460840939
+    from_node: cluster_10784153212_11707402967_11707460669_2999494951
+    to_node: cluster_12460840938_12460840939
+    edges:
+    - 327550407#0
+  - from: GS_cluster_12460840938_12460840939
+    to: cluster_10012687829_12550783786_12550783792_12550784915_#1more
+    from_node: cluster_12460840938_12460840939
+    to_node: cluster_10012687829_12550783786_12550783792_12550784915_#1more
+    edges:
+    - 27946093#0
+  - from: GS_cluster_12452722450_12452722458
+    to: cluster_10784153212_11707402967_11707460669_2999494951
+    from_node: cluster_12452722450_12452722458
+    to_node: cluster_10784153212_11707402967_11707460669_2999494951
+    edges:
+    - '1259587204'
+    - 157571651#0
+    - 157571651#1
+    - 132782110#1
+    - '1148421491'
+  bbox:
+  - 12.9665
+  - 77.6125
+  - 12.979500000000002
+  - 77.6255
+  osm_date: '2026-11-11'
+  signals:
+    bhaskaran_road_x_halasuru_road: GS_12144693926
+    dickenson_road_x_mahatma_gandhi_road: GS_cluster_10075533183_11432437448_11432458994_11432458996
+    cubbon_road_x_dickenson_road: GS_cluster_10076140416_11432437452_12632082427_7697940571
+    dickenson_road_x_halasuru_road: GS_cluster_10123938477_1837783518_4772576249_4772576254
+    swamy_vivekananda_road: GS_cluster_12452722450_12452722458
+    magrath_road_x_richmond_road: GS_cluster_12460840938_12460840939
+    hal_old_airport_road_x_victoria_road: GS_cluster_1434179298_1592757557
+    signal: cluster_10012687829_12550783786_12550783792_12550784915_#1more
+    richmond_road_x_trinity_church_road: cluster_10784153212_11707402967_11707460669_2999494951
+  btp_cycle_s: {}
+simulation:
+  step_length_s: 0.5
+  lateral_resolution_m: 0.4
+  halt_speed_mps: 0.3
+safety:
+  min_green_s: 10
+  max_green_s: 60
+  yellow_s: 3
+  all_red_s: 2
+  decision_interval_s: 5
+traffic:
+  modal_split:
+    bike: 0.365
+    auto: 0.082
+    car: 0.406
+    lcv: 0.054
+    bus: 0.05
+    truck: 0.043
+  entering_veh_per_hour: 5880.0
+  hourly_profile:
+  - 0.1
+  - 0.06
+  - 0.05
+  - 0.05
+  - 0.08
+  - 0.18
+  - 0.35
+  - 0.65
+  - 0.9
+  - 1.0
+  - 0.85
+  - 0.6
+  - 0.5
+  - 0.5
+  - 0.55
+  - 0.6
+  - 0.75
+  - 0.95
+  - 1.0
+  - 0.9
+  - 0.65
+  - 0.45
+  - 0.3
+  - 0.18
+  entry_lanes: 22
+behaviour:
+  active: filtering
+  profiles:
+    literature:
+      all:
+        impatience: 0.6
+        jm_timegap_minor_s: 0.5
+    filtering:
+      all:
+        impatience: 0.6
+        jm_timegap_minor_s: 0.5
+      bike:
+        min_gap_m: 0.5
+        min_lateral_gap_m: 0.15
+        lc_pushy: 1.0
+        lc_assertive: 5
+        lc_speed_gain: 10
+        lc_keep_right: 0
+        max_speed_lat_mps: 1.5
+        lc_max_speed_lat_standing_mps: 1.0
+      auto:
+        lateral_alignment: right
+      car:
+        lateral_alignment: right
+      lcv:
+        lateral_alignment: right
+      bus:
+        lateral_alignment: right
+      truck:
+        lateral_alignment: right
+    lane_disciplined:
+      all:
+        lateral_alignment: center
+        lc_sublane: 0.0
+        lc_pushy: 0.0
+        min_lateral_gap_m: 1.5
+        impatience: 0.0
+vehicles:
+  bike:
+    vclass: motorcycle
+    length_m: 2.0
+    width_m: 0.75
+    min_gap_m: 1.0
+    accel_mps2: 3.0
+    decel_mps2: 4.5
+    max_speed_mps: 16.7
+    speed_factor: norm(1.0,0.15)
+    lateral_alignment: arbitrary
+    min_lateral_gap_m: 0.35
+    lc_sublane: 1.0
+    lc_pushy: 0.35
+  auto:
+    vclass: passenger
+    length_m: 3.0
+    width_m: 1.4
+    min_gap_m: 1.0
+    accel_mps2: 1.8
+    decel_mps2: 4.0
+    max_speed_mps: 13.9
+    speed_factor: norm(0.9,0.1)
+    lateral_alignment: arbitrary
+    min_lateral_gap_m: 0.45
+    lc_sublane: 0.8
+    lc_pushy: 0.25
+  car:
+    vclass: passenger
+    length_m: 4.4
+    width_m: 1.8
+    min_gap_m: 1.5
+    accel_mps2: 2.4
+    decel_mps2: 4.5
+    max_speed_mps: 19.4
+    speed_factor: norm(1.0,0.1)
+    lateral_alignment: center
+    min_lateral_gap_m: 0.5
+  lcv:
+    vclass: delivery
+    length_m: 6.0
+    width_m: 2.0
+    min_gap_m: 1.7
+    accel_mps2: 1.5
+    decel_mps2: 3.8
+    max_speed_mps: 15.0
+    speed_factor: norm(0.95,0.08)
+    lateral_alignment: center
+    min_lateral_gap_m: 0.55
+  bus:
+    vclass: bus
+    length_m: 12.0
+    width_m: 2.5
+    min_gap_m: 2.0
+    accel_mps2: 1.1
+    decel_mps2: 3.5
+    max_speed_mps: 13.9
+    speed_factor: norm(0.9,0.05)
+    lateral_alignment: center
+    min_lateral_gap_m: 0.6
+  truck:
+    vclass: truck
+    length_m: 9.5
+    width_m: 2.4
+    min_gap_m: 2.0
+    accel_mps2: 1.0
+    decel_mps2: 3.5
+    max_speed_mps: 13.9
+    speed_factor: norm(0.9,0.05)
+    lateral_alignment: center
+    min_lateral_gap_m: 0.6
+pcu:
+  active: project_baseline
+  factor_sets:
+    project_baseline:
+      status: sourced-not-calibrated
+      source: IRC-derived project baseline; see docs/assumptions.md
+      factors:
+        bike: 0.5
+        auto: 1.2
+        car: 1.0
+        lcv: 1.4
+        bus: 3.0
+        truck: 3.0

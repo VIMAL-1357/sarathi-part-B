@@ -1,0 +1,21 @@
+{
+  "id": "011_combined_rotation_s4108_d1",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4108,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\routes\\old_airport_road_s4108_d1.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\e964f6d6e2fa\\011_combined_rotation_s4108_d1\\spec.json",
+  "scenario_manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\e964f6d6e2fa\\scenarios\\combined\\corridor.yaml",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json",
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\009_s4108_d1_combined\\spec.json",
+  "phase_treatment": "selective_protected_turn",
+  "plan_treatment": "combined",
+  "rotation_treatment": "combined_rotation"
+}

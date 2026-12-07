@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-06T21:09:20.407068+05:30 by Eclipse SUMO libsumo 1.29.0
+<libsumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="E:\final yr project\zorvik-plume-7q\code\scenarios\old_airport_road\corridor.net.xml"/>
+        <route-files value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\7d5ab1606c26\routes\old_airport_road_d0.25_s4301_c120_normal.xml"/>
+        <additional-files value="E:\final yr project\zorvik-plume-7q\code\scenarios\old_airport_road\vtypes.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\7d5ab1606c26\038_lifecycle_old_airport_road\trips_0.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+    </output>
+
+    <time>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <lateral-resolution value="0.4"/>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <collision.mingap-factor value="0"/>
+        <time-to-teleport value="600"/>
+    </processing>
+
+    <report>
+        <no-warnings value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="4301"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+    </gui_only>
+
+</libsumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="h8_0" depart="8.00" departLane="28451872_0" departPos="12.10" departPosLat="-0.15" departSpeed="13.90" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="172.00" routeLength="2243.60" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="7.64" rerouteNo="0" devices="tripinfo_h8_0" vType="bus" speedFactor="0.88" vaporized="end"/>
+    <tripinfo id="h8_1" depart="11.00" departLane="1086240289#0_0" departPos="4.50" departPosLat="0.50" departSpeed="12.08" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="169.00" routeLength="2312.49" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="21.43" rerouteNo="0" devices="tripinfo_h8_1" vType="car" speedFactor="1.09" vaporized="end"/>
+    <tripinfo id="h8_2" depart="18.00" departLane="31231534_0" departPos="2.10" departPosLat="0.75" departSpeed="16.70" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="162.00" routeLength="1624.19" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="17.19" rerouteNo="0" devices="tripinfo_h8_2" vType="bike" speedFactor="0.97" vaporized=""/>
+    <tripinfo id="h8_3" depart="24.00" departLane="1157601022_1" departPos="3.10" departPosLat="0.39" departSpeed="13.90" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="156.00" routeLength="1676.82" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="8.14" rerouteNo="0" devices="tripinfo_h8_3" vType="auto" speedFactor="0.97" vaporized=""/>
+    <tripinfo id="h8_4" depart="25.00" departLane="208944724#0_0" departPos="3.10" departPosLat="-0.12" departSpeed="13.90" departDelay="0.67" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="155.00" routeLength="2070.75" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="5.03" rerouteNo="0" devices="tripinfo_h8_4" vType="auto" speedFactor="0.86" vaporized="end"/>
+    <tripinfo id="h8_5" depart="28.00" departLane="1086240289#0_0" departPos="2.10" departPosLat="-0.95" departSpeed="11.64" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="152.00" routeLength="1833.00" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="18.20" rerouteNo="0" devices="tripinfo_h8_5" vType="bike" speedFactor="1.05" vaporized="end"/>
+    <tripinfo id="h8_6" depart="35.00" departLane="165830057#0_0" departPos="4.50" departPosLat="0.22" departSpeed="19.40" departDelay="0.67" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="145.00" routeLength="2518.95" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="10.12" rerouteNo="0" devices="tripinfo_h8_6" vType="car" speedFactor="1.01" vaporized="end"/>
+    <tripinfo id="h8_7" depart="42.00" departLane="173431799#0_0" departPos="2.10" departPosLat="0.66" departSpeed="16.70" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="138.00" routeLength="2087.20" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="10.41" rerouteNo="0" devices="tripinfo_h8_7" vType="bike" speedFactor="1.04" vaporized="end"/>
+    <tripinfo id="h8_8" depart="43.00" departLane="118004575#0_0" departPos="3.10" departPosLat="-0.54" departSpeed="13.90" departDelay="0.67" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="137.00" routeLength="1212.53" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="14.60" rerouteNo="0" devices="tripinfo_h8_8" vType="auto" speedFactor="0.73" vaporized="end"/>
+    <tripinfo id="h8_9" depart="46.00" departLane="796856950#0_0" departPos="4.50" departPosLat="-0.48" departSpeed="19.40" departDelay="0.67" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="134.00" routeLength="2048.48" waitingTime="11.00" waitingCount="1" stopTime="0.00" timeLoss="26.48" rerouteNo="0" devices="tripinfo_h8_9" vType="car" speedFactor="0.94" vaporized="end"/>
+    <tripinfo id="h8_10" depart="69.00" departLane="-135265524#4_0" departPos="2.10" departPosLat="1.07" departSpeed="16.70" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="111.00" routeLength="1560.28" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="13.50" rerouteNo="0" devices="tripinfo_h8_10" vType="bike" speedFactor="0.88" vaporized="end"/>
+    <tripinfo id="h8_11" depart="88.00" departLane="-135265524#4_0" departPos="4.50" departPosLat="-0.63" departSpeed="19.40" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="92.00" routeLength="1626.23" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="6.20" rerouteNo="0" devices="tripinfo_h8_11" vType="car" speedFactor="0.97" vaporized="end"/>
+    <tripinfo id="h8_12" depart="92.00" departLane="399000523#0_1" departPos="0.20" departPosLat="0.18" departSpeed="13.90" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="88.00" routeLength="1167.14" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.03" rerouteNo="0" devices="tripinfo_h8_12" vType="auto" speedFactor="0.95" vaporized="end"/>
+    <tripinfo id="h8_13" depart="98.00" departLane="-28914115#13_0" departPos="3.10" departPosLat="0.62" departSpeed="13.90" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="82.00" routeLength="971.13" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="9.07" rerouteNo="0" devices="tripinfo_h8_13" vType="auto" speedFactor="0.83" vaporized="end"/>
+    <tripinfo id="h8_14" depart="98.00" departLane="23001816#0_0" departPos="3.10" departPosLat="0.31" departSpeed="13.90" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="82.00" routeLength="1087.85" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="2.74" rerouteNo="0" devices="tripinfo_h8_14" vType="auto" speedFactor="1.00" vaporized="end"/>
+    <tripinfo id="h8_15" depart="100.00" departLane="112137006#0_0" departPos="2.10" departPosLat="1.11" departSpeed="16.70" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="80.00" routeLength="1193.91" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="7.03" rerouteNo="0" devices="tripinfo_h8_15" vType="bike" speedFactor="1.03" vaporized="end"/>
+    <tripinfo id="h8_16" depart="100.00" departLane="1157601022_0" departPos="2.10" departPosLat="1.20" departSpeed="16.70" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="80.00" routeLength="1156.19" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="8.73" rerouteNo="0" devices="tripinfo_h8_16" vType="bike" speedFactor="1.01" vaporized="end"/>
+    <tripinfo id="h8_17" depart="101.00" departLane="796856950#0_0" departPos="12.10" departPosLat="-0.00" departSpeed="13.90" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="79.00" routeLength="1006.87" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="5.56" rerouteNo="0" devices="tripinfo_h8_17" vType="bus" speedFactor="0.86" vaporized="end"/>
+    <tripinfo id="h8_18" depart="102.00" departLane="208944724#0_0" departPos="2.10" departPosLat="0.79" departSpeed="16.70" departDelay="0.67" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="78.00" routeLength="1227.51" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.50" rerouteNo="0" devices="tripinfo_h8_18" vType="bike" speedFactor="0.94" vaporized="end"/>
+    <tripinfo id="h8_19" depart="103.00" departLane="208944724#0_0" departPos="4.50" departPosLat="-0.14" departSpeed="13.75" departDelay="1.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="77.00" routeLength="1419.72" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="2.82" rerouteNo="0" devices="tripinfo_h8_19" vType="car" speedFactor="1.05" vaporized="end"/>
+    <tripinfo id="h8_20" depart="111.00" departLane="1157601022_1" departPos="2.10" departPosLat="-0.23" departSpeed="16.70" departDelay="0.33" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="69.00" routeLength="625.87" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="7.50" rerouteNo="0" devices="tripinfo_h8_20" vType="bike" speedFactor="0.81" vaporized="end"/>
+    <tripinfo id="h8_21" depart="112.00" departLane="27228687_2" departPos="3.10" departPosLat="0.70" departSpeed="13.90" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="68.00" routeLength="899.36" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="2.30" rerouteNo="0" devices="tripinfo_h8_21" vType="auto" speedFactor="0.87" vaporized="end"/>
+    <tripinfo id="h8_22" depart="115.00" departLane="29148282#0_1" departPos="2.10" departPosLat="0.85" departSpeed="16.70" departDelay="0.00" arrival="-1.00" arrivalLane="" arrivalPos="-1.00" arrivalPosLat="0.00" arrivalSpeed="-1.00" duration="65.00" routeLength="1024.74" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="2.64" rerouteNo="0" devices="tripinfo_h8_22" vType="bike" speedFactor="1.02" vaporized="end"/>
+</tripinfos>

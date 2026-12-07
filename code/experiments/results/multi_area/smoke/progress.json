@@ -1,0 +1,140 @@
+[
+  {
+    "area": "old_airport_road",
+    "mode": "train",
+    "seed": 11,
+    "steps": 32,
+    "visits": {
+      "13392231547": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s11_train_old_airport_road",
+    "communication_paths": 1
+  },
+  {
+    "area": "trinity",
+    "mode": "train",
+    "seed": 11,
+    "steps": 32,
+    "visits": {
+      "GS_12144693926": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s11_train_trinity",
+    "communication_paths": 0
+  },
+  {
+    "area": "silk_board",
+    "mode": "train",
+    "seed": 11,
+    "steps": 32,
+    "visits": {
+      "GS_cluster_10282769895_10775075568_11964440742_11964440743": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s11_train_silk_board",
+    "communication_paths": 0
+  },
+  {
+    "area": "domlur",
+    "mode": "held_out_runtime_check",
+    "seed": 11,
+    "seconds": 100.0,
+    "choices": [
+      0,
+      16
+    ],
+    "reward": -0.104,
+    "limitation": "Not a paired baseline evaluation",
+    "communication_paths": 0
+  },
+  {
+    "area": "old_airport_road",
+    "mode": "train",
+    "seed": 22,
+    "steps": 32,
+    "visits": {
+      "13392231547": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s22_train_old_airport_road",
+    "communication_paths": 1
+  },
+  {
+    "area": "trinity",
+    "mode": "train",
+    "seed": 22,
+    "steps": 32,
+    "visits": {
+      "GS_12144693926": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s22_train_trinity",
+    "communication_paths": 0
+  },
+  {
+    "area": "silk_board",
+    "mode": "train",
+    "seed": 22,
+    "steps": 32,
+    "visits": {
+      "GS_cluster_10282769895_10775075568_11964440742_11964440743": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s22_train_silk_board",
+    "communication_paths": 0
+  },
+  {
+    "area": "domlur",
+    "mode": "held_out_runtime_check",
+    "seed": 22,
+    "seconds": 100.0,
+    "choices": [
+      16,
+      0
+    ],
+    "reward": -0.104,
+    "limitation": "Not a paired baseline evaluation",
+    "communication_paths": 0
+  },
+  {
+    "area": "old_airport_road",
+    "mode": "train",
+    "seed": 33,
+    "steps": 32,
+    "visits": {
+      "13392231547": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s33_train_old_airport_road",
+    "communication_paths": 1
+  },
+  {
+    "area": "trinity",
+    "mode": "train",
+    "seed": 33,
+    "steps": 32,
+    "visits": {
+      "GS_12144693926": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s33_train_trinity",
+    "communication_paths": 0
+  },
+  {
+    "area": "silk_board",
+    "mode": "train",
+    "seed": 33,
+    "steps": 32,
+    "visits": {
+      "GS_cluster_10282769895_10775075568_11964440742_11964440743": 1
+    },
+    "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\smoke\\s33_train_silk_board",
+    "communication_paths": 0
+  },
+  {
+    "area": "domlur",
+    "mode": "held_out_runtime_check",
+    "seed": 33,
+    "seconds": 100.0,
+    "choices": [
+      0,
+      16
+    ],
+    "reward": -0.104,
+    "limitation": "Not a paired baseline evaluation",
+    "communication_paths": 0
+  }
+]

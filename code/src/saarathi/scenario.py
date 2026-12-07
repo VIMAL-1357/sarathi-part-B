@@ -49,6 +49,11 @@ class Scenario:
             return [str(t) for t in self.network["signals"].values()]
         return [f"J{i}" for i in range(1, int(self.network["junctions"]) + 1)]
 
+    @property
+    def corridor_links(self) -> list[dict[str, str]]:
+        """Directed adjacent junction links declared by the scenario."""
+        return list(self.network.get("corridor_links", []))
+
     def vehicle_types(self, profile: str | None = None) -> dict[str, dict[str, Any]]:
         """Vehicle attributes with a behaviour profile's overrides applied."""
         behaviour = self.data.get("behaviour", {})
@@ -104,6 +109,16 @@ def _validate(data: Any, path: Path) -> None:
         for key in ("spacing_m", "side_road_length_m", "main_lanes", "side_lanes"):
             if float(network.get(key, 0)) <= 0:
                 raise ValueError(f"{path}: network.{key} must be positive")
+    junction_ids = ([str(t) for t in network.get("signals", {}).values()]
+                    if network.get("source") == "osm" else
+                    [f"J{i}" for i in range(1, int(network.get("junctions", 0)) + 1)])
+    for link in network.get("corridor_links", []):
+        if not isinstance(link, dict) or not {"from", "to", "edge"} <= set(link):
+            raise ValueError(f"{path}: each corridor_links entry needs from, to and edge")
+        if link["from"] not in junction_ids or link["to"] not in junction_ids:
+            raise ValueError(f"{path}: corridor link references an unknown signal")
+        if link["from"] == link["to"]:
+            raise ValueError(f"{path}: corridor link must connect distinct signals")
     behaviour = data.get("behaviour")
     if behaviour and behaviour.get("active") not in behaviour.get("profiles", {}):
         raise ValueError(f"{path}: behaviour.active must name a profile")

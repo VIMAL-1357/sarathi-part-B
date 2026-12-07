@@ -1,0 +1,379 @@
+{
+  "area": "domlur",
+  "mode": "held_out_runtime_check",
+  "seed": 0,
+  "seconds": 1300.0,
+  "choices": [
+    0,
+    496
+  ],
+  "reward": -4.791999999999998,
+  "controller": "message_maxp",
+  "eval_seed": 10005,
+  "demand": 0.6,
+  "classic_lanes": false,
+  "engine": "libsumo",
+  "simulator_version": [
+    22,
+    "SUMO 1.29.0"
+  ],
+  "local_wait_node": null,
+  "local_wait_diagnostic": null,
+  "trace_nodes": [],
+  "routes_sha256": "70f83d39318ca22b4f74dc2adc016108e239cb88ce65a561cb74aebb8908de12",
+  "completed": 545,
+  "completed_delay_s": 45.31667889908257,
+  "running": 2,
+  "insertion_backlog": 0,
+  "collision_events": 4,
+  "teleports": 1,
+  "emergency_stops": 0,
+  "residual_vehicles": [
+    {
+      "id": "h8_397",
+      "road": "464465170#0",
+      "speed": 13.456419283058494,
+      "waiting_s": 0.0
+    },
+    {
+      "id": "h8_427",
+      "road": "217565204#1",
+      "speed": 4.20157989208109,
+      "waiting_s": 0.0
+    }
+  ],
+  "shell_clearance": {
+    "GS_cluster_11337846009_11337846011": {
+      "extended_s": 1.0,
+      "stage": null,
+      "clearing": []
+    },
+    "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+      "extended_s": 4.0,
+      "stage": null,
+      "clearing": []
+    }
+  },
+  "collision_details": [
+    {
+      "time": 386.0,
+      "collider": "h8_170",
+      "victim": "h8_140",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "collision_poses": {
+        "h8_170": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_1",
+          "position": 10.354798197511855,
+          "lateral": -3.3745,
+          "speed": 11.633625975879676,
+          "type": "bike",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "464465172#0",
+            "464465172#1-AddedOnRampEdge",
+            "464465172#1",
+            "464465172#2",
+            "28709481#0",
+            "-559199991"
+          ],
+          "xy": [
+            1167.1998672164948,
+            1700.400112482072
+          ],
+          "angle": 96.21563589970434,
+          "length": 2.0,
+          "width": 0.75,
+          "speed_factor": 1.0247
+        },
+        "h8_140": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "position": 10.847266264598431,
+          "lateral": -0.6995000000000001,
+          "speed": 5.164959971979261,
+          "type": "car",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "1314297635",
+            "1314297634-AddedOnRampEdge",
+            "1314297634",
+            "1109947893#0",
+            "1149153347",
+            "464465173"
+          ],
+          "xy": [
+            1168.4415834049132,
+            1701.3986157348384
+          ],
+          "angle": 122.38614680533563,
+          "length": 4.4,
+          "width": 1.8,
+          "speed_factor": 0.9214
+        }
+      },
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    },
+    {
+      "time": 412.0,
+      "collider": "h8_187",
+      "victim": "h8_163",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "collision_poses": {
+        "h8_187": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_1",
+          "position": 0.5206013583675144,
+          "lateral": -3.3735000000000004,
+          "speed": 1.5216726770158857,
+          "type": "bike",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "1314297635",
+            "1314297634-AddedOnRampEdge",
+            "1314297634",
+            "1109947893#0",
+            "1149153347",
+            "464465173"
+          ],
+          "xy": [
+            1157.2251973814848,
+            1700.8584064201102
+          ],
+          "angle": 95.51788895128428,
+          "length": 2.0,
+          "width": 0.75,
+          "speed_factor": 1.0382
+        },
+        "h8_163": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "position": 0.7255434354029973,
+          "lateral": 0.0495000000000001,
+          "speed": 1.7266121112043038,
+          "type": "auto",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "464465172#0",
+            "464465172#1-AddedOnRampEdge",
+            "464465172#1",
+            "31229962",
+            "15802887#2-AddedOnRampEdge",
+            "15802887#2",
+            "1314297630",
+            "217565204#0-AddedOnRampEdge",
+            "217565204#0",
+            "217565204#1"
+          ],
+          "xy": [
+            1158.9535317526475,
+            1704.7501063925235
+          ],
+          "angle": 72.0551608520832,
+          "length": 3.0,
+          "width": 1.4,
+          "speed_factor": 0.8561
+        }
+      },
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "Grrrrrrryyyy"
+      }
+    },
+    {
+      "time": 656.0,
+      "collider": "h8_360",
+      "victim": "h8_382",
+      "lane": ":cluster_11337846009_11337846011_3_1",
+      "collision_poses": {
+        "h8_360": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "position": 1.35188144084362,
+          "lateral": 1.2499999999999996,
+          "speed": 2.359313717953612,
+          "type": "car",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "464465172#0",
+            "464465172#1-AddedOnRampEdge",
+            "464465172#1",
+            "31229962",
+            "15802887#2-AddedOnRampEdge",
+            "15802887#2",
+            "1314297630",
+            "217565204#0-AddedOnRampEdge",
+            "217565204#0",
+            "-431603150",
+            "24837079#1"
+          ],
+          "xy": [
+            1159.3626230307013,
+            1703.4556748704051
+          ],
+          "angle": 99.24592955455643,
+          "length": 4.4,
+          "width": 1.8,
+          "speed_factor": 0.9072
+        },
+        "h8_382": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_1",
+          "position": 1.5174056710681842,
+          "lateral": -2.4234999999999993,
+          "speed": 2.5185181848937646,
+          "type": "bike",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "464465172#0",
+            "464465172#1-AddedOnRampEdge",
+            "464465172#1",
+            "464465172#2",
+            "28709481#0",
+            "28709481#1"
+          ],
+          "xy": [
+            1158.1842504545446,
+            1699.8821989666076
+          ],
+          "angle": 91.82453955552201,
+          "length": 2.0,
+          "width": 0.75,
+          "speed_factor": 1.0211
+        }
+      },
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "Grrrrrrryyyy"
+      }
+    },
+    {
+      "time": 660.0,
+      "collider": "h8_363",
+      "victim": "h8_383",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "collision_poses": {
+        "h8_363": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "position": 0.42388171554326837,
+          "lateral": -0.7495000000000003,
+          "speed": 0.028858390780965852,
+          "type": "lcv",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "464465172#0",
+            "464465172#1-AddedOnRampEdge",
+            "464465172#1",
+            "31229962",
+            "15802887#2-AddedOnRampEdge",
+            "15802887#2",
+            "1314297630",
+            "217565204#0-AddedOnRampEdge",
+            "217565204#0",
+            "217565204#1"
+          ],
+          "xy": [
+            1158.795957092107,
+            1705.590792779788
+          ],
+          "angle": 101.86152769277786,
+          "length": 6.0,
+          "width": 2.0,
+          "speed_factor": 0.9517
+        },
+        "h8_383": {
+          "road": ":cluster_11337846009_11337846011_3",
+          "lane": ":cluster_11337846009_11337846011_3_1",
+          "position": 1.3263788285115332,
+          "lateral": -2.8495,
+          "speed": 1.8266369317960718,
+          "type": "car",
+          "route": [
+            "638531682",
+            "1199674749#0",
+            "1202767853",
+            "464465171",
+            "1280763065",
+            "1280763065-AddedOffRampEdge",
+            "464465172#0",
+            "464465172#1-AddedOnRampEdge",
+            "464465172#1",
+            "31229962",
+            "15802887#2-AddedOnRampEdge",
+            "15802887#2",
+            "1314297630",
+            "217565204#0-AddedOnRampEdge",
+            "217565204#0",
+            "217565204#1"
+          ],
+          "xy": [
+            1158.0070340713528,
+            1700.313132696754
+          ],
+          "angle": 92.74017246209539,
+          "length": 4.4,
+          "width": 1.8,
+          "speed_factor": 1.0064
+        }
+      },
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    }
+  ],
+  "demand_cutoff_s": 700.0,
+  "drain_seconds": 600.0,
+  "fully_drained": false,
+  "limitation": "Completed delay is conditional on arrival; unfinished and never-inserted trips remain censored",
+  "arrival_events": 545,
+  "scheduled_vehicles": 547,
+  "loaded_event_count": 547,
+  "scheduled_count_consistent": true,
+  "all_trip_delay_censored": true,
+  "delay_source": "SUMO tripinfo, including final-step time loss",
+  "communication_paths": 2
+}

@@ -1,0 +1,55 @@
+{
+  "drivers": [
+    {
+      "applied": 341,
+      "restored": 341,
+      "removed_active": 0,
+      "still_active": 0
+    }
+  ],
+  "events": [
+    {
+      "time_s": 199.0,
+      "collider": "h8_200",
+      "victim": "h8_119",
+      "lane": "263812623#0_1"
+    },
+    {
+      "time_s": 258.0,
+      "collider": "h8_119",
+      "victim": "h8_200",
+      "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_9_0"
+    },
+    {
+      "time_s": 259.0,
+      "collider": "h8_119",
+      "victim": "h8_200",
+      "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_9_0"
+    },
+    {
+      "time_s": 323.0,
+      "collider": "h8_104",
+      "victim": "h8_265",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_3_0"
+    },
+    {
+      "time_s": 324.0,
+      "collider": "h8_104",
+      "victim": "h8_265",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_3_0"
+    },
+    {
+      "time_s": 418.0,
+      "collider": "h8_407",
+      "victim": "h8_405",
+      "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_6_1"
+    },
+    {
+      "time_s": 419.0,
+      "collider": "h8_407",
+      "victim": "h8_405",
+      "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_6_1"
+    }
+  ],
+  "limit": "Local one-factor diagnostic; production driving/network configurations remain unchanged"
+}

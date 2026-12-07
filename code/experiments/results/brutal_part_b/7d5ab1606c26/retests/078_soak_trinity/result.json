@@ -1,0 +1,29 @@
+{
+  "spec": {
+    "id": "078_soak_trinity",
+    "area": "trinity",
+    "load": 2,
+    "seed": 4201,
+    "controller": "ppo",
+    "category": "soak",
+    "cutoff": 1800,
+    "horizon": 3600,
+    "pattern": "normal",
+    "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d2_s4201_c1800_normal.xml",
+    "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip"
+  },
+  "software_passed": false,
+  "cycles": [],
+  "error": {
+    "type": "PermissionError",
+    "message": "[WinError 5] Access is denied: 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json.tmp' -> 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json'",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py\", line 147, in main\n    obs, reward, terminated, truncated, _ = env.step(action)\n                                            ^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py\", line 69, in step\n    _, reward, terminated, truncated, info = self.corridor.step(self.choices)\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py\", line 181, in step\n    self._sim_step()\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_retest_worker.py\", line 23, in step\n    write_json(spec_path.parent/'live.json',dict(simulation_time_s=self.corridor.t,\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\run_final_part_b.py\", line 28, in write_json\n    temporary.replace(path)\n  File \"C:\\Users\\vimal\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py\", line 1376, in replace\n    os.replace(self, target)\nPermissionError: [WinError 5] Access is denied: 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json.tmp' -> 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json'\n"
+  },
+  "wall_seconds": 9.41300100000808,
+  "cpu_seconds": 7.53125,
+  "memory": {
+    "rss_mb": 330.05078125,
+    "peak_rss_mb": 330.9296875
+  },
+  "simulation_passed": false
+}

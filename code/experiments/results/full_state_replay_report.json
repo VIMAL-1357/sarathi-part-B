@@ -1,0 +1,433 @@
+{
+  "campaign": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1",
+  "attempts": 18,
+  "rows": [
+    {
+      "mode": "replay",
+      "area": "old_airport_road",
+      "variant": "control",
+      "snapshot_time": 308.0,
+      "return_code": 1,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\308_control\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "old_airport_road",
+      "variant": "control",
+      "snapshot_time": 308.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\308_continuation_control\\replay.json"
+    },
+    {
+      "mode": "replay",
+      "area": "old_airport_road",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 308.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_3_1"
+      ],
+      "removed_active_count": 217,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\308_remove_active_surroundings\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "old_airport_road",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 308.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_3_1"
+      ],
+      "removed_active_count": 217,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\308_continuation_remove_active_surroundings\\replay.json"
+    },
+    {
+      "mode": "replay",
+      "area": "old_airport_road",
+      "variant": "control",
+      "snapshot_time": 312.0,
+      "return_code": 1,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\312_control\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "old_airport_road",
+      "variant": "control",
+      "snapshot_time": 312.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\312_continuation_control\\replay.json"
+    },
+    {
+      "mode": "replay",
+      "area": "old_airport_road",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 312.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+      ],
+      "removed_active_count": 217,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\312_remove_active_surroundings\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "old_airport_road",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 312.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 316.0,
+      "target_collision_lanes": [
+        ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+      ],
+      "removed_active_count": 217,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\312_continuation_remove_active_surroundings\\replay.json"
+    },
+    {
+      "mode": "replay",
+      "area": "trinity",
+      "variant": "control",
+      "snapshot_time": 202.0,
+      "return_code": 1,
+      "initial_state_matches": false,
+      "trajectory_matches": false,
+      "target_collision_ticks": 6,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_6_2"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\202_control\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "trinity",
+      "variant": "control",
+      "snapshot_time": 202.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_6_2"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\202_continuation_control\\replay.json"
+    },
+    {
+      "mode": "replay",
+      "area": "trinity",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 202.0,
+      "return_code": 0,
+      "initial_state_matches": false,
+      "trajectory_matches": false,
+      "target_collision_ticks": 3,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_6_2"
+      ],
+      "removed_active_count": 270,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\202_remove_active_surroundings\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "trinity",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 202.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 3,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_6_2"
+      ],
+      "removed_active_count": 270,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\202_continuation_remove_active_surroundings\\replay.json"
+    },
+    {
+      "mode": "replay",
+      "area": "trinity",
+      "variant": "control",
+      "snapshot_time": 206.0,
+      "return_code": 1,
+      "initial_state_matches": false,
+      "trajectory_matches": false,
+      "target_collision_ticks": 6,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_6_2"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\206_control\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "trinity",
+      "variant": "control",
+      "snapshot_time": 206.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_6_2"
+      ],
+      "removed_active_count": 0,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\206_continuation_control\\replay.json"
+    },
+    {
+      "mode": "replay",
+      "area": "trinity",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 206.0,
+      "return_code": 0,
+      "initial_state_matches": false,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_9_0"
+      ],
+      "removed_active_count": 271,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\206_remove_active_surroundings\\replay.json"
+    },
+    {
+      "mode": "continue",
+      "area": "trinity",
+      "variant": "remove_active_surroundings",
+      "snapshot_time": 206.0,
+      "return_code": 0,
+      "initial_state_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2,
+      "first_target_collision_s": 210.0,
+      "target_collision_lanes": [
+        ":cluster_10560858054_11707460716_1698055324_2694706126_9_0"
+      ],
+      "removed_active_count": 271,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\206_continuation_remove_active_surroundings\\replay.json"
+    }
+  ],
+  "mechanisms": [
+    {
+      "area": "old_airport_road",
+      "pair": [
+        "h8_30",
+        "h8_137"
+      ],
+      "collision_time_s": 316.0,
+      "same_incoming_lane_four_seconds_before": true,
+      "before": {
+        "h8_30": {
+          "road": "1194673414",
+          "lane": "1194673414_1",
+          "position": 541.778575265759,
+          "lateral": -1.2245,
+          "speed": 0.2702091947607768,
+          "xy": [
+            2093.531338040413,
+            2323.3908639361507
+          ],
+          "angle": 91.98375349506846,
+          "type": "bike",
+          "route_index": 15
+        },
+        "h8_137": {
+          "road": "1194673414",
+          "lane": "1194673414_1",
+          "position": 541.848983619383,
+          "lateral": -0.27350000000000074,
+          "speed": 0.0,
+          "xy": [
+            2093.5688018049077,
+            2322.437996016081
+          ],
+          "angle": 93.44495425947005,
+          "type": "bike",
+          "route_index": 11
+        }
+      },
+      "at_collision": {
+        "h8_30": {
+          "road": ":cluster_11155831177_11228965364_11228965365_11228965373_5",
+          "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0",
+          "position": 1.0479510656541606,
+          "lateral": -1.2245,
+          "speed": 2.0490840241073505,
+          "xy": [
+            2095.863343251814,
+            2323.077898803076
+          ],
+          "angle": 97.94568042670645,
+          "type": "bike",
+          "route_index": 15
+        },
+        "h8_137": {
+          "road": ":cluster_11155831177_11228965364_11228965365_11228965373_3",
+          "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_3_1",
+          "position": 1.1285984477702868,
+          "lateral": -0.27350000000000074,
+          "speed": 2.1296148283872753,
+          "xy": [
+            2095.700272345542,
+            2322.3596116375315
+          ],
+          "angle": 92.11400853650115,
+          "type": "bike",
+          "route_index": 11
+        }
+      },
+      "interpretation": "Same incoming lane, different lateral positions and internal paths; candidate sublane/path interaction, not a proven calibrated correction"
+    },
+    {
+      "area": "trinity",
+      "pair": [
+        "h8_137",
+        "h8_164"
+      ],
+      "collision_time_s": 210.0,
+      "same_incoming_lane_four_seconds_before": true,
+      "before": {
+        "h8_137": {
+          "road": "1112419800",
+          "lane": "1112419800_1",
+          "position": 299.3103758237945,
+          "lateral": 1.2244999999999997,
+          "speed": 8.933640773585244,
+          "xy": [
+            1113.6732195469474,
+            797.2253221312814
+          ],
+          "angle": 93.75290882744281,
+          "type": "bike",
+          "route_index": 2
+        },
+        "h8_164": {
+          "road": "1112419800",
+          "lane": "1112419800_1",
+          "position": 295.11738333712583,
+          "lateral": -0.3995000000000002,
+          "speed": 11.719927762018376,
+          "xy": [
+            1109.5876693531086,
+            799.1208015350139
+          ],
+          "angle": 93.75290882744305,
+          "type": "truck",
+          "route_index": 2
+        }
+      },
+      "at_collision": {
+        "h8_137": {
+          "road": ":cluster_10560858054_11707460716_1698055324_2694706126_6",
+          "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_6_2",
+          "position": 1.5379322847419985,
+          "lateral": 1.2244999999999997,
+          "speed": 5.160281506078496,
+          "xy": [
+            1147.0025524758887,
+            798.3996826633701
+          ],
+          "angle": 83.63111094215245,
+          "type": "bike",
+          "route_index": 2
+        },
+        "h8_164": {
+          "road": ":cluster_10560858054_11707460716_1698055324_2694706126_9",
+          "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_9_0",
+          "position": 0.9463174712840896,
+          "lateral": -0.3995000000000002,
+          "speed": 5.39849594035871,
+          "xy": [
+            1146.325210168506,
+            799.7526057454746
+          ],
+          "angle": 86.51530874079111,
+          "type": "truck",
+          "route_index": 2
+        }
+      },
+      "interpretation": "Same incoming lane, different lateral positions and internal paths; candidate sublane/path interaction, not a proven calibrated correction"
+    }
+  ],
+  "capture_reference_checks": [
+    {
+      "area": "old_airport_road",
+      "physical_counts_match": true,
+      "queue_series_match": true
+    },
+    {
+      "area": "trinity",
+      "physical_counts_match": true,
+      "queue_series_match": true
+    }
+  ],
+  "continuation_controls_passed": 4,
+  "continuation_controls_expected": 4,
+  "loaded_controls_matching": 0,
+  "loaded_controls_expected": 4,
+  "continuation_removal_target_collisions": 4,
+  "continuation_removal_cases": 4,
+  "core_changes_since_capture": [],
+  "numerical_tolerance": 1e-07,
+  "production_safety_fix": false,
+  "official_save_load_reference": "https://sumo.dlr.de/docs/Simulation/SaveAndLoad.html",
+  "limits": [
+    "SUMO save/load omits lane-change and some car-following internal state; loaded controls fail trajectory matching",
+    "Trusted controls continue the origin process; external signal commands are replayed rather than recomputed",
+    "Removal variants remove currently active surrounding vehicles; future scheduled traffic remains and RNG draw order may change",
+    "Two pairs, two boundaries each; repeated collision ticks are not distinct collision events",
+    "No network geometry, driving profile, checkpoint or signal timing was changed in production"
+  ]
+}

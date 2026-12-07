@@ -1,0 +1,15 @@
+{
+  "id": "010_extended_drain_domlur",
+  "area": "domlur",
+  "load": 1,
+  "seed": 4102,
+  "controller": "ppo",
+  "category": "extended_drain",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\domlur_d1_s4102_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "source_case": "099_load_domlur",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\099_load_domlur\\spec.json"
+}

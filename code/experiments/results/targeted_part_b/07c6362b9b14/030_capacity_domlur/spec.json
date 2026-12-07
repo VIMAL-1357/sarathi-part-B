@@ -1,0 +1,15 @@
+{
+  "id": "030_capacity_domlur",
+  "area": "domlur",
+  "load": 6,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "capacity",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\targeted_part_b\\07c6362b9b14\\routes\\domlur_s4101_d6.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "source_case": "084_load_domlur",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\084_load_domlur\\spec.json"
+}

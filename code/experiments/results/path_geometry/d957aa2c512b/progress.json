@@ -1,0 +1,90 @@
+[
+  {
+    "id": "001_s4102_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\001_s4102_d1\\spec.json",
+    "seed": 4102,
+    "load": 1,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "000_s4101_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\000_s4101_d1\\spec.json",
+    "seed": 4101,
+    "load": 1,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 217,
+    "fully_drained": true
+  },
+  {
+    "id": "002_s4105_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\002_s4105_d4\\spec.json",
+    "seed": 4105,
+    "load": 4,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 13,
+    "completed": 589,
+    "fully_drained": false
+  },
+  {
+    "id": "004_s4106_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\004_s4106_d4\\spec.json",
+    "seed": 4106,
+    "load": 4,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 15,
+    "completed": 636,
+    "fully_drained": false
+  },
+  {
+    "id": "006_s4105_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\006_s4105_d1\\spec.json",
+    "seed": 4105,
+    "load": 1,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 186,
+    "fully_drained": true
+  },
+  {
+    "id": "003_s4105_d8",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\003_s4105_d8\\spec.json",
+    "seed": 4105,
+    "load": 8,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 33,
+    "completed": 539,
+    "fully_drained": false
+  },
+  {
+    "id": "007_s4106_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\007_s4106_d1\\spec.json",
+    "seed": 4106,
+    "load": 1,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 205,
+    "fully_drained": true
+  },
+  {
+    "id": "005_s4106_d8",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\005_s4106_d8\\spec.json",
+    "seed": 4106,
+    "load": 8,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 37,
+    "completed": 543,
+    "fully_drained": false
+  }
+]

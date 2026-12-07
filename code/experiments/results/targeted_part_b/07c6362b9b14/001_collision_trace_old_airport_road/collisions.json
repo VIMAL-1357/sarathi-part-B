@@ -1,0 +1,5621 @@
+{
+  "events": [
+    {
+      "time_s": 316.0,
+      "collider": "h8_30",
+      "victim": "h8_137",
+      "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0",
+      "type": "junction",
+      "history": [
+        {
+          "time_s": 296.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 20.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 36.0,
+              "clearing": [
+                "h8_138"
+              ]
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 11.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 26.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 21.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_131",
+                "h8_152",
+                "h8_63",
+                "h8_78"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_146"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 327.13750699867217,
+              "speed": 16.134281690395436,
+              "xy": [
+                1879.0459989577462,
+                2332.550093775188
+              ],
+              "angle": 92.63428608585636,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 473.6427564566912,
+              "speed": 15.793631187453865,
+              "xy": [
+                2025.4207047419588,
+                2325.5440371443974
+              ],
+              "angle": 92.70156038667933,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 297.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 36.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 11.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 26.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 21.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 37.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": [
+                "h8_101"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 12.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 27.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 22.0,
+              "clearing": [
+                "h8_114"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_131",
+                "h8_152",
+                "h8_63",
+                "h8_78"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_146"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 343.54249672486907,
+              "speed": 16.404989726196916,
+              "xy": [
+                1895.4376860220063,
+                2331.7836292818815
+              ],
+              "angle": 92.70479323882813,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 489.1328620802335,
+              "speed": 15.49010562354233,
+              "xy": [
+                2040.8974495111788,
+                2324.813749958832
+              ],
+              "angle": 92.70156038666633,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 298.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 37.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 12.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 27.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 22.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 38.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 13.0,
+              "clearing": [
+                "h8_36"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 28.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 23.0,
+              "clearing": [
+                "h8_114"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_131",
+                "h8_152"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_146"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 359.2069303996625,
+              "speed": 15.664433674793415,
+              "xy": [
+                1911.0885667830405,
+                2331.044240245928
+              ],
+              "angle": 92.70479323882813,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 505.7847172865135,
+              "speed": 16.651855206280015,
+              "xy": [
+                2057.534941806255,
+                2324.0286916274954
+              ],
+              "angle": 92.70156038667965,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 299.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 38.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 13.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 28.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 23.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 39.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 14.0,
+              "clearing": [
+                "h8_36"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 29.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 24.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_131",
+                "h8_152",
+                "h8_61"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_146"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 374.9842040069165,
+              "speed": 15.777273607254028,
+              "xy": [
+                1926.8521898470963,
+                2330.299524965145
+              ],
+              "angle": 92.70479323882813,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 520.2698582257638,
+              "speed": 14.48514093925028,
+              "xy": [
+                2072.00758871463,
+                2323.345783901355
+              ],
+              "angle": 92.70156038667903,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 300.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 39.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 14.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 29.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 24.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 15.0,
+              "clearing": [
+                "h8_36"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 30.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": [
+                "h8_156"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_131",
+                "h8_165",
+                "h8_61"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_146"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 390.6120267213957,
+              "speed": 15.627822714479194,
+              "xy": [
+                1942.4664913237261,
+                2329.561864031414
+              ],
+              "angle": 92.70479323882813,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 531.2109958571947,
+              "speed": 10.941137631430925,
+              "xy": [
+                2082.935857656053,
+                2322.854418974595
+              ],
+              "angle": 92.00487599251879,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 301.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 40.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrryyyrrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 15.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 30.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 41.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrryyyrrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 15.0,
+              "clearing": [
+                "h8_36"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 31.0,
+              "clearing": [
+                "h8_134"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 26.0,
+              "clearing": [
+                "h8_156"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_165"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_146"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 405.3181909343992,
+              "speed": 14.70616421300349,
+              "xy": [
+                1957.159931720507,
+                2328.867707012669
+              ],
+              "angle": 92.70479323882813,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 537.6521334886256,
+              "speed": 6.441137631430925,
+              "xy": [
+                2089.3751873471497,
+                2322.6342802847175
+              ],
+              "angle": 91.98375349508147,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 302.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 41.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrryyyrrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 15.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 31.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 26.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 42.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrryyyrrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 15.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 32.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 27.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_165",
+                "h8_168",
+                "h8_178"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 421.1808039706266,
+              "speed": 15.862613036227412,
+              "xy": [
+                1973.008820377613,
+                2328.118963559567
+              ],
+              "angle": 92.70479323882843,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.7208754993752,
+              "speed": 4.068742010749564,
+              "xy": [
+                2093.442503985828,
+                2322.49340116092
+              ],
+              "angle": 91.98375349508147,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 303.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 42.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrryyyrrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 15.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 32.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 27.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 43.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_166"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 15.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 33.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 28.0,
+              "clearing": [
+                "h8_38"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_141",
+                "h8_178",
+                "h8_8"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 436.73346507414703,
+              "speed": 15.552661103520464,
+              "xy": [
+                1988.5480252733294,
+                2327.384850387104
+              ],
+              "angle": 92.70479323882813,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.7873600672544,
+              "speed": 0.06648456787926074,
+              "xy": [
+                2093.508965262664,
+                2322.491099150214
+              ],
+              "angle": 91.98375349508147,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 304.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 43.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 15.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 33.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 28.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 44.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_166"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 15.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 34.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 29.0,
+              "clearing": [
+                "h8_38"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": [
+                "h8_141",
+                "h8_178",
+                "h8_8"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 452.29444116945837,
+              "speed": 15.560976095311343,
+              "xy": [
+                2004.0955401885142,
+                2326.650900256143
+              ],
+              "angle": 92.70156038666663,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.8384530593983,
+              "speed": 0.05109299214378211,
+              "xy": [
+                2093.5600403557805,
+                2322.4893300687763
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 305.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 44.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 15.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 34.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 29.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 45.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_166"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 30.0,
+              "clearing": [
+                "h8_38"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_141",
+                "h8_142"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 468.8234035702468,
+              "speed": 16.52896240078844,
+              "xy": [
+                2020.6479290348552,
+                2326.670247184024
+              ],
+              "angle": 89.9323423182768,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.8446676794567,
+              "speed": 0.006214620058487228,
+              "xy": [
+                2093.5662527987174,
+                2322.4891148891884
+              ],
+              "angle": 91.98375349508147,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 306.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 45.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 30.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 46.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": [
+                "h8_97"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 31.0,
+              "clearing": [
+                "h8_38"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_142"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 11.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 484.99731074944594,
+              "speed": 16.17390717919916,
+              "xy": [
+                2036.8078855527165,
+                2325.9077219023666
+              ],
+              "angle": 92.70156038667933,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.8487184686006,
+              "speed": 0.004050789143891277,
+              "xy": [
+                2093.5703021687787,
+                2322.488974631678
+              ],
+              "angle": 91.98375349508147,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 307.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 46.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 31.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 11.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 47.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 32.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 12.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 501.2481208809231,
+              "speed": 16.25081013147719,
+              "xy": [
+                2053.0446786908906,
+                2325.1415710004617
+              ],
+              "angle": 92.70156038667965,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.00026515078239907095,
+              "xy": [
+                2093.5705672266727,
+                2322.488965450902
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 308.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 47.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 32.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "yyyrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 12.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 48.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 33.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 13.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 517.6794158036867,
+              "speed": 16.43129492276348,
+              "xy": [
+                2069.4618009447827,
+                2324.366911071345
+              ],
+              "angle": 92.70156038667965,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5705672266727,
+                2322.488965450902
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 309.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 48.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 33.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 13.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 49.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 34.0,
+              "clearing": [
+                "h8_5"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 14.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 529.6107107264502,
+              "speed": 11.931294922763481,
+              "xy": [
+                2081.3662586609125,
+                2323.8075966731703
+              ],
+              "angle": 92.6320187728348,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5705672266727,
+                2322.488965450902
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 310.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 49.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 34.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 14.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 50.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": [
+                "h8_5"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 537.2134817683515,
+              "speed": 7.602771041901338,
+              "xy": [
+                2088.967843798195,
+                2323.5489290998476
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5705672266727,
+                2322.488965450902
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 311.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 50.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 51.0,
+              "clearing": [
+                "h8_108"
+              ]
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 36.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.5083660709981,
+              "speed": 4.294884302646652,
+              "xy": [
+                2093.261223506026,
+                2323.400219858571
+              ],
+              "angle": 91.98375349506891,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5688018049077,
+                2322.437996016081
+              ],
+              "angle": 93.44495425947005,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 312.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 51.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 36.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 52.0,
+              "clearing": [
+                "h8_108"
+              ]
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 37.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.778575265759,
+              "speed": 0.2702091947607768,
+              "xy": [
+                2093.531338040413,
+                2323.3908639361507
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5688018049077,
+                2322.437996016081
+              ],
+              "angle": 93.44495425947005,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 313.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 52.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 37.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 53.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 38.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.8415787094657,
+              "speed": 0.06300344370676925,
+              "xy": [
+                2093.594319412593,
+                2323.388682458455
+              ],
+              "angle": 91.98375349506846,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5688018049077,
+                2322.437996016081
+              ],
+              "angle": 93.44495425947005,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 314.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 53.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 38.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 54.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 39.0,
+              "clearing": [
+                "h8_152"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.8483818070493,
+              "speed": 0.006803097583600747,
+              "xy": [
+                2093.601120126898,
+                2323.388446902987
+              ],
+              "angle": 91.98375349508193,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5688018049077,
+                2322.437996016081
+              ],
+              "angle": 93.44495425947005,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 315.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 54.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 39.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 55.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": [
+                "h8_152"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.8488670415468,
+              "speed": 0.0004852344973819285,
+              "xy": [
+                2093.601605191407,
+                2323.38843010187
+              ],
+              "angle": 91.98375349508147,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": "1194673414",
+              "lane": "1194673414_1",
+              "position": 541.848983619383,
+              "speed": 0.0,
+              "xy": [
+                2093.5688018049077,
+                2322.437996016081
+              ],
+              "angle": 93.44495425947005,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 316.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 55.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "yyyrrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrryyyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 40.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 56.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_137",
+                "h8_153",
+                "h8_30",
+                "h8_70",
+                "h8_88"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "yyyrrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrryyyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_207",
+                "h8_71"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_30": {
+              "road": ":cluster_11155831177_11228965364_11228965365_11228965373_5",
+              "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0",
+              "position": 1.0479510656541606,
+              "speed": 2.0490840241073505,
+              "xy": [
+                2095.863343251814,
+                2323.077898803076
+              ],
+              "angle": 97.94568042670645,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_137": {
+              "road": ":cluster_11155831177_11228965364_11228965365_11228965373_3",
+              "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_3_1",
+              "position": 1.1285984477702868,
+              "speed": 2.1296148283872753,
+              "xy": [
+                2095.700272345542,
+                2322.3596116375315
+              ],
+              "angle": 92.11400853650115,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        }
+      ]
+    },
+    {
+      "time_s": 329.0,
+      "collider": "h8_176",
+      "victim": "h8_173",
+      "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0",
+      "type": "junction",
+      "history": [
+        {
+          "time_s": 309.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 48.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 33.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 13.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 49.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 34.0,
+              "clearing": [
+                "h8_5"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 14.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1312040399#0",
+              "lane": "1312040399#0_1",
+              "position": 453.0409410163338,
+              "speed": 15.388969289301894,
+              "xy": [
+                6411.529758259976,
+                2004.015325429078
+              ],
+              "angle": 260.0670108563318,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 65.59717185822757,
+              "speed": 15.415195481665432,
+              "xy": [
+                6321.281875482858,
+                1988.2184231005658
+              ],
+              "angle": 258.73054493323497,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 310.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 49.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 34.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 14.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 50.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 35.0,
+              "clearing": [
+                "h8_5"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1312040399#0",
+              "lane": "1312040399#0_1",
+              "position": 469.1555775712288,
+              "speed": 16.114636554894968,
+              "xy": [
+                6395.727364770822,
+                2001.0172909064609
+              ],
+              "angle": 258.3151607618543,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 81.21450486345658,
+              "speed": 15.61733300522901,
+              "xy": [
+                6305.969099587431,
+                1985.1671169763167
+              ],
+              "angle": 258.73054493324645,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 311.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 50.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 35.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 51.0,
+              "clearing": [
+                "h8_108"
+              ]
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 36.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 5.545810533798897,
+              "speed": 15.480232962570152,
+              "xy": [
+                6380.566746699797,
+                1997.9208432789196
+              ],
+              "angle": 258.73054493324133,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 97.56526989608048,
+              "speed": 16.350765032623894,
+              "xy": [
+                6289.937194486893,
+                1981.9725132969622
+              ],
+              "angle": 258.7305449332401,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 312.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 51.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 36.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 52.0,
+              "clearing": [
+                "h8_108"
+              ]
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 37.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 21.918801078148782,
+              "speed": 16.372990544349886,
+              "xy": [
+                6364.513049512215,
+                1994.721897191036
+              ],
+              "angle": 258.73054493324645,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 113.72100580909266,
+              "speed": 16.155735913012176,
+              "xy": [
+                6274.104801144566,
+                1978.7479620300976
+              ],
+              "angle": 258.4459254234834,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 313.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 52.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 37.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 53.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 38.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 37.56694598108962,
+              "speed": 15.648144902940839,
+              "xy": [
+                6349.170062588797,
+                1991.6645710547812
+              ],
+              "angle": 258.73054493324645,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 130.2321272500509,
+              "speed": 16.51112144095823,
+              "xy": [
+                6257.931891442153,
+                1975.4416478400963
+              ],
+              "angle": 258.44592542348863,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 314.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 53.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 38.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 54.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 39.0,
+              "clearing": [
+                "h8_152"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 53.2019142549435,
+              "speed": 15.634968273853882,
+              "xy": [
+                6333.83999533407,
+                1988.6098193612313
+              ],
+              "angle": 258.7305449332401,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 145.65932108559156,
+              "speed": 15.427193835540674,
+              "xy": [
+                6242.820706308181,
+                1972.352387666416
+              ],
+              "angle": 258.44592542347704,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 315.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 54.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 39.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 55.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "GGGrrrGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_39"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrGGGGGg",
+              "stage": null,
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": [
+                "h8_152"
+              ]
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 69.2039792661738,
+              "speed": 16.002065011230297,
+              "xy": [
+                6318.149990177687,
+                1985.4833445045415
+              ],
+              "angle": 258.73054493324645,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 162.1985359589753,
+              "speed": 16.539214873383752,
+              "xy": [
+                6226.613235431442,
+                1969.1846516705791
+              ],
+              "angle": 259.544124495522,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 316.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 55.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "yyyrrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrryyyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 40.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 56.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_137",
+                "h8_153",
+                "h8_30",
+                "h8_70",
+                "h8_88"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "yyyrrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrryyyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_207",
+                "h8_71"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 85.13455611769542,
+              "speed": 15.930576851521618,
+              "xy": [
+                6302.530079074393,
+                1982.3708369660521
+              ],
+              "angle": 258.7305449332401,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 176.86248057181834,
+              "speed": 14.663944612843048,
+              "xy": [
+                6212.196024093501,
+                1966.5240621965427
+              ],
+              "angle": 259.54412449551563,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 317.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 56.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "yyyrrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrryyyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 40.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 57.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_137",
+                "h8_153",
+                "h8_30",
+                "h8_70",
+                "h8_88"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "yyyrrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrryyyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_207",
+                "h8_71"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 100.39977059156601,
+              "speed": 15.265214473870582,
+              "xy": [
+                6287.567831784205,
+                1979.3871611556356
+              ],
+              "angle": 258.6680632381662,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 187.148148853544,
+              "speed": 10.285668281725673,
+              "xy": [
+                6202.083420883058,
+                1964.6578562413033
+              ],
+              "angle": 259.5441244955268,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 318.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 57.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "yyyrrryyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrryyyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 40.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 58.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_137",
+                "h8_153",
+                "h8_30",
+                "h8_70",
+                "h8_88"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_207"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 116.18189332643026,
+              "speed": 15.782122734864242,
+              "xy": [
+                6272.154995298111,
+                1976.0017818999067
+              ],
+              "angle": 257.61207616262027,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 192.93381713526966,
+              "speed": 5.785668281725673,
+              "xy": [
+                6196.3951013652795,
+                1963.6081190432274
+              ],
+              "angle": 259.54412449552035,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 319.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 58.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 40.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 59.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_129",
+                "h8_136",
+                "h8_137",
+                "h8_232",
+                "h8_30",
+                "h8_70",
+                "h8_88",
+                "h8_98"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 40.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": [
+                "h8_161"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_207"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 131.81911369682723,
+              "speed": 15.637220370396971,
+              "xy": [
+                6256.683800336404,
+                1973.6251551191185
+              ],
+              "angle": 261.26607442158985,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 194.53261773365807,
+              "speed": 1.5988005983883957,
+              "xy": [
+                6195.003028920158,
+                1962.350024358079
+              ],
+              "angle": 229.98642139227914,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 320.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 59.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "rrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 40.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "yyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_129",
+                "h8_136",
+                "h8_194",
+                "h8_30",
+                "h8_88",
+                "h8_98"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrGGGrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_207"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 147.58113039943356,
+              "speed": 15.762016702606342,
+              "xy": [
+                6241.090365354888,
+                1971.2235381591036
+              ],
+              "angle": 261.24378141084327,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 195.47578838170958,
+              "speed": 0.9431706480515176,
+              "xy": [
+                6194.073460482852,
+                1962.1906588689196
+              ],
+              "angle": 243.95048710083594,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 321.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "yyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "yyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_136",
+                "h8_194",
+                "h8_30"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_120"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_46"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_210"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 162.94397830229218,
+              "speed": 15.36284790285863,
+              "xy": [
+                6226.059835922823,
+                1968.0767245204936
+              ],
+              "angle": 258.6875216014287,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 195.66909352037126,
+              "speed": 0.193305138661698,
+              "xy": [
+                6193.713101834374,
+                1963.1432824791518
+              ],
+              "angle": 274.4006157231964,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 322.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "yyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "yyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_125",
+                "h8_136",
+                "h8_30"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_120"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_46"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_210"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 176.22946928698218,
+              "speed": 13.28549098469,
+              "xy": [
+                6213.163193101929,
+                1964.7704637608538
+              ],
+              "angle": 255.62186272757017,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 195.67982694183064,
+              "speed": 0.010733421459389086,
+              "xy": [
+                6193.7025268505895,
+                1963.1414592060853
+              ],
+              "angle": 274.32500083599297,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 323.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "yyyyy",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrryyyrr",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "rrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_125",
+                "h8_30"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_120"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_46"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_210"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 187.18952312332064,
+              "speed": 10.960053836338462,
+              "xy": [
+                6202.387369966161,
+                1962.7828823704342
+              ],
+              "angle": 259.5493521869359,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 195.6874729547824,
+              "speed": 0.007646012951771779,
+              "xy": [
+                6193.694993701603,
+                1963.1401603872946
+              ],
+              "angle": 274.27141397079606,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 324.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "rrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "rrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": [
+                "h8_125"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_120",
+                "h8_68"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 193.6495769596591,
+              "speed": 6.460053836338462,
+              "xy": [
+                6196.024101524058,
+                1961.6117678844284
+              ],
+              "angle": 259.63320506622114,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 195.68895944115135,
+              "speed": 0.0014864863689433526,
+              "xy": [
+                6193.693529157486,
+                1963.1399078796883
+              ],
+              "angle": 274.261034260118,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 325.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "rrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 60.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_125"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_120",
+                "h8_68"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 195.60963079599756,
+              "speed": 1.9600538363384619,
+              "xy": [
+                6194.094340054835,
+                1961.2819945790106
+              ],
+              "angle": 260.30341867065044,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": "1259593805#0",
+              "lane": "1259593805#0_1",
+              "position": 195.68895944115135,
+              "speed": 0.0,
+              "xy": [
+                6193.693529157486,
+                1963.1399078796883
+              ],
+              "angle": 274.261034260118,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 326.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_125",
+                "h8_48"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_120",
+                "h8_68"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_106",
+                "h8_119"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_114",
+                "h8_151",
+                "h8_173",
+                "h8_176",
+                "h8_5",
+                "h8_72"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_2",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0",
+              "position": 3.6606362971190833,
+              "speed": 4.741005501121522,
+              "xy": [
+                6189.241817042993,
+                1961.025919772254
+              ],
+              "angle": 269.05043314355856,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_0",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1",
+              "position": 1.3648867349316163,
+              "speed": 2.36592729378026,
+              "xy": [
+                6191.358945605092,
+                1962.733026913567
+              ],
+              "angle": 260.0945607429333,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 327.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_177",
+                "h8_48"
+              ]
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_92"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_106",
+                "h8_119"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_114",
+                "h8_151",
+                "h8_173",
+                "h8_176",
+                "h8_5",
+                "h8_72"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_2",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0",
+              "position": 5.511164882991325,
+              "speed": 1.850528585872242,
+              "xy": [
+                6187.060090110697,
+                1961.0953559613788
+              ],
+              "angle": 271.6451940098155,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_0",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1",
+              "position": 1.3648867349316163,
+              "speed": 0.0,
+              "xy": [
+                6191.358945605092,
+                1962.733026913567
+              ],
+              "angle": 260.0945607429333,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 328.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_92"
+              ]
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_106",
+                "h8_119"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_114",
+                "h8_151",
+                "h8_173",
+                "h8_176",
+                "h8_184",
+                "h8_72"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_2",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0",
+              "position": 6.293955200142566,
+              "speed": 0.7827903171512409,
+              "xy": [
+                6186.3399407693805,
+                1961.4031120901466
+              ],
+              "angle": 279.69893085835963,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_0",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1",
+              "position": 2.6684310463263,
+              "speed": 1.3035443113946839,
+              "xy": [
+                6190.074408760138,
+                1962.507389892592
+              ],
+              "angle": 260.0372713562876,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 329.0,
+          "signals_before": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "13392231547": {
+              "state": "GGGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_11155831177_11228965364_11228965365_11228965373": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "cluster_4703745979_6884057005": {
+              "state": "rrrGGGrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_1454651919_3776848084": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_119"
+              ]
+            },
+            "GS_cluster_10034231484_10034231485_10034231486_10034231487": {
+              "state": "GGgGrrrrr",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_12134224862_12134224863_3806514512_3806514513": {
+              "state": "GGgrrGGG",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_114",
+                "h8_151",
+                "h8_173",
+                "h8_176",
+                "h8_184",
+                "h8_72"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_176": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_2",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0",
+              "position": 6.538675196036092,
+              "speed": 0.24471999589352567,
+              "xy": [
+                6186.114803922401,
+                1961.499324417916
+              ],
+              "angle": 282.2432970140651,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_173": {
+              "road": ":cluster_12134224862_12134224863_3806514512_3806514513_0",
+              "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1",
+              "position": 6.8095607611885125,
+              "speed": 4.141129714862212,
+              "xy": [
+                6185.993662404241,
+                1961.7905809861625
+              ],
+              "angle": 260.0372713562812,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Exact saved demand/controller inputs; pair-only 21-tick history. Traces identify mechanism candidates, not field validation."
+}

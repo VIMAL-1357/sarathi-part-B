@@ -1,0 +1,56 @@
+[
+  {
+    "id": "002_s4101_offset-0.25",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\002_s4101_offset-0.25\\spec.json",
+    "seed": 4101,
+    "offset_m": -0.25,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1
+  },
+  {
+    "id": "000_s4101_offset0.0",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\000_s4101_offset0.0\\spec.json",
+    "seed": 4101,
+    "offset_m": 0.0,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0
+  },
+  {
+    "id": "001_s4102_offset0.0",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\001_s4102_offset0.0\\spec.json",
+    "seed": 4102,
+    "offset_m": 0.0,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 2
+  },
+  {
+    "id": "004_s4101_offset0.25",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\004_s4101_offset0.25\\spec.json",
+    "seed": 4101,
+    "offset_m": 0.25,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1
+  },
+  {
+    "id": "003_s4102_offset-0.25",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\003_s4102_offset-0.25\\spec.json",
+    "seed": 4102,
+    "offset_m": -0.25,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 3
+  },
+  {
+    "id": "005_s4102_offset0.25",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\005_s4102_offset0.25\\spec.json",
+    "seed": 4102,
+    "offset_m": 0.25,
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1
+  }
+]

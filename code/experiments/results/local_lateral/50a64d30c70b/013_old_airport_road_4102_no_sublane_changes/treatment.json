@@ -1,0 +1,31 @@
+{
+  "drivers": [
+    {
+      "applied": 175,
+      "restored": 174,
+      "removed_active": 1,
+      "still_active": 0
+    }
+  ],
+  "events": [
+    {
+      "time_s": 316.0,
+      "collider": "h8_30",
+      "victim": "h8_137",
+      "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+    },
+    {
+      "time_s": 317.0,
+      "collider": "h8_30",
+      "victim": "h8_137",
+      "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0"
+    },
+    {
+      "time_s": 389.0,
+      "collider": "h8_116",
+      "victim": "h8_203",
+      "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1"
+    }
+  ],
+  "limit": "Local one-factor diagnostic; production driving/network configurations remain unchanged"
+}

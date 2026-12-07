@@ -1,0 +1,477 @@
+{
+  "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+  "osm_source_sha256": "cd1eb354a0b03917b57a652dddea9dda5baf1191efa67be03c62c65a54a345bc",
+  "evidence_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\calibration\\evidence_template.json",
+  "sites": [
+    {
+      "junction_id": "cluster_1282881320_287912297",
+      "network_type": "priority",
+      "network_position_m": [
+        1283.48,
+        2297.72
+      ],
+      "source_nodes": [
+        {
+          "id": "1282881320",
+          "version": "5",
+          "timestamp": "2018-12-18T01:53:46Z",
+          "lat": "12.9668855",
+          "lon": "77.6370650",
+          "tags": {}
+        },
+        {
+          "id": "287912297",
+          "version": "8",
+          "timestamp": "2018-12-18T01:53:46Z",
+          "lat": "12.9668337",
+          "lon": "77.6370089",
+          "tags": {}
+        }
+      ],
+      "source_control_status": "No control tags in cached nodes; actual control remains unverified",
+      "incoming": [
+        {
+          "edge_id": "-28914086",
+          "street_name": "12th Cross Road",
+          "network_lane_widths_m": [
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            151.62
+          ]
+        },
+        {
+          "edge_id": "128510750#0",
+          "street_name": "Indiranagar Double Road",
+          "network_lane_widths_m": [
+            3.2,
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            623.96,
+            623.96
+          ]
+        },
+        {
+          "edge_id": "26284196",
+          "street_name": "3rd Cross Road",
+          "network_lane_widths_m": [
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            261.99
+          ]
+        },
+        {
+          "edge_id": "364688017#0",
+          "street_name": "Indiranagar Double Road",
+          "network_lane_widths_m": [
+            3.2,
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            181.57,
+            181.57
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "from": "-28914086",
+          "to": "364688017#1",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_4_0",
+          "dir": "l",
+          "state": "m"
+        },
+        {
+          "from": "-28914086",
+          "to": "-105318887",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_5_0",
+          "dir": "s",
+          "state": "m"
+        },
+        {
+          "from": "-28914086",
+          "to": "128510750#1",
+          "fromLane": "0",
+          "toLane": "1",
+          "via": ":cluster_1282881320_287912297_6_0",
+          "dir": "r",
+          "state": "m"
+        },
+        {
+          "from": "128510750#0",
+          "to": "-105318887",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_0_0",
+          "dir": "l",
+          "state": "M"
+        },
+        {
+          "from": "128510750#0",
+          "to": "128510750#1",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_1_0",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "128510750#0",
+          "to": "128510750#1",
+          "fromLane": "1",
+          "toLane": "1",
+          "via": ":cluster_1282881320_287912297_1_1",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "128510750#0",
+          "to": "28914086",
+          "fromLane": "1",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_3_0",
+          "dir": "r",
+          "state": "m"
+        },
+        {
+          "from": "26284196",
+          "to": "128510750#1",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_11_0",
+          "dir": "l",
+          "state": "m"
+        },
+        {
+          "from": "26284196",
+          "to": "28914086",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_12_0",
+          "dir": "s",
+          "state": "m"
+        },
+        {
+          "from": "26284196",
+          "to": "364688017#1",
+          "fromLane": "0",
+          "toLane": "1",
+          "via": ":cluster_1282881320_287912297_13_0",
+          "dir": "r",
+          "state": "m"
+        },
+        {
+          "from": "364688017#0",
+          "to": "28914086",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_7_0",
+          "dir": "l",
+          "state": "M"
+        },
+        {
+          "from": "364688017#0",
+          "to": "364688017#1",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_8_0",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "364688017#0",
+          "to": "364688017#1",
+          "fromLane": "1",
+          "toLane": "1",
+          "via": ":cluster_1282881320_287912297_8_1",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "364688017#0",
+          "to": "-105318887",
+          "fromLane": "1",
+          "toLane": "0",
+          "via": ":cluster_1282881320_287912297_10_0",
+          "dir": "r",
+          "state": "m"
+        }
+      ],
+      "required_evidence": [
+        "Measured lane geometry and turning paths",
+        "Verified right-of-way or signal/stop plan",
+        "Timed turning counts by vehicle class"
+      ],
+      "evidence_errors": [
+        "geometry: source reference required",
+        "geometry: valid observation date/time required",
+        "control: source reference required",
+        "control: valid observation date/time required",
+        "traffic: source reference required",
+        "traffic: valid observation date/time required",
+        "geometry: turning-path sketch or measurement reference required",
+        "geometry: positive measured lane widths required for -28914086",
+        "geometry: positive measured lane widths required for 128510750#0",
+        "geometry: positive measured lane widths required for 26284196",
+        "geometry: positive measured lane widths required for 364688017#0",
+        "control: verified control type required",
+        "traffic: positive observation interval required",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class"
+      ],
+      "evidence_complete": false
+    },
+    {
+      "junction_id": "cluster_13392488509_347261831",
+      "network_type": "priority",
+      "network_position_m": [
+        1464.12,
+        1623.07
+      ],
+      "source_nodes": [
+        {
+          "id": "13392488509",
+          "version": "1",
+          "timestamp": "2025-12-21T10:04:58Z",
+          "lat": "12.9607458",
+          "lon": "77.6386652",
+          "tags": {}
+        },
+        {
+          "id": "347261831",
+          "version": "4",
+          "timestamp": "2025-12-21T10:04:58Z",
+          "lat": "12.9607514",
+          "lon": "77.6386078",
+          "tags": {}
+        }
+      ],
+      "source_control_status": "No control tags in cached nodes; actual control remains unverified",
+      "incoming": [
+        {
+          "edge_id": "1460212279",
+          "street_name": "7th Cross Road",
+          "network_lane_widths_m": [
+            3.2,
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            5.09,
+            5.09
+          ]
+        },
+        {
+          "edge_id": "31231534",
+          "street_name": "Domlur Service Road",
+          "network_lane_widths_m": [
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            289.66
+          ]
+        },
+        {
+          "edge_id": "464465168",
+          "street_name": "7th Cross Road",
+          "network_lane_widths_m": [
+            3.2,
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "edge_id": "737232317",
+          "street_name": "Domlur Service Road",
+          "network_lane_widths_m": [
+            3.2
+          ],
+          "network_lane_lengths_m": [
+            303.93
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "from": "1460212279",
+          "to": "-737232317",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_3_0",
+          "dir": "l",
+          "state": "M"
+        },
+        {
+          "from": "1460212279",
+          "to": "1474400869",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_4_0",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "1460212279",
+          "to": "1474400869",
+          "fromLane": "1",
+          "toLane": "1",
+          "via": ":cluster_13392488509_347261831_4_1",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "1460212279",
+          "to": "-31231534",
+          "fromLane": "1",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_6_0",
+          "dir": "r",
+          "state": "m"
+        },
+        {
+          "from": "31231534",
+          "to": "1474400871#0",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_7_0",
+          "dir": "l",
+          "state": "m"
+        },
+        {
+          "from": "31231534",
+          "to": "-737232317",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_8_0",
+          "dir": "s",
+          "state": "m"
+        },
+        {
+          "from": "31231534",
+          "to": "1474400869",
+          "fromLane": "0",
+          "toLane": "1",
+          "via": ":cluster_13392488509_347261831_9_0",
+          "dir": "r",
+          "state": "m"
+        },
+        {
+          "from": "464465168",
+          "to": "-31231534",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_10_0",
+          "dir": "l",
+          "state": "M"
+        },
+        {
+          "from": "464465168",
+          "to": "1474400871#0",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_11_0",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "464465168",
+          "to": "1474400871#0",
+          "fromLane": "1",
+          "toLane": "1",
+          "via": ":cluster_13392488509_347261831_11_1",
+          "dir": "s",
+          "state": "M"
+        },
+        {
+          "from": "464465168",
+          "to": "-737232317",
+          "fromLane": "1",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_13_0",
+          "dir": "r",
+          "state": "m"
+        },
+        {
+          "from": "737232317",
+          "to": "1474400869",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_0_0",
+          "dir": "l",
+          "state": "m"
+        },
+        {
+          "from": "737232317",
+          "to": "-31231534",
+          "fromLane": "0",
+          "toLane": "0",
+          "via": ":cluster_13392488509_347261831_1_0",
+          "dir": "s",
+          "state": "m"
+        },
+        {
+          "from": "737232317",
+          "to": "1474400871#0",
+          "fromLane": "0",
+          "toLane": "1",
+          "via": ":cluster_13392488509_347261831_2_0",
+          "dir": "r",
+          "state": "m"
+        }
+      ],
+      "required_evidence": [
+        "Measured lane geometry and turning paths",
+        "Verified right-of-way or signal/stop plan",
+        "Timed turning counts by vehicle class"
+      ],
+      "evidence_errors": [
+        "geometry: source reference required",
+        "geometry: valid observation date/time required",
+        "control: source reference required",
+        "control: valid observation date/time required",
+        "traffic: source reference required",
+        "traffic: valid observation date/time required",
+        "geometry: turning-path sketch or measurement reference required",
+        "geometry: positive measured lane widths required for 1460212279",
+        "geometry: positive measured lane widths required for 31231534",
+        "geometry: positive measured lane widths required for 464465168",
+        "geometry: positive measured lane widths required for 737232317",
+        "control: verified control type required",
+        "traffic: positive observation interval required",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class",
+        "traffic: nonnegative integer counts required for each vehicle class"
+      ],
+      "evidence_complete": false
+    }
+  ],
+  "ready_for_calibration": false,
+  "limitation": "Completeness checks do not verify measurement truth or establish model validity; OSM tag absence is not proof of uncontrolled traffic"
+}

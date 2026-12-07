@@ -1,0 +1,16 @@
+{
+  "id": "041_ambulance_drain_corridor4",
+  "area": "corridor4",
+  "load": 3,
+  "seed": 4501,
+  "controller": "ppo",
+  "category": "ambulance_drain",
+  "cutoff": 300,
+  "horizon": 3600,
+  "pattern": "opposing",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\corridor4_d3_s4501_c300_opposing.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "priority": true,
+  "source_case": "178_ambulance_corridor4",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\178_ambulance_corridor4\\spec.json"
+}

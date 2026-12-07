@@ -6,6 +6,8 @@ import sys
 import tempfile
 import unittest
 from copy import deepcopy
+from unittest.mock import patch
+import xml.etree.ElementTree as ET
 
 import yaml
 
@@ -27,6 +29,10 @@ class ScenarioContractTests(unittest.TestCase):
     def test_manifest_supports_a_different_corridor_size(self):
         data = deepcopy(SCENARIO.data)
         data["network"]["junctions"] = 3
+        data["network"]["corridor_links"] = [
+            link for link in data["network"].get("corridor_links", [])
+            if int(link["from"][1:]) <= 3 and int(link["to"][1:]) <= 3
+        ]
         with tempfile.TemporaryDirectory() as temp:
             manifest = Path(temp) / "corridor.yaml"
             manifest.write_text(yaml.safe_dump(data))
@@ -42,6 +48,18 @@ class ScenarioContractTests(unittest.TestCase):
         xml = vehicle_types_xml()
         for vehicle_id in SCENARIO.vehicles:
             self.assertIn(f'id="{vehicle_id}"', xml)
+
+    def test_turn_alignment_profile_is_rendered_including_explicit_zero(self):
+        for distance in (0,60):
+            data=deepcopy(SCENARIO.data)
+            data['vehicles']['car']['lc_turn_alignment_distance_m']=distance
+            with tempfile.TemporaryDirectory() as temp:
+                manifest=Path(temp)/'corridor.yaml'
+                manifest.write_text(yaml.safe_dump(data))
+                scenario=load_scenario(manifest)
+            with patch('build_corridor.SCENARIO',scenario):
+                types=ET.fromstring(vehicle_types_xml())
+            self.assertEqual(types.find("vType[@id='car']").get('lcTurnAlignmentDistance'),str(distance))
 
     def test_demand_route_generation_contains_all_active_classes(self):
         with tempfile.TemporaryDirectory() as temp:

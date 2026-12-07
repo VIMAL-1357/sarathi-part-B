@@ -1,0 +1,208 @@
+{
+  "records": [
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ambulance_reverse_s203_d03\\results.json",
+      "route": "E5_J4 J4_J3 J3_J2 J2_J1 J1_W0",
+      "seed": 203,
+      "demand": 0.3,
+      "safety_clean": false,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": false,
+      "ambulance_time_off_s": 218.0,
+      "ambulance_time_on_s": 117.0,
+      "regular_extra_time_loss_s": -2329.92,
+      "regular_common_trips": 160,
+      "recovery_s": 0.0,
+      "recovery_censored": false,
+      "collisions": [
+        1,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ambulance_turn_s204_d03\\results.json",
+      "route": "N4_J4 J4_E5",
+      "seed": 204,
+      "demand": 0.3,
+      "safety_clean": false,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": false,
+      "ambulance_time_off_s": 652.0,
+      "ambulance_time_on_s": 1166.0,
+      "regular_extra_time_loss_s": 72810.58,
+      "regular_common_trips": 160,
+      "recovery_s": 116.0,
+      "recovery_censored": false,
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        2,
+        19
+      ]
+    },
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ambulance_turn_s204_queue_clear\\results.json",
+      "route": "N4_J4 J4_E5",
+      "seed": 204,
+      "demand": 0.3,
+      "safety_clean": false,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": false,
+      "ambulance_time_off_s": 652.0,
+      "ambulance_time_on_s": 111.0,
+      "regular_extra_time_loss_s": -7274.71,
+      "regular_common_trips": 160,
+      "recovery_s": 0.0,
+      "recovery_censored": false,
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        2,
+        0
+      ]
+    },
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ambulance_turn_s205_queue_clear\\results.json",
+      "route": "N4_J4 J4_E5",
+      "seed": 205,
+      "demand": 0.3,
+      "safety_clean": true,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": true,
+      "ambulance_time_off_s": 422.0,
+      "ambulance_time_on_s": 105.0,
+      "regular_extra_time_loss_s": -1802.54,
+      "regular_common_trips": 160,
+      "recovery_s": 0.0,
+      "recovery_censored": false,
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\priority_stress\\20261206T073312Z_3ffe586a\\r49\\results.json",
+      "route": "S4_J4 J4_N4",
+      "seed": 206,
+      "demand": 0.6,
+      "safety_clean": true,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": true,
+      "ambulance_time_off_s": 67.0,
+      "ambulance_time_on_s": 52.0,
+      "regular_extra_time_loss_s": -6015.12,
+      "regular_common_trips": 264,
+      "recovery_s": 105.0,
+      "recovery_censored": false,
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\priority_stress\\20261206T073312Z_3ffe586a\\r84\\results.json",
+      "route": "N4_J4 J4_E5",
+      "seed": 206,
+      "demand": 0.6,
+      "safety_clean": true,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": true,
+      "ambulance_time_off_s": 462.0,
+      "ambulance_time_on_s": 118.0,
+      "regular_extra_time_loss_s": 2420.7,
+      "regular_common_trips": 264,
+      "recovery_s": 194.0,
+      "recovery_censored": false,
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\priority_stress\\20261206T074359Z_542d7d7d\\r84\\results.json",
+      "route": "N4_J4 J4_E5",
+      "seed": 207,
+      "demand": 0.6,
+      "safety_clean": true,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": true,
+      "ambulance_time_off_s": 417.0,
+      "ambulance_time_on_s": 112.0,
+      "regular_extra_time_loss_s": -3431.0,
+      "regular_common_trips": 264,
+      "recovery_s": 57.0,
+      "recovery_censored": false,
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        0,
+        0
+      ]
+    }
+  ],
+  "interpretation": "Single-seed diagnostic route checks; benefit and safety are separate outcomes"
+}

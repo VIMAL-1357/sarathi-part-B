@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes><vehicle id="h8_0" type="lcv" depart="1.19" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="27934854 678335364 1305577667 1305577667-AddedOffRampEdge 1310034044 380980308#1 1167293938 312174028 1108993651 1351994265#0 1351994265#1 491889864#1 491889864#2 491889864#3" />
+    </vehicle>
+    <vehicle id="h8_1" type="car" depart="17.37" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="886153772 1299917514 519734960 1299917517 1301808818 1421955576-AddedOnRampEdge 1421955576 239333571 1534247766#0 1534247766#1" />
+    </vehicle>
+    <vehicle id="h8_2" type="bike" depart="29.00" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="380980308#0 380980308#1 1167293938 312174028 1108993651 1351994265#0 1351994265#1 491889864#1 491889864#2 491889864#3" />
+    </vehicle>
+    <vehicle id="h8_3" type="car" depart="34.13" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="684917326 172853382#0 1148717038 1148717038-AddedOffRampEdge 1167293940 1208112303 237025636 1416769967-AddedOnRampEdge 1416769967 -1042112410 1553783842#1" />
+    </vehicle>
+    <vehicle id="h8_4" type="car" depart="34.78" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="148210028 172853382#0 1148717038 1148717038-AddedOffRampEdge 40696219#0 40696219#0-AddedOffRampEdge 160331539#0 160331539#1 1501709575 1073384217#1 1534247766#0 1537156440 610166539#1" />
+    </vehicle>
+    <vehicle id="h8_5" type="bike" depart="38.48" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1292043921 229976708#0 229976708#1 1155963376#1 1155963376#1-AddedOffRampEdge 380707240 1454345481 377132617#0-AddedOnRampEdge 377132617#0 377132617#1 377132617#2 1303068639#0 1073384217#0 1073384217#1 1534247766#0 1537156440 610166539#1" />
+    </vehicle>
+    <vehicle id="h8_6" type="car" depart="39.47" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="886153772 1299917514 519734960 1299917517 1301808818 1421955576-AddedOnRampEdge 1421955576 239333571 1534247766#0 1534247766#1" />
+    </vehicle>
+    <vehicle id="h8_7" type="bike" depart="45.34" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="148210028 172853382#0 1148717038 1148717038-AddedOffRampEdge 1167293940 1208112303 237025636 1416769967-AddedOnRampEdge 1416769967 -1042112410 1553783842#1" />
+    </vehicle>
+    <vehicle id="h8_8" type="car" depart="47.98" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="744561214 229976708#1 1155963376#1 1155963376#1-AddedOffRampEdge 1155963376#2 40696222 133763765 464465165#0 239438610#0" />
+    </vehicle>
+    <vehicle id="h8_9" type="car" depart="52.47" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1534247773 1534247773-AddedOffRampEdge 256259311#1 1305577667 1305577667-AddedOffRampEdge 1310034044 380980308#1 1167293938 230423164 1090570620 464465164#0 464465164#1 464465165#0 1453814098 688824218#1 133763758" />
+    </vehicle>
+    <vehicle id="h8_10" type="bike" depart="55.12" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1109914039#1 1109914039#1-AddedOffRampEdge 491889865#1 464465162#1 464465163#0 27555707 1073384217#0 1073384217#1 -239333571 610166539#0 -1537156440" />
+    </vehicle>
+    <vehicle id="h8_11" type="car" depart="58.14" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="886153772 1299917514 519734960 1299917512 1416769967-AddedOnRampEdge 1416769967 1196514116" />
+    </vehicle>
+    <vehicle id="h8_12" type="car" depart="59.93" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="312063814#2 1155963376#0 1155963376#1 1155963376#1-AddedOffRampEdge 1155963376#2 40696222 133763765 464465165#0 1453814098 -694563706 -290639911 1166289667 -28120433" />
+    </vehicle>
+    <vehicle id="h8_13" type="car" depart="66.48" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="92196679#0 1148717038 1148717038-AddedOffRampEdge 40696219#0 40696219#0-AddedOffRampEdge 40696219#1 160331538#0 1167293938 312174028 1108993651 1351994265#0 1351994265#1 491889864#1 491889864#2 491889864#3" />
+    </vehicle>
+    <vehicle id="h8_14" type="car" depart="69.17" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1534247773 1534247773-AddedOffRampEdge 256259311#1 1305577667 1305577667-AddedOffRampEdge 1310034044 380980308#1 1167293938 230423164 1090570620 464465164#0 -256258848 -27994464" />
+    </vehicle>
+    <vehicle id="h8_15" type="bike" depart="69.17" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="92196679#0 1148717038 1148717038-AddedOffRampEdge 1167293940 1208112303 237025636 1416769967-AddedOnRampEdge 1416769967 1196514116" />
+    </vehicle>
+    <vehicle id="h8_16" type="bike" depart="71.95" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="148210028 172853382#0 1148717038 1148717038-AddedOffRampEdge 40696219#0 40696219#0-AddedOffRampEdge 160331539#0 160331539#1 1501709575 1073384217#1 1534247766#0 1534247766#1" />
+    </vehicle>
+    <vehicle id="h8_17" type="lcv" depart="72.59" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="27934854 678335364 1305577667 1305577667-AddedOffRampEdge 1310034044 380980308#1 1167293938 230423164 1090570620 464465164#0 -256258848 -27994464 -290639912 40696200" />
+    </vehicle>
+    <vehicle id="h8_18" type="bike" depart="72.90" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="27934854 678335364 1305577667 1305577667-AddedOffRampEdge 1310034044 380980308#1 1167293938 230423164 1090570620 464465164#0 464465164#1 464465165#0 1453814098 688824218#1 172853384#0" />
+    </vehicle>
+    <vehicle id="h8_19" type="car" depart="74.34" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="380980308#0 380980308#1 1167293938 230423164 1090570620 464465164#0 464465164#1 464465165#0 1453814098 688824218#1 133763758" />
+    </vehicle>
+    <vehicle id="h8_20" type="bike" depart="74.61" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="92196679#0 1148717038 1148717038-AddedOffRampEdge 1167293940 1208112303 237025636 1416769967-AddedOnRampEdge 1416769967 -1042112410 1553783842#1" />
+    </vehicle>
+    <vehicle id="h8_21" type="car" depart="76.50" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1534247773 1534247773-AddedOffRampEdge 1411430414 1351994264 1351994264-AddedOffRampEdge 886153773" />
+    </vehicle>
+    <vehicle id="h8_22" type="bike" depart="80.37" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="380980308#0 380980308#1 1167293938 230423164 1090570620 464465164#0 -256258848 -27994464 -290639912 -290639911 1166289667 -28120433" />
+    </vehicle>
+    <vehicle id="h8_23" type="car" depart="81.41" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1109914039#1 1109914039#1-AddedOffRampEdge 491889865#1 464465162#1 464465163#0 230423164 1090570620 464465164#0 464465164#1 464465165#0 239438610#0" />
+    </vehicle>
+    <vehicle id="h8_24" type="bus" depart="85.19" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="148210028 172853382#0 1148717038 1148717038-AddedOffRampEdge 40696219#0 40696219#0-AddedOffRampEdge 160331539#0 160331539#1 1501709575 1073384217#1 1534247766#0 1537156440 610166539#1" />
+    </vehicle>
+    <vehicle id="h8_25" type="car" depart="89.29" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="312063814#2 1155963376#0 1155963376#1 1155963376#1-AddedOffRampEdge 1155963376#2 40696222 133763765 464465165#0 1453814098 688824218#1 172853384#0" />
+    </vehicle>
+    <vehicle id="h8_26" type="lcv" depart="95.58" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="491889864#2 1292043921 229976708#0 229976708#1 1155963376#1 1155963376#1-AddedOffRampEdge 1155963376#2 40696222 133763765 464465165#0 239438610#0" />
+    </vehicle>
+    <vehicle id="h8_27" type="auto" depart="98.07" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="312063814#2 1155963376#0 1155963376#1 1155963376#1-AddedOffRampEdge 380707240 1454345481 377132617#0-AddedOnRampEdge 377132617#0 377132617#1 377132617#2 1303068639#0 1167293938 312174028 1108993651 1351994265#0 1351994265#1 491889864#1 491889864#2 491889864#3" />
+    </vehicle>
+    <vehicle id="h8_28" type="car" depart="100.69" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="886153772 1299917514 519734960 1299917512 1416769967-AddedOnRampEdge 1416769967 1196514116" />
+    </vehicle>
+    <vehicle id="h8_29" type="bike" depart="101.61" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1534247773 1534247773-AddedOffRampEdge 256259311#1 1305577667 1305577667-AddedOffRampEdge 1310034044 380980308#1 1167293938 230423164 1090570620 464465164#0 464465164#1 464465165#0 1453814098 688824218#1 172853384#0" />
+    </vehicle>
+    <vehicle id="h8_30" type="bike" depart="103.42" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="380980308#0 380980308#1 1167293938 312174028 1108993651 1351994265#0 1351994265#1 491889864#1 491889864#2 491889864#3" />
+    </vehicle>
+    <vehicle id="h8_31" type="bike" depart="108.58" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="886153775 1351994265#0 1351994265#1 491889864#1 491889864#2 1292043921 229976708#0 229976708#1 1155963376#1 1155963376#1-AddedOffRampEdge 380707240 1454345481 377132617#0-AddedOnRampEdge 377132617#0 377132617#1 377132617#2 1303068639#0 1073384217#0 1073384217#1 1534247766#0 1537156440 610166539#1" />
+    </vehicle>
+    <vehicle id="h8_32" type="car" depart="116.84" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="886153772 1299917514 519734960 1299917517 1301808818 1421955576-AddedOnRampEdge 1421955576 239333571" />
+    </vehicle>
+    <vehicle id="h8_33" type="bike" depart="118.11" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="148210028 172853382#0 1148717038 1148717038-AddedOffRampEdge 1167293940 1208112303 237025636 1416769967-AddedOnRampEdge 1416769967 -1042112410" />
+    </vehicle>
+    <vehicle id="h8_34" type="bus" depart="118.44" departLane="best" departPosLat="random" departSpeed="max">
+        <route edges="1155963376#1 1155963376#1-AddedOffRampEdge 1155963376#2 40696222 133763765 464465165#0 1453814098 -694563706 -290639911 1166289667 -28120433" />
+    </vehicle>
+    </routes>

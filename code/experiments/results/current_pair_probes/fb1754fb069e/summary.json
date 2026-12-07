@@ -1,0 +1,85 @@
+{
+  "reports": [
+    {
+      "case": "001_collision_trace_old_airport_road",
+      "area": "old_airport_road",
+      "lead": 4,
+      "dt": 1.0,
+      "exercised": true,
+      "source_collision_time_s": 316.0,
+      "snapshot_time_s": 312.0,
+      "collision_pairs": 0
+    },
+    {
+      "case": "001_collision_trace_old_airport_road",
+      "area": "old_airport_road",
+      "lead": 4,
+      "dt": 0.1,
+      "exercised": true,
+      "source_collision_time_s": 316.0,
+      "snapshot_time_s": 312.0,
+      "collision_pairs": 0
+    },
+    {
+      "case": "001_collision_trace_old_airport_road",
+      "area": "old_airport_road",
+      "lead": 8,
+      "dt": 1.0,
+      "exercised": true,
+      "source_collision_time_s": 316.0,
+      "snapshot_time_s": 308.0,
+      "collision_pairs": 0
+    },
+    {
+      "case": "001_collision_trace_old_airport_road",
+      "area": "old_airport_road",
+      "lead": 8,
+      "dt": 0.1,
+      "exercised": true,
+      "source_collision_time_s": 316.0,
+      "snapshot_time_s": 308.0,
+      "collision_pairs": 0
+    },
+    {
+      "case": "003_collision_trace_trinity",
+      "area": "trinity",
+      "lead": 4,
+      "dt": 1.0,
+      "exercised": true,
+      "source_collision_time_s": 210.0,
+      "snapshot_time_s": 206.0,
+      "collision_pairs": 0
+    },
+    {
+      "case": "003_collision_trace_trinity",
+      "area": "trinity",
+      "lead": 4,
+      "dt": 0.1,
+      "exercised": true,
+      "source_collision_time_s": 210.0,
+      "snapshot_time_s": 206.0,
+      "collision_pairs": 0
+    },
+    {
+      "case": "003_collision_trace_trinity",
+      "area": "trinity",
+      "lead": 8,
+      "dt": 1.0,
+      "exercised": true,
+      "source_collision_time_s": 210.0,
+      "snapshot_time_s": 202.0,
+      "collision_pairs": 0
+    },
+    {
+      "case": "003_collision_trace_trinity",
+      "area": "trinity",
+      "lead": 8,
+      "dt": 0.1,
+      "exercised": true,
+      "source_collision_time_s": 210.0,
+      "snapshot_time_s": 202.0,
+      "collision_pairs": 0
+    }
+  ],
+  "limitation": "Surrounding traffic and exact random driving state removed; poses and initial speed imposed once. Signals replay recorded states then hold the final recorded state. Step-size sensitivity is not a calibrated fix."
+}

@@ -1,0 +1,41 @@
+{
+  "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\e964f6d6e2fa\\scenarios\\wind\\corridor.yaml",
+  "events": [
+    {
+      "time_s": 488.0,
+      "collider": "h8_468",
+      "victim": "h8_365",
+      "lane": ":cluster_4703745979_6884057005_5_0"
+    },
+    {
+      "time_s": 489.0,
+      "collider": "h8_468",
+      "victim": "h8_365",
+      "lane": ":cluster_4703745979_6884057005_5_0"
+    },
+    {
+      "time_s": 574.0,
+      "collider": "h8_445",
+      "victim": "h8_157",
+      "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+    },
+    {
+      "time_s": 575.0,
+      "collider": "h8_445",
+      "victim": "h8_157",
+      "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+    },
+    {
+      "time_s": 773.0,
+      "collider": "h8_158",
+      "victim": "h8_334",
+      "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+    },
+    {
+      "time_s": 774.0,
+      "collider": "h8_158",
+      "victim": "h8_334",
+      "lane": ":cluster_10034231484_10034231485_10034231486_10034231487_8_0"
+    }
+  ]
+}

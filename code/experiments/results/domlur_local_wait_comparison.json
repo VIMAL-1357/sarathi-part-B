@@ -1,0 +1,88 @@
+{
+  "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+  "limitation": "Diagnostic driver manipulation on one simulator seed; not a deployable signal-control capability or calibrated correction",
+  "sham_type_swap": {
+    "seconds": 1300.0,
+    "completed": 907,
+    "completed_delay_s": 51.763179379113694,
+    "running": 30,
+    "insertion_backlog": 0,
+    "collision_events": 5,
+    "teleports": 1,
+    "emergency_stops": 0,
+    "fully_drained": false
+  },
+  "localized_wait": {
+    "seconds": 1300.0,
+    "completed": 898,
+    "completed_delay_s": 57.618018960229364,
+    "running": 39,
+    "insertion_backlog": 0,
+    "collision_events": 3,
+    "teleports": 1,
+    "emergency_stops": 0,
+    "fully_drained": false
+  },
+  "swap_counts": [
+    {
+      "applied": 198,
+      "restored": 195,
+      "departed_while_active": 3,
+      "still_active": 0
+    },
+    {
+      "applied": 198,
+      "restored": 195,
+      "departed_while_active": 3,
+      "still_active": 0
+    }
+  ],
+  "target_junction_events": [
+    1,
+    0
+  ],
+  "remaining_locations": [
+    {
+      "junction": "cluster_1282881320_287912297",
+      "lane": ":cluster_1282881320_287912297_1_1",
+      "edge": ":cluster_1282881320_287912297_1",
+      "events": 1,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    },
+    {
+      "junction": "cluster_13392488509_347261831",
+      "lane": ":cluster_13392488509_347261831_9_0",
+      "edge": ":cluster_13392488509_347261831_9",
+      "events": 1,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    },
+    {
+      "junction": "cluster_1282881320_287912297",
+      "lane": ":cluster_1282881320_287912297_3_0",
+      "edge": ":cluster_1282881320_287912297_3",
+      "events": 1,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    }
+  ],
+  "untouched_baseline": {
+    "seconds": 1300.0,
+    "completed": 907,
+    "completed_delay_s": 51.763179379113694,
+    "running": 30,
+    "insertion_backlog": 0,
+    "collision_events": 5,
+    "teleports": 1,
+    "emergency_stops": 0,
+    "fully_drained": false
+  },
+  "safety_validation_passed": false
+}

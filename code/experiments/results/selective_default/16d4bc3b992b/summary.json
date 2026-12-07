@@ -1,0 +1,88 @@
+{
+  "expected": 8,
+  "completed": 8,
+  "passed": true,
+  "changed_inputs": [],
+  "records": [
+    {
+      "id": "001_s4102_d1",
+      "seed": 4102,
+      "load": 1,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\001_s4102_d1\\spec.json"
+    },
+    {
+      "id": "000_s4101_d1",
+      "seed": 4101,
+      "load": 1,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\000_s4101_d1\\spec.json"
+    },
+    {
+      "id": "002_s4105_d4",
+      "seed": 4105,
+      "load": 4,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\002_s4105_d4\\spec.json"
+    },
+    {
+      "id": "004_s4106_d4",
+      "seed": 4106,
+      "load": 4,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\004_s4106_d4\\spec.json"
+    },
+    {
+      "id": "006_s4105_d1",
+      "seed": 4105,
+      "load": 1,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\006_s4105_d1\\spec.json"
+    },
+    {
+      "id": "003_s4105_d8",
+      "seed": 4105,
+      "load": 8,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\003_s4105_d8\\spec.json"
+    },
+    {
+      "id": "007_s4106_d1",
+      "seed": 4106,
+      "load": 1,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\007_s4106_d1\\spec.json"
+    },
+    {
+      "id": "005_s4106_d8",
+      "seed": 4106,
+      "load": 8,
+      "return_code": 0,
+      "software_passed": true,
+      "differences": [],
+      "passed": true,
+      "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\005_s4106_d8\\spec.json"
+    }
+  ]
+}

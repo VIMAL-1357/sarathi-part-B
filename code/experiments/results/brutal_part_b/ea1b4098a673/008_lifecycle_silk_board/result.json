@@ -1,0 +1,2373 @@
+{
+  "spec": {
+    "id": "008_lifecycle_silk_board",
+    "area": "silk_board",
+    "load": 0.25,
+    "seed": 4001,
+    "controller": "maxp",
+    "category": "lifecycle",
+    "cutoff": 120,
+    "horizon": 180,
+    "pattern": "normal",
+    "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\ea1b4098a673\\routes\\silk_board_d0.25_s4001_c120_normal.xml",
+    "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\ea1b4098a673\\models\\s33.zip",
+    "cycles": 3
+  },
+  "software_passed": true,
+  "cycles": [
+    {
+      "cycle": 0,
+      "seconds": 180.0,
+      "scheduled": 31,
+      "completed": 6,
+      "running": 25,
+      "pending": 0,
+      "fully_drained": false,
+      "collisions": 0,
+      "teleports": 0,
+      "emergency_stops": 0,
+      "completed_delay_s": 7.986666666666666,
+      "peak_queue_pcu": 2.0,
+      "clearance_extension_s": 0.0,
+      "priority_request_samples": 0,
+      "green_changes": 4,
+      "monitored_ticks": 180,
+      "message_samples": 0,
+      "decision_p95_ms": 3.9761149921105243,
+      "sim_step_p95_ms": 0.6962349958484988,
+      "memory": {
+        "rss_mb": 240.93359375,
+        "peak_rss_mb": 240.93359375
+      },
+      "emergency_trips": [],
+      "regular_loss": {
+        "h8_1": 6.81,
+        "h8_4": 4.74,
+        "h8_11": 4.62,
+        "h8_6": 14.2,
+        "h8_3": 9.76,
+        "h8_19": 7.79,
+        "h8_0": 7.4,
+        "h8_2": 33.34,
+        "h8_5": 13.72,
+        "h8_7": 26.05,
+        "h8_8": 17.49,
+        "h8_9": 26.31,
+        "h8_10": 27.57,
+        "h8_12": 16.39,
+        "h8_13": 6.29,
+        "h8_14": 10.08,
+        "h8_15": 8.82,
+        "h8_16": 10.3,
+        "h8_17": 24.06,
+        "h8_18": 11.52,
+        "h8_20": 7.49,
+        "h8_21": 8.9,
+        "h8_22": 19.31,
+        "h8_23": 9.69,
+        "h8_24": 7.31,
+        "h8_25": 4.51,
+        "h8_26": 8.0,
+        "h8_27": 21.82,
+        "h8_28": 5.91,
+        "h8_29": 5.42,
+        "h8_30": 2.8
+      },
+      "regular_unfinished": 25,
+      "queues": [
+        {
+          "time_s": 1.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 2.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 3.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 4.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 5.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 6.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 7.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 8.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 9.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 10.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 11.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 12.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 13.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 14.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 15.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 16.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 17.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 18.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 19.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 20.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 21.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 22.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 23.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 24.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 25.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 26.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 27.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 28.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 29.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 30.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 31.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 32.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 33.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 34.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 35.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 36.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 37.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 38.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 39.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 40.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 41.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 42.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 43.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 44.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 45.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 46.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 47.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 48.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 49.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 50.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 51.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 52.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 53.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 54.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 55.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 56.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 57.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 58.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 59.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 60.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 61.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 62.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 63.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 64.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 65.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 66.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 67.0,
+          "queue_pcu": 0.5
+        },
+        {
+          "time_s": 68.0,
+          "queue_pcu": 0.5
+        },
+        {
+          "time_s": 69.0,
+          "queue_pcu": 0.5
+        },
+        {
+          "time_s": 70.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 71.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 72.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 73.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 74.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 75.0,
+          "queue_pcu": 2.0
+        },
+        {
+          "time_s": 76.0,
+          "queue_pcu": 2.0
+        },
+        {
+          "time_s": 77.0,
+          "queue_pcu": 2.0
+        },
+        {
+          "time_s": 78.0,
+          "queue_pcu": 2.0
+        },
+        {
+          "time_s": 79.0,
+          "queue_pcu": 2.0
+        },
+        {
+          "time_s": 80.0,
+          "queue_pcu": 2.0
+        },
+        {
+          "time_s": 81.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 82.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 83.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 84.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 85.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 86.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 87.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 88.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 89.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 90.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 91.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 92.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 93.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 94.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 95.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 96.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 97.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 98.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 99.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 100.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 101.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 102.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 103.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 104.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 105.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 106.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 107.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 108.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 109.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 110.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 111.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 112.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 113.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 114.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 115.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 116.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 117.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 118.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 119.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 120.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 121.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 122.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 123.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 124.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 125.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 126.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 127.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 128.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 129.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 130.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 131.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 132.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 133.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 134.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 135.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 136.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 137.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 138.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 139.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 140.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 141.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 142.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 143.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 144.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 145.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 146.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 147.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 148.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 149.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 150.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 151.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 152.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 153.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 154.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 155.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 156.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 157.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 158.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 159.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 160.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 161.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 162.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 163.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 164.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 165.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 166.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 167.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 168.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 169.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 170.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 171.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 172.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 173.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 174.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 175.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 176.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 177.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 178.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 179.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 180.0,
+          "queue_pcu": 0.0
+        }
+      ]
+    },
+    {
+      "cycle": 1,
+      "seconds": 180.0,
+      "scheduled": 31,
+      "completed": 9,
+      "running": 22,
+      "pending": 0,
+      "fully_drained": false,
+      "collisions": 0,
+      "teleports": 0,
+      "emergency_stops": 0,
+      "completed_delay_s": 9.962222222222222,
+      "peak_queue_pcu": 1.4,
+      "clearance_extension_s": 0.0,
+      "priority_request_samples": 0,
+      "green_changes": 4,
+      "monitored_ticks": 180,
+      "message_samples": 0,
+      "decision_p95_ms": 6.356739999318961,
+      "sim_step_p95_ms": 0.9389950151671653,
+      "memory": {
+        "rss_mb": 243.78515625,
+        "peak_rss_mb": 243.78515625
+      },
+      "emergency_trips": [],
+      "regular_loss": {
+        "h8_1": 6.18,
+        "h8_11": 3.79,
+        "h8_2": 13.18,
+        "h8_4": 7.74,
+        "h8_3": 9.37,
+        "h8_7": 11.95,
+        "h8_6": 13.56,
+        "h8_19": 6.47,
+        "h8_8": 17.42,
+        "h8_0": 6.13,
+        "h8_5": 11.9,
+        "h8_9": 27.44,
+        "h8_10": 21.99,
+        "h8_12": 16.81,
+        "h8_13": 5.35,
+        "h8_14": 9.14,
+        "h8_15": 11.75,
+        "h8_16": 11.19,
+        "h8_17": 24.33,
+        "h8_18": 9.94,
+        "h8_20": 6.92,
+        "h8_21": 7.99,
+        "h8_22": 18.9,
+        "h8_23": 9.73,
+        "h8_24": 6.74,
+        "h8_25": 4.65,
+        "h8_26": 6.0,
+        "h8_27": 22.36,
+        "h8_28": 10.4,
+        "h8_29": 6.08,
+        "h8_30": 2.6
+      },
+      "regular_unfinished": 22,
+      "queues": [
+        {
+          "time_s": 1.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 2.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 3.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 4.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 5.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 6.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 7.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 8.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 9.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 10.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 11.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 12.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 13.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 14.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 15.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 16.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 17.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 18.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 19.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 20.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 21.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 22.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 23.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 24.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 25.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 26.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 27.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 28.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 29.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 30.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 31.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 32.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 33.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 34.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 35.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 36.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 37.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 38.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 39.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 40.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 41.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 42.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 43.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 44.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 45.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 46.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 47.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 48.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 49.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 50.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 51.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 52.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 53.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 54.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 55.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 56.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 57.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 58.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 59.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 60.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 61.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 62.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 63.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 64.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 65.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 66.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 67.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 68.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 69.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 70.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 71.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 72.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 73.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 74.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 75.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 76.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 77.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 78.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 79.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 80.0,
+          "queue_pcu": 1.0
+        },
+        {
+          "time_s": 81.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 82.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 83.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 84.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 85.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 86.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 87.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 88.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 89.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 90.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 91.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 92.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 93.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 94.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 95.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 96.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 97.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 98.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 99.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 100.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 101.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 102.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 103.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 104.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 105.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 106.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 107.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 108.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 109.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 110.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 111.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 112.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 113.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 114.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 115.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 116.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 117.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 118.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 119.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 120.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 121.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 122.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 123.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 124.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 125.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 126.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 127.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 128.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 129.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 130.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 131.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 132.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 133.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 134.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 135.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 136.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 137.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 138.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 139.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 140.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 141.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 142.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 143.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 144.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 145.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 146.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 147.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 148.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 149.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 150.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 151.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 152.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 153.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 154.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 155.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 156.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 157.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 158.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 159.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 160.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 161.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 162.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 163.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 164.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 165.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 166.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 167.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 168.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 169.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 170.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 171.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 172.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 173.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 174.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 175.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 176.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 177.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 178.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 179.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 180.0,
+          "queue_pcu": 0.0
+        }
+      ]
+    },
+    {
+      "cycle": 2,
+      "seconds": 180.0,
+      "scheduled": 31,
+      "completed": 6,
+      "running": 25,
+      "pending": 0,
+      "fully_drained": false,
+      "collisions": 0,
+      "teleports": 0,
+      "emergency_stops": 0,
+      "completed_delay_s": 9.166666666666666,
+      "peak_queue_pcu": 1.5,
+      "clearance_extension_s": 0.0,
+      "priority_request_samples": 0,
+      "green_changes": 4,
+      "monitored_ticks": 180,
+      "message_samples": 0,
+      "decision_p95_ms": 6.582614983199163,
+      "sim_step_p95_ms": 1.0552250023465604,
+      "memory": {
+        "rss_mb": 246.0546875,
+        "peak_rss_mb": 246.0546875
+      },
+      "emergency_trips": [],
+      "regular_loss": {
+        "h8_1": 6.65,
+        "h8_4": 6.86,
+        "h8_11": 3.1,
+        "h8_3": 10.74,
+        "h8_2": 13.79,
+        "h8_6": 13.86,
+        "h8_0": 6.17,
+        "h8_5": 16.98,
+        "h8_7": 33.34,
+        "h8_8": 17.12,
+        "h8_9": 28.21,
+        "h8_10": 24.16,
+        "h8_12": 15.54,
+        "h8_13": 5.88,
+        "h8_14": 9.56,
+        "h8_15": 9.77,
+        "h8_16": 11.04,
+        "h8_17": 24.77,
+        "h8_18": 12.03,
+        "h8_19": 7.22,
+        "h8_20": 6.65,
+        "h8_21": 8.91,
+        "h8_22": 19.11,
+        "h8_23": 8.42,
+        "h8_24": 6.94,
+        "h8_25": 5.04,
+        "h8_26": 9.42,
+        "h8_27": 22.27,
+        "h8_28": 4.01,
+        "h8_29": 5.54,
+        "h8_30": 2.65
+      },
+      "regular_unfinished": 25,
+      "queues": [
+        {
+          "time_s": 1.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 2.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 3.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 4.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 5.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 6.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 7.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 8.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 9.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 10.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 11.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 12.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 13.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 14.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 15.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 16.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 17.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 18.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 19.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 20.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 21.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 22.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 23.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 24.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 25.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 26.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 27.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 28.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 29.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 30.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 31.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 32.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 33.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 34.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 35.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 36.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 37.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 38.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 39.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 40.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 41.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 42.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 43.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 44.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 45.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 46.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 47.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 48.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 49.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 50.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 51.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 52.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 53.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 54.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 55.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 56.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 57.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 58.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 59.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 60.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 61.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 62.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 63.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 64.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 65.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 66.0,
+          "queue_pcu": 0.5
+        },
+        {
+          "time_s": 67.0,
+          "queue_pcu": 0.5
+        },
+        {
+          "time_s": 68.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 69.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 70.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 71.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 72.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 73.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 74.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 75.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 76.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 77.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 78.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 79.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 80.0,
+          "queue_pcu": 1.5
+        },
+        {
+          "time_s": 81.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 82.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 83.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 84.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 85.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 86.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 87.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 88.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 89.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 90.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 91.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 92.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 93.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 94.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 95.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 96.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 97.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 98.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 99.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 100.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 101.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 102.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 103.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 104.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 105.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 106.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 107.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 108.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 109.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 110.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 111.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 112.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 113.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 114.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 115.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 116.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 117.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 118.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 119.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 120.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 121.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 122.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 123.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 124.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 125.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 126.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 127.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 128.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 129.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 130.0,
+          "queue_pcu": 1.4
+        },
+        {
+          "time_s": 131.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 132.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 133.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 134.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 135.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 136.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 137.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 138.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 139.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 140.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 141.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 142.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 143.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 144.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 145.0,
+          "queue_pcu": 1.2
+        },
+        {
+          "time_s": 146.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 147.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 148.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 149.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 150.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 151.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 152.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 153.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 154.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 155.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 156.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 157.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 158.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 159.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 160.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 161.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 162.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 163.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 164.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 165.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 166.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 167.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 168.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 169.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 170.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 171.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 172.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 173.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 174.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 175.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 176.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 177.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 178.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 179.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 180.0,
+          "queue_pcu": 0.0
+        }
+      ]
+    }
+  ],
+  "error": null,
+  "wall_seconds": 0.8460864999797195,
+  "cpu_seconds": 0.703125,
+  "memory": {
+    "rss_mb": 246.0546875,
+    "peak_rss_mb": 246.0546875
+  },
+  "simulation_passed": false
+}

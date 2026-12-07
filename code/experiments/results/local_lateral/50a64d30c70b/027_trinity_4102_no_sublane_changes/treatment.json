@@ -1,0 +1,109 @@
+{
+  "drivers": [
+    {
+      "applied": 363,
+      "restored": 363,
+      "removed_active": 0,
+      "still_active": 0
+    }
+  ],
+  "events": [
+    {
+      "time_s": 59.0,
+      "collider": "h8_47",
+      "victim": "h8_57",
+      "lane": "124316968#2-AddedOffRampEdge_0"
+    },
+    {
+      "time_s": 102.0,
+      "collider": "h8_110",
+      "victim": "h8_136",
+      "lane": "124316968#2-AddedOffRampEdge_0"
+    },
+    {
+      "time_s": 120.0,
+      "collider": "h8_137",
+      "victim": "h8_127",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_8_1"
+    },
+    {
+      "time_s": 121.0,
+      "collider": "h8_137",
+      "victim": "h8_127",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_8_1"
+    },
+    {
+      "time_s": 122.0,
+      "collider": "h8_137",
+      "victim": "h8_127",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_8_1"
+    },
+    {
+      "time_s": 213.0,
+      "collider": "h8_257",
+      "victim": "h8_22",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_8_2"
+    },
+    {
+      "time_s": 214.0,
+      "collider": "h8_257",
+      "victim": "h8_22",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_8_2"
+    },
+    {
+      "time_s": 219.0,
+      "collider": "h8_46",
+      "victim": "h8_80",
+      "lane": ":cluster_10784153212_11707402967_11707460669_2999494951_3_1"
+    },
+    {
+      "time_s": 220.0,
+      "collider": "h8_46",
+      "victim": "h8_80",
+      "lane": ":cluster_10784153212_11707402967_11707460669_2999494951_3_1"
+    },
+    {
+      "time_s": 221.0,
+      "collider": "h8_46",
+      "victim": "h8_80",
+      "lane": ":cluster_10784153212_11707402967_11707460669_2999494951_3_1"
+    },
+    {
+      "time_s": 270.0,
+      "collider": "h8_26",
+      "victim": "h8_318",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_3_0"
+    },
+    {
+      "time_s": 271.0,
+      "collider": "h8_26",
+      "victim": "h8_318",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_3_0"
+    },
+    {
+      "time_s": 312.0,
+      "collider": "h8_37",
+      "victim": "h8_398",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_3_0"
+    },
+    {
+      "time_s": 313.0,
+      "collider": "h8_37",
+      "victim": "h8_398",
+      "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_3_0"
+    },
+    {
+      "time_s": 509.0,
+      "collider": "h8_216",
+      "victim": "h8_219",
+      "lane": "638531680#0_1"
+    },
+    {
+      "time_s": 510.0,
+      "collider": "h8_216",
+      "victim": "h8_219",
+      "lane": "638531680#0_1"
+    }
+  ],
+  "limit": "Local one-factor diagnostic; production driving/network configurations remain unchanged"
+}

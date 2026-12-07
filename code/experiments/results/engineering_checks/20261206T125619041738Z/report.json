@@ -1,0 +1,143 @@
+{
+  "started_utc": "20261206T125619041738Z",
+  "live": true,
+  "checks": [
+    {
+      "name": "unit_tests",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "area_preflight",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "width_transitions",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "short_junction_links",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "behavior_safety_audit",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "osm_sources",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "paths_old_airport_road",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "paths_trinity",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "paths_domlur",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "paths_silk_board",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "collision_triage",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "domlur_driving_models",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "domlur_rear_clearance",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "domlur_gap1",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "domlur_wait",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "domlur_local_wait",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "reduced_junction_probe",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "localized_wait_probe",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "localized_sham_control",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "junction_probes",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "ambulance_route_coverage",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "ambulance_traces",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "ppo_ambulance",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "calibration_packet",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "remaining_collision_cases",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "locked_scope_acceptance",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "status",
+      "exit_code": 0,
+      "passed": true
+    }
+  ],
+  "interpretation": "Passing engineering checks does not establish collision-free operation or PPO benefit.",
+  "passed": true
+}

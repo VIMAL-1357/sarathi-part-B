@@ -1,0 +1,2156 @@
+{
+  "expected_runs": 96,
+  "completed_runs": 96,
+  "software_failures": [],
+  "integrity_failures": [],
+  "production_files_changed": [],
+  "boundary": [
+    {
+      "area": "old_airport_road",
+      "time": 308,
+      "treatment": "sham_mode",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 308,
+      "treatment": "sham_lc",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 308,
+      "treatment": "control",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 308,
+      "treatment": "sublane_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 308,
+      "treatment": "pushy_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 308,
+      "treatment": "assertive_one",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 312,
+      "treatment": "control",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 308,
+      "treatment": "no_sublane_changes",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 312,
+      "treatment": "sham_lc",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 312,
+      "treatment": "pushy_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": false,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 312,
+      "treatment": "sham_mode",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 312,
+      "treatment": "sublane_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 312,
+      "treatment": "no_sublane_changes",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "old_airport_road",
+      "time": 312,
+      "treatment": "assertive_one",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "area": "trinity",
+      "time": 202,
+      "treatment": "control",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 202,
+      "treatment": "sham_lc",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 202,
+      "treatment": "sham_mode",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 202,
+      "treatment": "pushy_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 202,
+      "treatment": "sublane_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 202,
+      "treatment": "assertive_one",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 202,
+      "treatment": "no_sublane_changes",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 206,
+      "treatment": "control",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 206,
+      "treatment": "sham_lc",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 206,
+      "treatment": "sham_mode",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 206,
+      "treatment": "pushy_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 206,
+      "treatment": "sublane_zero",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 206,
+      "treatment": "assertive_one",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    },
+    {
+      "area": "trinity",
+      "time": 206,
+      "treatment": "no_sublane_changes",
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 6
+    }
+  ],
+  "comparisons": [
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "pushy_zero",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 19.099999999999998,
+        "conditional_completed_delay_s": 58.11677419354839,
+        "recorded_departed_loss_s": 12611.34
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -192.0599999999995,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 17.9,
+        "conditional_completed_delay_s": 60.568064516129034,
+        "recorded_departed_loss_s": 13143.27
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 339.8700000000008,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "assertive_one",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 20.4,
+        "conditional_completed_delay_s": 60.81069124423963,
+        "recorded_departed_loss_s": 13195.92
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 392.52000000000044,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "no_sublane_changes",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 3,
+        "teleports": 1,
+        "peak_queue_pcu": 116.5,
+        "conditional_completed_delay_s": 273.4659907834101,
+        "recorded_departed_loss_s": 59342.12
+      },
+      "collision_delta": 3,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 46538.72,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "pushy_zero",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 3,
+        "teleports": 0,
+        "peak_queue_pcu": 20.3,
+        "conditional_completed_delay_s": 57.46271186440678,
+        "recorded_departed_loss_s": 13561.2
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 211.6900000000005,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 16.8,
+        "conditional_completed_delay_s": 55.660254237288136,
+        "recorded_departed_loss_s": 13135.82
+      },
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -213.6900000000005,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "assertive_one",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 3,
+        "teleports": 0,
+        "peak_queue_pcu": 19.6,
+        "conditional_completed_delay_s": 57.16953389830508,
+        "recorded_departed_loss_s": 13492.01
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 142.5,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "no_sublane_changes",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 16.3,
+        "conditional_completed_delay_s": 56.36567796610169,
+        "recorded_departed_loss_s": 13302.3
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -47.210000000000946,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "pushy_zero",
+      "control": {
+        "scheduled": 419,
+        "completed": 419,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 7,
+        "teleports": 13,
+        "peak_queue_pcu": 82.6,
+        "conditional_completed_delay_s": 376.67513126491644,
+        "recorded_departed_loss_s": 157826.88
+      },
+      "changed": {
+        "scheduled": 419,
+        "completed": 419,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 13,
+        "teleports": 7,
+        "peak_queue_pcu": 84.0,
+        "conditional_completed_delay_s": 214.8453937947494,
+        "recorded_departed_loss_s": 90020.22
+      },
+      "collision_delta": 6,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -67806.66,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 419,
+        "completed": 419,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 7,
+        "teleports": 13,
+        "peak_queue_pcu": 82.6,
+        "conditional_completed_delay_s": 376.67513126491644,
+        "recorded_departed_loss_s": 157826.88
+      },
+      "changed": {
+        "scheduled": 419,
+        "completed": 419,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 3,
+        "teleports": 8,
+        "peak_queue_pcu": 88.0,
+        "conditional_completed_delay_s": 202.96875894988068,
+        "recorded_departed_loss_s": 85043.91
+      },
+      "collision_delta": -4,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -72782.97,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "assertive_one",
+      "control": {
+        "scheduled": 419,
+        "completed": 419,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 7,
+        "teleports": 13,
+        "peak_queue_pcu": 82.6,
+        "conditional_completed_delay_s": 376.67513126491644,
+        "recorded_departed_loss_s": 157826.88
+      },
+      "changed": {
+        "scheduled": 419,
+        "completed": 419,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 8,
+        "teleports": 5,
+        "peak_queue_pcu": 88.9,
+        "conditional_completed_delay_s": 214.31460620525058,
+        "recorded_departed_loss_s": 89797.82
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -68029.06,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "no_sublane_changes",
+      "control": {
+        "scheduled": 419,
+        "completed": 419,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 7,
+        "teleports": 13,
+        "peak_queue_pcu": 82.6,
+        "conditional_completed_delay_s": 376.67513126491644,
+        "recorded_departed_loss_s": 157826.88
+      },
+      "changed": {
+        "scheduled": 419,
+        "completed": 336,
+        "running": 83,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 8,
+        "teleports": 18,
+        "peak_queue_pcu": 143.79999999999998,
+        "conditional_completed_delay_s": 556.1353571428572,
+        "recorded_departed_loss_s": 309324.62
+      },
+      "collision_delta": 1,
+      "completed_delta": -83,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        true,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "pushy_zero",
+      "control": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 6,
+        "teleports": 0,
+        "peak_queue_pcu": 169.70000000000002,
+        "conditional_completed_delay_s": 164.04073333333332,
+        "recorded_departed_loss_s": 73818.33
+      },
+      "changed": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 11,
+        "teleports": 3,
+        "peak_queue_pcu": 163.6,
+        "conditional_completed_delay_s": 169.9978,
+        "recorded_departed_loss_s": 76499.01
+      },
+      "collision_delta": 5,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 2680.679999999993,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 6,
+        "teleports": 0,
+        "peak_queue_pcu": 169.70000000000002,
+        "conditional_completed_delay_s": 164.04073333333332,
+        "recorded_departed_loss_s": 73818.33
+      },
+      "changed": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 6,
+        "teleports": 0,
+        "peak_queue_pcu": 153.2,
+        "conditional_completed_delay_s": 156.8844222222222,
+        "recorded_departed_loss_s": 70597.99
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -3220.3399999999965,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "assertive_one",
+      "control": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 6,
+        "teleports": 0,
+        "peak_queue_pcu": 169.70000000000002,
+        "conditional_completed_delay_s": 164.04073333333332,
+        "recorded_departed_loss_s": 73818.33
+      },
+      "changed": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 16,
+        "teleports": 0,
+        "peak_queue_pcu": 159.6,
+        "conditional_completed_delay_s": 161.74695555555556,
+        "recorded_departed_loss_s": 72786.13
+      },
+      "collision_delta": 10,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -1032.199999999997,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "no_sublane_changes",
+      "control": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 6,
+        "teleports": 0,
+        "peak_queue_pcu": 169.70000000000002,
+        "conditional_completed_delay_s": 164.04073333333332,
+        "recorded_departed_loss_s": 73818.33
+      },
+      "changed": {
+        "scheduled": 450,
+        "completed": 450,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 8,
+        "teleports": 0,
+        "peak_queue_pcu": 158.6,
+        "conditional_completed_delay_s": 160.18806666666666,
+        "recorded_departed_loss_s": 72084.63
+      },
+      "collision_delta": 2,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -1733.699999999997,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\lateral_holdout\\b55f5f63ea42",
+      "area": "trinity",
+      "seed": 4103,
+      "load": 1,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 432,
+        "completed": 420,
+        "running": 12,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 4,
+        "teleports": 2,
+        "peak_queue_pcu": 133.70000000000002,
+        "conditional_completed_delay_s": 129.94538095238096,
+        "recorded_departed_loss_s": 61680.28
+      },
+      "changed": {
+        "scheduled": 432,
+        "completed": 418,
+        "running": 14,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 5,
+        "teleports": 2,
+        "peak_queue_pcu": 131.4,
+        "conditional_completed_delay_s": 130.77275119617224,
+        "recorded_departed_loss_s": 62668.34
+      },
+      "collision_delta": 1,
+      "completed_delta": -2,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\lateral_holdout\\b55f5f63ea42",
+      "area": "trinity",
+      "seed": 4103,
+      "load": 4,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 1763,
+        "completed": 749,
+        "running": 869,
+        "pending": 144,
+        "fully_drained": false,
+        "collisions": 58,
+        "teleports": 2,
+        "peak_queue_pcu": 732.2,
+        "conditional_completed_delay_s": 241.15654205607476,
+        "recorded_departed_loss_s": 724670.4
+      },
+      "changed": {
+        "scheduled": 1763,
+        "completed": 775,
+        "running": 860,
+        "pending": 127,
+        "fully_drained": false,
+        "collisions": 64,
+        "teleports": 2,
+        "peak_queue_pcu": 736.9000000000001,
+        "conditional_completed_delay_s": 259.14371612903227,
+        "recorded_departed_loss_s": 746354.53
+      },
+      "collision_delta": 6,
+      "completed_delta": 26,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\lateral_holdout\\b55f5f63ea42",
+      "area": "trinity",
+      "seed": 4104,
+      "load": 1,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 436,
+        "completed": 436,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 8,
+        "teleports": 0,
+        "peak_queue_pcu": 159.9,
+        "conditional_completed_delay_s": 140.39197247706423,
+        "recorded_departed_loss_s": 61210.9
+      },
+      "changed": {
+        "scheduled": 436,
+        "completed": 435,
+        "running": 1,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 3,
+        "teleports": 0,
+        "peak_queue_pcu": 121.4,
+        "conditional_completed_delay_s": 139.89445977011493,
+        "recorded_departed_loss_s": 61250.18
+      },
+      "collision_delta": -5,
+      "completed_delta": -1,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        true,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\lateral_holdout\\b55f5f63ea42",
+      "area": "trinity",
+      "seed": 4103,
+      "load": 8,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 3640,
+        "completed": 566,
+        "running": 1714,
+        "pending": 1358,
+        "fully_drained": false,
+        "collisions": 37,
+        "teleports": 6,
+        "peak_queue_pcu": 1134.1000000000001,
+        "conditional_completed_delay_s": 250.68305653710246,
+        "recorded_departed_loss_s": 1153166.94
+      },
+      "changed": {
+        "scheduled": 3640,
+        "completed": 567,
+        "running": 1806,
+        "pending": 1266,
+        "fully_drained": false,
+        "collisions": 44,
+        "teleports": 8,
+        "peak_queue_pcu": 1115.7,
+        "conditional_completed_delay_s": 241.81511463844797,
+        "recorded_departed_loss_s": 1140987.15
+      },
+      "collision_delta": 7,
+      "completed_delta": 1,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\lateral_holdout\\b55f5f63ea42",
+      "area": "trinity",
+      "seed": 4104,
+      "load": 4,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 1767,
+        "completed": 764,
+        "running": 875,
+        "pending": 127,
+        "fully_drained": false,
+        "collisions": 43,
+        "teleports": 4,
+        "peak_queue_pcu": 733.3000000000001,
+        "conditional_completed_delay_s": 250.58527486910995,
+        "recorded_departed_loss_s": 727594.92
+      },
+      "changed": {
+        "scheduled": 1767,
+        "completed": 736,
+        "running": 886,
+        "pending": 145,
+        "fully_drained": false,
+        "collisions": 50,
+        "teleports": 4,
+        "peak_queue_pcu": 734.9000000000001,
+        "conditional_completed_delay_s": 243.83009510869564,
+        "recorded_departed_loss_s": 732910.23
+      },
+      "collision_delta": 7,
+      "completed_delta": -28,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\lateral_holdout\\b55f5f63ea42",
+      "area": "trinity",
+      "seed": 4104,
+      "load": 8,
+      "treatment": "sublane_zero",
+      "control": {
+        "scheduled": 3504,
+        "completed": 702,
+        "running": 1789,
+        "pending": 1012,
+        "fully_drained": false,
+        "collisions": 82,
+        "teleports": 8,
+        "peak_queue_pcu": 1079.3000000000002,
+        "conditional_completed_delay_s": 271.6785897435897,
+        "recorded_departed_loss_s": 1114995.4
+      },
+      "changed": {
+        "scheduled": 3504,
+        "completed": 771,
+        "running": 1667,
+        "pending": 1066,
+        "fully_drained": false,
+        "collisions": 71,
+        "teleports": 10,
+        "peak_queue_pcu": 1039.0000000000002,
+        "conditional_completed_delay_s": 296.0606874189364,
+        "recorded_departed_loss_s": 1087691.88
+      },
+      "collision_delta": -11,
+      "completed_delta": 69,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6650aecec69d",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "offset_-0.25",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.041382488479265,
+        "recorded_departed_loss_s": 12811.98
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 8.579999999999927,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6650aecec69d",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "offset_0.25",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 17.9,
+        "conditional_completed_delay_s": 58.863732718894006,
+        "recorded_departed_loss_s": 12773.43
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -29.969999999999345,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6650aecec69d",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "offset_-0.25",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 3,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 57.828050847457625,
+        "recorded_departed_loss_s": 13647.42
+      },
+      "collision_delta": 1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 297.90999999999985,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6650aecec69d",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "offset_0.25",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56512711864407,
+        "recorded_departed_loss_s": 13349.37
+      },
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -0.13999999999941792,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6b71a52db835",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "foes_only",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6b71a52db835",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "changed": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 15.2,
+        "conditional_completed_delay_s": 58.54414746543779,
+        "recorded_departed_loss_s": 12704.08
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -99.31999999999971,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6b71a52db835",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "foes_only",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 0.0,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6b71a52db835",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "changed": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 16.3,
+        "conditional_completed_delay_s": 57.4621186440678,
+        "recorded_departed_loss_s": 13561.06
+      },
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 211.54999999999927,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_validation\\e35aa7bdc67b",
+      "area": "old_airport_road",
+      "seed": 4105,
+      "load": 1,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 186,
+        "completed": 155,
+        "running": 31,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.2,
+        "conditional_completed_delay_s": 47.9981935483871,
+        "recorded_departed_loss_s": 9502.2
+      },
+      "changed": {
+        "scheduled": 186,
+        "completed": 152,
+        "running": 34,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 19.2,
+        "conditional_completed_delay_s": 48.687236842105264,
+        "recorded_departed_loss_s": 9776.86
+      },
+      "collision_delta": 0,
+      "completed_delta": -3,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_validation\\e35aa7bdc67b",
+      "area": "old_airport_road",
+      "seed": 4105,
+      "load": 4,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 946,
+        "completed": 657,
+        "running": 289,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 21,
+        "teleports": 0,
+        "peak_queue_pcu": 181.1,
+        "conditional_completed_delay_s": 114.34217656012177,
+        "recorded_departed_loss_s": 136513.76
+      },
+      "changed": {
+        "scheduled": 946,
+        "completed": 520,
+        "running": 426,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 14,
+        "teleports": 2,
+        "peak_queue_pcu": 153.0,
+        "conditional_completed_delay_s": 109.38605769230769,
+        "recorded_departed_loss_s": 195562.64
+      },
+      "collision_delta": -7,
+      "completed_delta": -137,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_validation\\e35aa7bdc67b",
+      "area": "old_airport_road",
+      "seed": 4106,
+      "load": 1,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 205,
+        "completed": 175,
+        "running": 30,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 15.0,
+        "conditional_completed_delay_s": 52.0112,
+        "recorded_departed_loss_s": 11074.31
+      },
+      "changed": {
+        "scheduled": 205,
+        "completed": 174,
+        "running": 31,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 14.3,
+        "conditional_completed_delay_s": 51.682011494252876,
+        "recorded_departed_loss_s": 10941.05
+      },
+      "collision_delta": -1,
+      "completed_delta": -1,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_validation\\e35aa7bdc67b",
+      "area": "old_airport_road",
+      "seed": 4105,
+      "load": 8,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 1674,
+        "completed": 654,
+        "running": 1014,
+        "pending": 6,
+        "fully_drained": false,
+        "collisions": 40,
+        "teleports": 8,
+        "peak_queue_pcu": 249.39999999999998,
+        "conditional_completed_delay_s": 164.39989296636085,
+        "recorded_departed_loss_s": 512826.1
+      },
+      "changed": {
+        "scheduled": 1674,
+        "completed": 607,
+        "running": 1061,
+        "pending": 6,
+        "fully_drained": false,
+        "collisions": 38,
+        "teleports": 14,
+        "peak_queue_pcu": 258.3,
+        "conditional_completed_delay_s": 157.33686985172983,
+        "recorded_departed_loss_s": 537792.58
+      },
+      "collision_delta": -2,
+      "completed_delta": -47,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_validation\\e35aa7bdc67b",
+      "area": "old_airport_road",
+      "seed": 4106,
+      "load": 4,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 902,
+        "completed": 638,
+        "running": 264,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 15,
+        "teleports": 0,
+        "peak_queue_pcu": 149.4,
+        "conditional_completed_delay_s": 96.51995297805642,
+        "recorded_departed_loss_s": 112887.69
+      },
+      "changed": {
+        "scheduled": 902,
+        "completed": 637,
+        "running": 265,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 12,
+        "teleports": 0,
+        "peak_queue_pcu": 175.1,
+        "conditional_completed_delay_s": 100.48897959183674,
+        "recorded_departed_loss_s": 115642.04
+      },
+      "collision_delta": -3,
+      "completed_delta": -1,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_validation\\e35aa7bdc67b",
+      "area": "old_airport_road",
+      "seed": 4106,
+      "load": 8,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 1814,
+        "completed": 555,
+        "running": 1249,
+        "pending": 8,
+        "fully_drained": false,
+        "collisions": 39,
+        "teleports": 7,
+        "peak_queue_pcu": 270.2,
+        "conditional_completed_delay_s": 128.4993873873874,
+        "recorded_departed_loss_s": 621839.17
+      },
+      "changed": {
+        "scheduled": 1814,
+        "completed": 551,
+        "running": 1256,
+        "pending": 7,
+        "fully_drained": false,
+        "collisions": 22,
+        "teleports": 8,
+        "peak_queue_pcu": 277.6,
+        "conditional_completed_delay_s": 128.28869328493647,
+        "recorded_departed_loss_s": 623503.37
+      },
+      "collision_delta": -17,
+      "completed_delta": -4,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_drain\\f47b168627a4",
+      "area": "old_airport_road",
+      "seed": 4105,
+      "load": 1,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 186,
+        "completed": 186,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.2,
+        "conditional_completed_delay_s": 53.12016129032258,
+        "recorded_departed_loss_s": 9880.35
+      },
+      "changed": {
+        "scheduled": 186,
+        "completed": 186,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 19.2,
+        "conditional_completed_delay_s": 54.3097311827957,
+        "recorded_departed_loss_s": 10101.61
+      },
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 221.26000000000022,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "source": "experiments\\results\\conflict_drain\\f47b168627a4",
+      "area": "old_airport_road",
+      "seed": 4106,
+      "load": 1,
+      "treatment": "foes_entry_yield",
+      "control": {
+        "scheduled": 205,
+        "completed": 205,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 15.0,
+        "conditional_completed_delay_s": 55.14448780487805,
+        "recorded_departed_loss_s": 11304.62
+      },
+      "changed": {
+        "scheduled": 205,
+        "completed": 205,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 14.3,
+        "conditional_completed_delay_s": 54.48326829268293,
+        "recorded_departed_loss_s": 11169.07
+      },
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": -135.5500000000011,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    }
+  ],
+  "sham_checks": [
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "treatment": "sham_mode",
+      "matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "treatment": "sham_lc",
+      "matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "treatment": "control",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "treatment": "control",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "treatment": "sham_lc",
+      "matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "treatment": "sham_mode",
+      "matches": true
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "treatment": "control",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "treatment": "sham_lc",
+      "matches": true
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "treatment": "sham_mode",
+      "matches": true
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "treatment": "control",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "treatment": "sham_lc",
+      "matches": true
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "treatment": "sham_mode",
+      "matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "treatment": "offset_0.0",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "treatment": "offset_0.0",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "treatment": "sham",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "treatment": "sham",
+      "original_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4105,
+      "treatment": "sham",
+      "extended_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4105,
+      "treatment": "foes_entry_yield",
+      "extended_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4106,
+      "treatment": "sham",
+      "extended_prefix_matches": true
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4106,
+      "treatment": "foes_entry_yield",
+      "extended_prefix_matches": true
+    }
+  ],
+  "copy_scope_checks": [
+    {
+      "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\scenarios\\offset_-0.25\\corridor.yaml",
+      "changes": [
+        {
+          "index": 650,
+          "tag": "lane",
+          "id": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0",
+          "request_index": "0",
+          "attributes": [
+            "shape",
+            "length"
+          ]
+        }
+      ]
+    },
+    {
+      "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\scenarios\\offset_0.0\\corridor.yaml",
+      "changes": []
+    },
+    {
+      "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6650aecec69d\\scenarios\\offset_0.25\\corridor.yaml",
+      "changes": [
+        {
+          "index": 650,
+          "tag": "lane",
+          "id": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0",
+          "request_index": "0",
+          "attributes": [
+            "shape",
+            "length"
+          ]
+        }
+      ]
+    },
+    {
+      "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\scenarios\\foes_entry_yield\\corridor.yaml",
+      "changes": [
+        {
+          "index": 2067,
+          "tag": "request",
+          "id": null,
+          "request_index": "4",
+          "attributes": [
+            "foes"
+          ]
+        },
+        {
+          "index": 2068,
+          "tag": "request",
+          "id": null,
+          "request_index": "5",
+          "attributes": [
+            "response",
+            "cont",
+            "foes"
+          ]
+        }
+      ]
+    },
+    {
+      "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\scenarios\\foes_only\\corridor.yaml",
+      "changes": [
+        {
+          "index": 2067,
+          "tag": "request",
+          "id": null,
+          "request_index": "4",
+          "attributes": [
+            "foes"
+          ]
+        },
+        {
+          "index": 2068,
+          "tag": "request",
+          "id": null,
+          "request_index": "5",
+          "attributes": [
+            "response",
+            "foes"
+          ]
+        }
+      ]
+    },
+    {
+      "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\scenarios\\sham\\corridor.yaml",
+      "changes": []
+    }
+  ],
+  "decisions": [
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "treatment": "pushy_zero",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 2,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "treatment": "sublane_zero",
+      "pairs": 2,
+      "collision_improvements": 1,
+      "collision_regressions": 1,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "treatment": "assertive_one",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 1,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "old_airport_road",
+      "treatment": "no_sublane_changes",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 1,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "treatment": "pushy_zero",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 2,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "treatment": "sublane_zero",
+      "pairs": 2,
+      "collision_improvements": 1,
+      "collision_regressions": 0,
+      "completion_regressions": 0,
+      "verdict": "diagnostic_only_requires_more_validation"
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "treatment": "assertive_one",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 2,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\local_lateral\\50a64d30c70b",
+      "area": "trinity",
+      "treatment": "no_sublane_changes",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 2,
+      "completion_regressions": 1,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\lateral_holdout\\b55f5f63ea42",
+      "area": "trinity",
+      "treatment": "sublane_zero",
+      "pairs": 6,
+      "collision_improvements": 2,
+      "collision_regressions": 4,
+      "completion_regressions": 3,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6650aecec69d",
+      "area": "old_airport_road",
+      "treatment": "offset_-0.25",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 2,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6650aecec69d",
+      "area": "old_airport_road",
+      "treatment": "offset_0.25",
+      "pairs": 2,
+      "collision_improvements": 1,
+      "collision_regressions": 1,
+      "completion_regressions": 0,
+      "verdict": "rejected_as_general_fix"
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6b71a52db835",
+      "area": "old_airport_road",
+      "treatment": "foes_only",
+      "pairs": 2,
+      "collision_improvements": 0,
+      "collision_regressions": 0,
+      "completion_regressions": 0,
+      "verdict": "diagnostic_only_requires_more_validation"
+    },
+    {
+      "source": "experiments\\results\\path_geometry\\6b71a52db835",
+      "area": "old_airport_road",
+      "treatment": "foes_entry_yield",
+      "pairs": 2,
+      "collision_improvements": 1,
+      "collision_regressions": 0,
+      "completion_regressions": 0,
+      "verdict": "diagnostic_only_requires_more_validation"
+    },
+    {
+      "source": "experiments\\results\\conflict_validation\\e35aa7bdc67b",
+      "area": "old_airport_road",
+      "treatment": "foes_entry_yield",
+      "pairs": 6,
+      "collision_improvements": 5,
+      "collision_regressions": 0,
+      "completion_regressions": 6,
+      "verdict": "collision_throughput_tradeoff_not_accepted"
+    },
+    {
+      "source": "experiments\\results\\conflict_drain\\f47b168627a4",
+      "area": "old_airport_road",
+      "treatment": "foes_entry_yield",
+      "pairs": 2,
+      "collision_improvements": 1,
+      "collision_regressions": 0,
+      "completion_regressions": 0,
+      "verdict": "diagnostic_only_requires_more_validation"
+    }
+  ],
+  "production_treatment_enabled": false,
+  "collision_free_operation_established": false,
+  "notes": [
+    "All late-boundary single-factor treatments retained the target collision",
+    "Seed 4103 was previously inspected in stress tests; 4104 is additional traffic randomness, not an unseen-area holdout",
+    "Conflict candidate validation uses fresh traffic seeds 4105 and 4106 in an already inspected area",
+    "Collision records are distinct collider/victim/lane triples, not accident frequency estimates",
+    "Ordinary cost is uncensored only when both runs drain and trip populations match",
+    "Network edits exist only in experimental copies; a production correction must be regenerated through the network source pipeline and validated"
+  ]
+}

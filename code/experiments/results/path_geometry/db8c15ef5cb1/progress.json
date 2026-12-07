@@ -1,0 +1,110 @@
+[
+  {
+    "id": "001_extra_gap_s4108_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\001_extra_gap_s4108_d1\\spec.json",
+    "seed": 4108,
+    "load": 1,
+    "treatment": "extra_gap",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 237,
+    "fully_drained": true
+  },
+  {
+    "id": "002_extra_gap_s4102_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\002_extra_gap_s4102_d1\\spec.json",
+    "seed": 4102,
+    "load": 1,
+    "treatment": "extra_gap",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 2,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "000_extra_gap_s4107_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\000_extra_gap_s4107_d4\\spec.json",
+    "seed": 4107,
+    "load": 4,
+    "treatment": "extra_gap",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 13,
+    "completed": 435,
+    "fully_drained": false
+  },
+  {
+    "id": "004_wait_buffer_s4108_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\004_wait_buffer_s4108_d1\\spec.json",
+    "seed": 4108,
+    "load": 1,
+    "treatment": "wait_buffer",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "completed": 237,
+    "fully_drained": true
+  },
+  {
+    "id": "005_wait_buffer_s4102_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\005_wait_buffer_s4102_d1\\spec.json",
+    "seed": 4102,
+    "load": 1,
+    "treatment": "wait_buffer",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "003_wait_buffer_s4107_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\003_wait_buffer_s4107_d4\\spec.json",
+    "seed": 4107,
+    "load": 4,
+    "treatment": "wait_buffer",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 9,
+    "completed": 425,
+    "fully_drained": false
+  },
+  {
+    "id": "007_cautious_filtering_s4108_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\007_cautious_filtering_s4108_d1\\spec.json",
+    "seed": 4108,
+    "load": 1,
+    "treatment": "cautious_filtering",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 237,
+    "fully_drained": true
+  },
+  {
+    "id": "008_cautious_filtering_s4102_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\008_cautious_filtering_s4102_d1\\spec.json",
+    "seed": 4102,
+    "load": 1,
+    "treatment": "cautious_filtering",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "006_cautious_filtering_s4107_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1\\006_cautious_filtering_s4107_d4\\spec.json",
+    "seed": 4107,
+    "load": 4,
+    "treatment": "cautious_filtering",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 8,
+    "completed": 326,
+    "fully_drained": false
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "004_s4105_d8_sham",
+  "area": "old_airport_road",
+  "load": 8,
+  "seed": 4105,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\conflict_validation\\e35aa7bdc67b\\routes\\old_airport_road_s4105_d8.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\conflict_validation\\e35aa7bdc67b\\004_s4105_d8_sham\\spec.json",
+  "scenario_manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\scenarios\\sham\\corridor.yaml",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\014_load_old_airport_road\\spec.json"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "011_collision_trace_silk_board",
+  "area": "silk_board",
+  "load": 1,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "collision_trace",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\silk_board_d1_s4101_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "trace": true,
+  "source_case": "137_load_silk_board",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\137_load_silk_board\\spec.json"
+}

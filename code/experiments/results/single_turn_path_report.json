@@ -1,0 +1,274 @@
+{
+  "production_changed": false,
+  "diagnostic_directory": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\merge_collision\\c8ffc2356f1d",
+  "campaign_directory": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\b463888f1199",
+  "trusted_controls": [
+    {
+      "time": 566,
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "time": 574,
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    }
+  ],
+  "frozen_campaign": {
+    "changed_inputs": []
+  },
+  "changed_default_inputs": [],
+  "rows": [
+    {
+      "id": "000_single_turn_s4107_d1",
+      "seed": 4107,
+      "load": 1,
+      "treatment": "single_turn",
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 1,
+          "reference": 0
+        },
+        "completed": {
+          "candidate": 208,
+          "reference": 208
+        },
+        "fully_drained": {
+          "candidate": true,
+          "reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 58.38850961538461,
+          "reference": 57.35019230769231
+        },
+        "peak_queue_pcu": {
+          "candidate": 19.6,
+          "reference": 32.5
+        }
+      },
+      "target_junction_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "001_single_turn_s4108_d1",
+      "seed": 4108,
+      "load": 1,
+      "treatment": "single_turn",
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 1,
+          "reference": 2
+        },
+        "completed": {
+          "candidate": 237,
+          "reference": 237
+        },
+        "fully_drained": {
+          "candidate": true,
+          "reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 56.662911392405064,
+          "reference": 57.05848101265823
+        },
+        "peak_queue_pcu": {
+          "candidate": 19.9,
+          "reference": 20.4
+        }
+      },
+      "target_junction_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "002_control_s4108_d1",
+      "seed": 4108,
+      "load": 1,
+      "treatment": "control",
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 2,
+          "reference": 2
+        },
+        "completed": {
+          "candidate": 237,
+          "reference": 237
+        },
+        "fully_drained": {
+          "candidate": true,
+          "reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 57.05848101265823,
+          "reference": 57.05848101265823
+        },
+        "peak_queue_pcu": {
+          "candidate": 20.4,
+          "reference": 20.4
+        }
+      },
+      "target_junction_records": null,
+      "control_matches": true
+    },
+    {
+      "id": "003_single_turn_s4108_d4",
+      "seed": 4108,
+      "load": 4,
+      "treatment": "single_turn",
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 13,
+          "reference": 17
+        },
+        "completed": {
+          "candidate": 586,
+          "reference": 553
+        },
+        "fully_drained": {
+          "candidate": false,
+          "reference": false
+        },
+        "teleports": {
+          "candidate": 2,
+          "reference": 4
+        },
+        "completed_delay_s": {
+          "candidate": 119.3851023890785,
+          "reference": 116.90998191681736
+        },
+        "peak_queue_pcu": {
+          "candidate": 143.7,
+          "reference": 149.29999999999998
+        }
+      },
+      "target_junction_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "004_control_s4108_d4",
+      "seed": 4108,
+      "load": 4,
+      "treatment": "control",
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 17,
+          "reference": 17
+        },
+        "completed": {
+          "candidate": 553,
+          "reference": 553
+        },
+        "fully_drained": {
+          "candidate": false,
+          "reference": false
+        },
+        "teleports": {
+          "candidate": 4,
+          "reference": 4
+        },
+        "completed_delay_s": {
+          "candidate": 116.90998191681736,
+          "reference": 116.90998191681736
+        },
+        "peak_queue_pcu": {
+          "candidate": 149.29999999999998,
+          "reference": 149.29999999999998
+        }
+      },
+      "target_junction_records": null,
+      "control_matches": true
+    },
+    {
+      "id": "005_single_turn_s4108_d8",
+      "seed": 4108,
+      "load": 8,
+      "treatment": "single_turn",
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 21,
+          "reference": 18
+        },
+        "completed": {
+          "candidate": 554,
+          "reference": 610
+        },
+        "fully_drained": {
+          "candidate": false,
+          "reference": false
+        },
+        "teleports": {
+          "candidate": 16,
+          "reference": 13
+        },
+        "completed_delay_s": {
+          "candidate": 144.38240072202166,
+          "reference": 158.74965573770493
+        },
+        "peak_queue_pcu": {
+          "candidate": 315.2,
+          "reference": 260.5
+        }
+      },
+      "target_junction_records": 1,
+      "control_matches": null
+    },
+    {
+      "id": "006_single_turn_s4102_d1",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "single_turn",
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 1,
+          "reference": 1
+        },
+        "completed": {
+          "candidate": 236,
+          "reference": 236
+        },
+        "fully_drained": {
+          "candidate": true,
+          "reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 57.492118644067794,
+          "reference": 56.71203389830509
+        },
+        "peak_queue_pcu": {
+          "candidate": 29.900000000000002,
+          "reference": 21.7
+        }
+      },
+      "target_junction_records": 0,
+      "control_matches": null
+    }
+  ],
+  "unit_tests_passed": 75,
+  "decision": "Reject default activation: a previously collision-free nominal cohort gained one collision elsewhere and 8x demand regressed. Retain the scoped candidate and all failures for diagnosis."
+}

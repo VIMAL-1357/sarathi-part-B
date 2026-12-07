@@ -1,0 +1,756 @@
+{
+  "seed": 9101,
+  "seconds": 180,
+  "events": [
+    {
+      "time": 102.0,
+      "pair": [
+        "f7_main_ew_car_h8.0",
+        "f53_turn_in_1_bus_h8.0"
+      ],
+      "lane": ":J1_4_1",
+      "history": [
+        {
+          "time": 83.0,
+          "signals": {
+            "J1": "rrryyyyrrryyyy",
+            "J2": "rrrGGGgrrrGGGg",
+            "J3": "rrrGGGgrrrGGGg",
+            "J4": "rrrGGGgrrrGGGg"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 36.31503695963865,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 182.1979131579207,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 84.0,
+          "signals": {
+            "J1": "rrryyyyrrryyyy",
+            "J2": "rrrGGGgrrrGGGg",
+            "J3": "rrrGGGgrrrGGGg",
+            "J4": "rrrGGGgrrrGGGg"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 51.632657289197496,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 182.1979131579207,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 85.0,
+          "signals": {
+            "J1": "rrrrrrrrrrrrrr",
+            "J2": "rrrGGGgrrrGGGg",
+            "J3": "rrrGGGgrrrGGGg",
+            "J4": "rrrGGGgrrrGGGg"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 68.95027788389613,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 182.1979131579207,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 86.0,
+          "signals": {
+            "J1": "rrrrrrrrrrrrrr",
+            "J2": "rrrGGGgrrrGGGg",
+            "J3": "rrrGGGgrrrGGGg",
+            "J4": "rrrGGGgrrrGGGg"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 85.38188536768143,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 182.1979131579207,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 87.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "rrryyyyrrryyyy",
+            "J3": "rrryyyyrrryyyy",
+            "J4": "rrryyyyrrryyyy"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 102.63651602458661,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 182.1979131579207,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 88.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "rrryyyyrrryyyy",
+            "J3": "rrryyyyrrryyyy",
+            "J4": "rrryyyyrrryyyy"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 119.28112310127963,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 182.99579950273446,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 89.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "rrryyyyrrryyyy",
+            "J3": "rrryyyyrrryyyy",
+            "J4": "rrryyyyrrryyyy"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 135.5766390821228,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 184.6967798397568,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 90.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "rrrrrrrrrrrrrr",
+            "J3": "rrrrrrrrrrrrrr",
+            "J4": "rrrrrrrrrrrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 152.8100906324758,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "N1_J1",
+              "lane": "N1_J1_0",
+              "pos": 187.3546922701452,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 91.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "rrrrrrrrrrrrrr",
+            "J3": "rrrrrrrrrrrrrr",
+            "J4": "rrrrrrrrrrrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 169.3387224083874,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_2",
+              "lane": ":J1_2_0",
+              "pos": 1.2338085084961676,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 92.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 186.28547376254878,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_2",
+              "lane": ":J1_2_0",
+              "pos": 2.621458223276772,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 93.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 203.30082660596346,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_2",
+              "lane": ":J1_2_0",
+              "pos": 2.772463636584965,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 94.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 219.68887306376047,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_2",
+              "lane": ":J1_2_0",
+              "pos": 2.819988843984802,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 95.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 236.65849239749676,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_2",
+              "lane": ":J1_2_0",
+              "pos": 2.8449484012924873,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 96.0,
+          "signals": {
+            "J1": "GGgrrrrGGgrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 253.20961723632178,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_2",
+              "lane": ":J1_2_0",
+              "pos": 2.8475605386409626,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 97.0,
+          "signals": {
+            "J1": "yyyrrrryyyrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 267.33371593588635,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_14",
+              "lane": ":J1_14_0",
+              "pos": 0.7309981876815295,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 98.0,
+          "signals": {
+            "J1": "yyyrrrryyyrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 276.9578146354509,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_14",
+              "lane": ":J1_14_0",
+              "pos": 2.447182212318713,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 99.0,
+          "signals": {
+            "J1": "yyyrrrryyyrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 282.86241824342824,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_14",
+              "lane": ":J1_14_0",
+              "pos": 5.24997060592197,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 100.0,
+          "signals": {
+            "J1": "rrrrrrrrrrrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 284.26702185140556,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_14",
+              "lane": ":J1_14_0",
+              "pos": 8.848238569551736,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 101.0,
+          "signals": {
+            "J1": "rrrrrrrrrrrrrr",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "GGgrrrrGGgrrrr",
+            "J4": "GGgrrrrGGgrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": "J2_J1",
+              "lane": "J2_J1_1",
+              "pos": 284.54539623932504,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": ":J1_14",
+              "lane": ":J1_14_0",
+              "pos": 13.299985725319686,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        },
+        {
+          "time": 102.0,
+          "signals": {
+            "J1": "rrrGGGgrrrGGGg",
+            "J2": "GGgrrrrGGgrrrr",
+            "J3": "yyyrrrryyyrrrr",
+            "J4": "yyyrrrryyyrrrr"
+          },
+          "vehicles": {
+            "f7_main_ew_car_h8.0": {
+              "road": ":J1_4",
+              "lane": ":J1_4_1",
+              "pos": 0.3103124791045957,
+              "length": 4.4,
+              "route": [
+                "E5_J4",
+                "J4_J3",
+                "J3_J2",
+                "J2_J1",
+                "J1_W0"
+              ]
+            },
+            "f53_turn_in_1_bus_h8.0": {
+              "road": "J1_J2",
+              "lane": "J1_J2_1",
+              "pos": 4.929433985356999,
+              "length": 12.0,
+              "route": [
+                "N1_J1",
+                "J1_J2",
+                "J2_J3",
+                "J3_J4",
+                "J4_E5"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

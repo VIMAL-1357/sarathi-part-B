@@ -1,0 +1,23 @@
+# Exact package snapshot used for Part B experiments on Python 3.12 / Windows.
+certifi==2026.11.20
+cloudpickle==3.1.3
+eclipse-sumo==1.29.0
+Farama-Notifications==0.0.6
+filelock==4.3.2
+fsspec==2026.9.0
+gymnasium==1.4.0
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+mpmath==1.3.0
+networkx==3.7
+numpy==2.5.5
+pyproj==3.8.0
+PyYAML==6.0.4
+setuptools==84.2.1
+stable_baselines3==2.9.2
+sumo-data==1.29.0
+sumolib==1.29.0
+sympy==1.14.0
+torch==2.15.0
+traci==1.29.0
+typing_extensions==4.16.0

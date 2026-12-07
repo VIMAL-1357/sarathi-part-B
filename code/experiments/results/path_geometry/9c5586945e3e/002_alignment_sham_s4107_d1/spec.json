@@ -1,0 +1,22 @@
+{
+  "id": "002_alignment_sham_s4107_d1",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4107,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\routes\\old_airport_road_s4107_d1.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\9c5586945e3e\\002_alignment_sham_s4107_d1\\spec.json",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json",
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\000_s4107_d1_current\\spec.json",
+  "phase_treatment": "selective_protected_turn",
+  "plan_treatment": "current",
+  "single_path_reference": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\b463888f1199\\000_single_turn_s4107_d1\\spec.json",
+  "alignment_treatment": "alignment_sham",
+  "scenario_manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\9c5586945e3e\\scenarios\\alignment_sham\\corridor.yaml"
+}

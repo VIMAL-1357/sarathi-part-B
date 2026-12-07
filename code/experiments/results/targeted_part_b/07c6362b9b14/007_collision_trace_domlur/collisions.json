@@ -1,0 +1,5429 @@
+{
+  "events": [
+    {
+      "time_s": 186.0,
+      "collider": "h8_82",
+      "victim": "h8_147",
+      "lane": ":cluster_1282881320_287912297_3_0",
+      "type": "junction",
+      "history": [
+        {
+          "time_s": 166.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 15.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 16.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_111",
+                "h8_89",
+                "h8_96"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 347.16779337000844,
+              "speed": 18.408446696214376,
+              "xy": [
+                1469.0434986439798,
+                2083.4411958414207
+              ],
+              "angle": 310.43893737710965,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 172.44568869789833,
+              "speed": 14.703189806139562,
+              "xy": [
+                1204.8206862014617,
+                2232.8747095418953
+              ],
+              "angle": 49.764000612624436,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 167.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 16.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 17.0,
+              "clearing": [
+                "h8_12"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_89"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 365.6338826624378,
+              "speed": 18.466089292429388,
+              "xy": [
+                1455.0306412541736,
+                2095.3835023002043
+              ],
+              "angle": 310.43893737710704,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 187.1609084569896,
+              "speed": 14.71521975909127,
+              "xy": [
+                1216.054111832804,
+                2242.3797950921717
+              ],
+              "angle": 49.76400061262303,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 168.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 17.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yrrrrrrryyyy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 18.0,
+              "clearing": [
+                "h8_12"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_89"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 383.8972287453413,
+              "speed": 18.263346082903443,
+              "xy": [
+                1441.333562458415,
+                2107.4196678572052
+              ],
+              "angle": 312.753919871258,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 201.91726495312065,
+              "speed": 14.756356496131048,
+              "xy": [
+                1227.3189407652058,
+                2251.911452328853
+              ],
+              "angle": 49.76400061262634,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 169.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 18.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 19.0,
+              "clearing": [
+                "h8_12"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 402.44683891820534,
+              "speed": 18.54961017286405,
+              "xy": [
+                1427.7533822159025,
+                2119.9747804404856
+              ],
+              "angle": 312.75391987126,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 216.61994685329734,
+              "speed": 14.702681900176685,
+              "xy": [
+                1238.527012842584,
+                2261.4164288396432
+              ],
+              "angle": 49.60822962441668,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 170.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 19.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 20.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 421.83972555237636,
+              "speed": 19.392886634171006,
+              "xy": [
+                1413.5558387925955,
+                2133.100656010798
+              ],
+              "angle": 312.75391987126,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 231.56601624538195,
+              "speed": 14.94606939208461,
+              "xy": [
+                1249.8265131877013,
+                2271.199324871697
+              ],
+              "angle": 49.11459857456096,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 171.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 20.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 21.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_100",
+                "h8_103",
+                "h8_32"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 440.15950091357155,
+              "speed": 18.319775361195205,
+              "xy": [
+                1400.1439207474757,
+                2145.500207269114
+              ],
+              "angle": 312.753919871258,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 244.30336808306774,
+              "speed": 12.73735183768579,
+              "xy": [
+                1259.456182882801,
+                2279.5365127625664
+              ],
+              "angle": 49.114598574559096,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 172.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 21.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 22.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_100",
+                "h8_103",
+                "h8_32"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 458.8107086586468,
+              "speed": 18.651207745075226,
+              "xy": [
+                1387.382540513954,
+                2159.097120408505
+              ],
+              "angle": 319.6420090639451,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 253.32478587361567,
+              "speed": 9.021417790547936,
+              "xy": [
+                1266.2765388415207,
+                2285.4414493710765
+              ],
+              "angle": 49.114598574559096,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 173.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 22.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 23.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_100",
+                "h8_103",
+                "h8_32"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 477.7181238176003,
+              "speed": 18.907415158953516,
+              "xy": [
+                1375.1751042138583,
+                2173.4621354938245
+              ],
+              "angle": 319.6420090639451,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 259.0745750434378,
+              "speed": 5.749789169822117,
+              "xy": [
+                1270.6234840486106,
+                2289.2049532180736
+              ],
+              "angle": 49.11459857456096,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 174.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 23.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 24.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_100",
+                "h8_103",
+                "h8_32"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 496.80415135041625,
+              "speed": 19.086027532815933,
+              "xy": [
+                1362.852348122136,
+                2187.962852335486
+              ],
+              "angle": 319.6420090639451,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.1731376793804,
+              "speed": 2.098562635942584,
+              "xy": [
+                1272.2100355764421,
+                2290.5785598530765
+              ],
+              "angle": 49.114598574559096,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 175.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 24.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": [
+                "h8_38"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_100",
+                "h8_103",
+                "h8_32"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 514.9631434473843,
+              "speed": 18.15899209696806,
+              "xy": [
+                1351.1720878246856,
+                2201.804551767588
+              ],
+              "angle": 320.1611505181712,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.66242308882585,
+              "speed": 0.48928540944546484,
+              "xy": [
+                1272.5799442465984,
+                2290.898819860242
+              ],
+              "angle": 49.11459857456238,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 176.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 531.9907301258238,
+              "speed": 17.027586678439498,
+              "xy": [
+                1340.9102952213793,
+                2215.3529398518085
+              ],
+              "angle": 322.85107616934596,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.886363446448,
+              "speed": 0.2239403576221549,
+              "xy": [
+                1272.749247230671,
+                2291.045399216896
+              ],
+              "angle": 49.11459857456238,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 177.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 550.3450051263849,
+              "speed": 18.354275000561028,
+              "xy": [
+                1329.1868242874962,
+                2229.404502102538
+              ],
+              "angle": 320.1611505181712,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.88825577499676,
+              "speed": 0.0018923285487664498,
+              "xy": [
+                1272.7506778654772,
+                2291.04663783375
+              ],
+              "angle": 49.11459857456096,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 178.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 568.6944402196388,
+              "speed": 18.34943509325385,
+              "xy": [
+                1317.4664447594373,
+                2243.4523590443514
+              ],
+              "angle": 320.1611505181712,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.8887621671006,
+              "speed": 0.0005063921038368675,
+              "xy": [
+                1272.7510607071197,
+                2291.0469692908828
+              ],
+              "angle": 49.114598574559096,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 179.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 584.5352230591996,
+              "speed": 15.840782839560791,
+              "xy": [
+                1307.3484228171994,
+                2255.5796561543475
+              ],
+              "angle": 320.1611505181712,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.8889396021811,
+              "speed": 0.00017743508051787938,
+              "xy": [
+                1272.751194851268,
+                2291.047085430377
+              ],
+              "angle": 49.11459857456238,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 180.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 596.5679814292457,
+              "speed": 12.03275837004611,
+              "xy": [
+                1299.6627096522086,
+                2264.791627386092
+              ],
+              "angle": 320.1611505181712,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.8889396021811,
+              "speed": 0.0,
+              "xy": [
+                1272.751194851268,
+                2291.047085430377
+              ],
+              "angle": 49.11459857456238,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 181.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_189",
+                "h8_60"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 606.673630285006,
+              "speed": 10.105648855760203,
+              "xy": [
+                1293.2079038576505,
+                2272.528252993826
+              ],
+              "angle": 320.1611505181712,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": "26284196",
+              "lane": "26284196_0",
+              "position": 261.8889396021811,
+              "speed": 0.0,
+              "xy": [
+                1272.751194851268,
+                2291.047085430377
+              ],
+              "angle": 49.11459857456238,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 182.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 615.151637050286,
+              "speed": 8.478006765280064,
+              "xy": [
+                1289.4098344948407,
+                2280.025669144498
+              ],
+              "angle": 334.51263218142617,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": ":cluster_1282881320_287912297_13",
+              "lane": ":cluster_1282881320_287912297_13_0",
+              "position": 0.9859132177538754,
+              "speed": 1.0869736155727878,
+              "xy": [
+                1273.691994622993,
+                2291.713338197882
+              ],
+              "angle": 50.1742732500407,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 183.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": "128510750#0",
+              "lane": "128510750#0_1",
+              "position": 623.2221345539738,
+              "speed": 8.070497503687804,
+              "xy": [
+                1285.9472910628108,
+                2287.2891632278356
+              ],
+              "angle": 334.5126321814287,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": ":cluster_1282881320_287912297_13",
+              "lane": ":cluster_1282881320_287912297_13_0",
+              "position": 3.4821364809053534,
+              "speed": 2.496223263151478,
+              "xy": [
+                1275.7483387491734,
+                2293.130444262366
+              ],
+              "angle": 52.77414481268991,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 184.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": ":cluster_1282881320_287912297_3",
+              "lane": ":cluster_1282881320_287912297_3_0",
+              "position": 4.007765156912228,
+              "speed": 4.745630602938501,
+              "xy": [
+                1284.896341645007,
+                2291.8706645884354
+              ],
+              "angle": 348.0648067236535,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": ":cluster_1282881320_287912297_13",
+              "lane": ":cluster_1282881320_287912297_13_0",
+              "position": 7.350148494750499,
+              "speed": 3.8680120138451457,
+              "xy": [
+                1279.27018796823,
+                2295.12030672619
+              ],
+              "angle": 58.77113695145103,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 185.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": ":cluster_1282881320_287912297_3",
+              "lane": ":cluster_1282881320_287912297_3_0",
+              "position": 5.9044143025010785,
+              "speed": 1.8966491455888501,
+              "xy": [
+                1284.544995163939,
+                2293.73622112508
+              ],
+              "angle": 349.33422679074306,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": ":cluster_1282881320_287912297_13",
+              "lane": ":cluster_1282881320_287912297_13_0",
+              "position": 12.336001753154449,
+              "speed": 4.985853258403949,
+              "xy": [
+                1284.432112151798,
+                2295.4247196331603
+              ],
+              "angle": 83.92367250676006,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        },
+        {
+          "time_s": 186.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_117",
+                "h8_86"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_82": {
+              "road": ":cluster_1282881320_287912297_3",
+              "lane": ":cluster_1282881320_287912297_3_0",
+              "position": 5.996502562656357,
+              "speed": 0.09208826015527771,
+              "xy": [
+                1284.527936191156,
+                2293.8267997416265
+              ],
+              "angle": 349.33422679074306,
+              "length": 4.4,
+              "width": 1.8
+            },
+            "h8_147": {
+              "road": ":cluster_1282881320_287912297_13",
+              "lane": ":cluster_1282881320_287912297_13_0",
+              "position": 18.693949605151317,
+              "speed": 6.357947851996869,
+              "xy": [
+                1289.1784151329662,
+                2291.0647922082767
+              ],
+              "angle": 133.6596249766898,
+              "length": 6.0,
+              "width": 2.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "time_s": 196.0,
+      "collider": "h8_33",
+      "victim": "h8_31",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "type": "junction",
+      "history": [
+        {
+          "time_s": 176.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 8.449743653856856,
+              "speed": 7.861711779601235,
+              "xy": [
+                1152.423623384628,
+                1701.743967010781
+              ],
+              "angle": 101.71012666236642,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1056.11308708326,
+              "speed": 6.316309251989335,
+              "xy": [
+                1080.9931680295379,
+                1719.6697237095602
+              ],
+              "angle": 98.00038427443312,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 177.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 11.811455433458091,
+              "speed": 3.361711779601235,
+              "xy": [
+                1155.693320666102,
+                1701.0421599750914
+              ],
+              "angle": 102.01722990742708,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1062.289115219591,
+              "speed": 6.176028136330753,
+              "xy": [
+                1087.0902611638696,
+                1718.8127914511551
+              ],
+              "angle": 98.0003842744405,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 178.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.37445747833741,
+              "speed": 0.5630020448793195,
+              "xy": [
+                1156.2441176216705,
+                1700.9255206197945
+              ],
+              "angle": 101.95658424314612,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1069.1259023459013,
+              "speed": 6.836787126310266,
+              "xy": [
+                1093.8394301708445,
+                1717.6995689710996
+              ],
+              "angle": 99.67858432053127,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 179.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.441175122124855,
+              "speed": 0.06671764378744448,
+              "xy": [
+                1156.3093889211534,
+                1700.911698462257
+              ],
+              "angle": 101.95658424314612,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1076.749201566645,
+              "speed": 7.623299220743686,
+              "xy": [
+                1101.3310919895391,
+                1716.4218775865438
+              ],
+              "angle": 99.67858432053127,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 180.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.452213342402993,
+              "speed": 0.01103822027813818,
+              "xy": [
+                1156.320187848403,
+                1700.9094116306042
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1083.7016838656434,
+              "speed": 6.952482298998259,
+              "xy": [
+                1108.1631576263317,
+                1715.2476340975156
+              ],
+              "angle": 99.7561783910466,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 181.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_189",
+                "h8_60"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.45857853425201,
+              "speed": 0.00636519184901735,
+              "xy": [
+                1156.3264150518812,
+                1700.908092928691
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1090.342054569229,
+              "speed": 6.640370703585543,
+              "xy": [
+                1114.6873506949084,
+                1714.1258483828467
+              ],
+              "angle": 99.7561783910466,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 182.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.45882555807105,
+              "speed": 0.0002470238190391054,
+              "xy": [
+                1156.3266567205726,
+                1700.9080417517916
+              ],
+              "angle": 101.95658424315387,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1096.6204131718266,
+              "speed": 6.278358602597475,
+              "xy": [
+                1120.8559665041516,
+                1713.0743371235974
+              ],
+              "angle": 99.65989307844261,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 183.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0001408624758345266,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1103.4749107740865,
+              "speed": 6.854497602259837,
+              "xy": [
+                1127.6014973734866,
+                1711.8590020509341
+              ],
+              "angle": 101.08228303139455,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 184.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1110.4285965317247,
+              "speed": 6.953685757638052,
+              "xy": [
+                1134.4045077825117,
+                1710.5264889345642
+              ],
+              "angle": 101.0822830313894,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 185.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1117.9851464972955,
+              "speed": 7.5565499655707775,
+              "xy": [
+                1141.6051007650751,
+                1708.0970986814746
+              ],
+              "angle": 108.62074742310529,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 186.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_117",
+                "h8_86"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 2.82908714968491,
+              "speed": 6.233940652389176,
+              "xy": [
+                1147.7608996985057,
+                1706.7503867555258
+              ],
+              "angle": 102.95767016352502,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 187.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_117",
+                "h8_86",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 9.602281919831242,
+              "speed": 6.773194770146332,
+              "xy": [
+                1154.3892825880075,
+                1705.3157868515857
+              ],
+              "angle": 102.21232691099715,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 188.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_117",
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.167238344988787,
+              "speed": 2.564956425157545,
+              "xy": [
+                1156.8682434448983,
+                1704.6267827777745
+              ],
+              "angle": 105.52496722614319,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 189.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_117",
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.388054841318304,
+              "speed": 0.22081649632951747,
+              "xy": [
+                1157.1501127263766,
+                1704.604570796693
+              ],
+              "angle": 104.10651351975855,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 190.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.450744325753456,
+              "speed": 0.06268948443515299,
+              "xy": [
+                1157.2128124177304,
+                1704.6016086065504
+              ],
+              "angle": 103.72576610797044,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 191.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.45720163345946,
+              "speed": 0.006457307706003526,
+              "xy": [
+                1157.2192707767963,
+                1704.6013034872244
+              ],
+              "angle": 103.68684024135659,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 192.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458586200708602,
+              "speed": 0.001384567249142309,
+              "xy": [
+                1157.2206555694768,
+                1704.6012380639481
+              ],
+              "angle": 103.6785000540526,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 193.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.45894612435373,
+              "speed": 0.0003599236451281826,
+              "xy": [
+                1157.2210155517234,
+                1704.601221056913
+              ],
+              "angle": 103.67633233638071,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 194.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": [
+                "h8_114",
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.45894612435373,
+              "speed": 0.0,
+              "xy": [
+                1157.2210155517234,
+                1704.601221056913
+              ],
+              "angle": 103.67633233638071,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 195.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_114",
+                "h8_77",
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.45894612435373,
+              "speed": 0.0,
+              "xy": [
+                1157.2210155517234,
+                1704.601221056913
+              ],
+              "angle": 103.67633233638071,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 196.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_31",
+                "h8_33",
+                "h8_74",
+                "h8_79"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 11.0,
+              "clearing": [
+                "h8_114",
+                "h8_77",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_33": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_1",
+              "position": 1.4425726153541003,
+              "speed": 2.4436061948072165,
+              "xy": [
+                1158.1359646023259,
+                1700.8348467686906
+              ],
+              "angle": 91.86743825257926,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_31": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_0",
+              "position": 1.9399114565609992,
+              "speed": 2.94096533220727,
+              "xy": [
+                1160.02429627698,
+                1703.7689852581311
+              ],
+              "angle": 108.91359867627249,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        }
+      ]
+    },
+    {
+      "time_s": 196.0,
+      "collider": "h8_79",
+      "victim": "h8_33",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "type": "junction",
+      "history": [
+        {
+          "time_s": 176.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 1.7179656985958627,
+              "speed": 9.804561214628437,
+              "xy": [
+                1146.8395892203655,
+                1707.7529641587091
+              ],
+              "angle": 102.05415101603319,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 8.449743653856856,
+              "speed": 7.861711779601235,
+              "xy": [
+                1152.423623384628,
+                1701.743967010781
+              ],
+              "angle": 101.71012666236642,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 177.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 8.703818853244073,
+              "speed": 6.985853154648209,
+              "xy": [
+                1153.6760838274506,
+                1706.2733220393402
+              ],
+              "angle": 102.21232691099715,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 11.811455433458091,
+              "speed": 3.361711779601235,
+              "xy": [
+                1155.693320666102,
+                1701.0421599750914
+              ],
+              "angle": 102.01722990742708,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 178.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yyyyyyrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 11.588629709059374,
+              "speed": 2.8848108558153007,
+              "xy": [
+                1156.498963572343,
+                1705.6637846331832
+              ],
+              "angle": 102.17242399935178,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.37445747833741,
+              "speed": 0.5630020448793195,
+              "xy": [
+                1156.2441176216705,
+                1700.9255206197945
+              ],
+              "angle": 101.95658424314612,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 179.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.240241607538286,
+              "speed": 0.6516118984789109,
+              "xy": [
+                1157.0464466308317,
+                1705.5465124033692
+              ],
+              "angle": 102.13596255791613,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.441175122124855,
+              "speed": 0.06671764378744448,
+              "xy": [
+                1156.3093889211534,
+                1700.911698462257
+              ],
+              "angle": 101.95658424314612,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 180.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 25.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GGGGGGGgrrrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.414220114431169,
+              "speed": 0.17397850689288274,
+              "xy": [
+                1157.2204534643965,
+                1705.5382916080825
+              ],
+              "angle": 101.27696296628834,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.452213342402993,
+              "speed": 0.01103822027813818,
+              "xy": [
+                1156.320187848403,
+                1700.9094116306042
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 181.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_189",
+                "h8_60"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.454258620224843,
+              "speed": 0.040038505793674406,
+              "xy": [
+                1157.2604984891427,
+                1705.5363997171498
+              ],
+              "angle": 101.07901775166327,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.45857853425201,
+              "speed": 0.00636519184901735,
+              "xy": [
+                1156.3264150518812,
+                1700.908092928691
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 182.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458860274004184,
+              "speed": 0.004601653779341554,
+              "xy": [
+                1157.26510089215,
+                1705.5361822807872
+              ],
+              "angle": 101.05626208885633,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.45882555807105,
+              "speed": 0.0002470238190391054,
+              "xy": [
+                1156.3266567205726,
+                1700.9080417517916
+              ],
+              "angle": 101.95658424315387,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 183.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_198"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.00012853307051486392,
+              "xy": [
+                1157.265229446148,
+                1705.5361762073699
+              ],
+              "angle": 101.05562646280283,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0001408624758345266,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 184.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.265229446148,
+                1705.5361762073699
+              ],
+              "angle": 101.05562646280283,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 185.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.265229446148,
+                1705.5361762073699
+              ],
+              "angle": 101.05562646280283,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 186.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_117",
+                "h8_86"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.265229446148,
+                1705.5361762073699
+              ],
+              "angle": 101.05562646280283,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 187.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_117",
+                "h8_86",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.265229446148,
+                1705.5361762073699
+              ],
+              "angle": 101.05562646280283,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 188.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_117",
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 189.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_117",
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 190.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 191.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_76",
+                "h8_91"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 192.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 193.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 194.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": [
+                "h8_114",
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 195.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_114",
+                "h8_77",
+                "h8_91",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.458988807074698,
+              "speed": 0.0,
+              "xy": [
+                1157.2658901265609,
+                1705.5501606094447
+              ],
+              "angle": 100.65893941449994,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 12.458966420546885,
+              "speed": 0.0,
+              "xy": [
+                1156.326794529349,
+                1700.9080125687567
+              ],
+              "angle": 101.95658424314747,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        },
+        {
+          "time_s": 196.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_31",
+                "h8_33",
+                "h8_74",
+                "h8_79"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 11.0,
+              "clearing": [
+                "h8_114",
+                "h8_77",
+                "h8_98"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_79": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_0",
+              "position": 1.415777083650669,
+              "speed": 2.4167882765759714,
+              "xy": [
+                1159.7520744294761,
+                1705.238274217272
+              ],
+              "angle": 98.03712111620634,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_33": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_1",
+              "position": 1.4425726153541003,
+              "speed": 2.4436061948072165,
+              "xy": [
+                1158.1359646023259,
+                1700.8348467686906
+              ],
+              "angle": 91.86743825257926,
+              "length": 2.0,
+              "width": 0.75
+            }
+          }
+        }
+      ]
+    },
+    {
+      "time_s": 283.0,
+      "collider": "h8_190",
+      "victim": "h8_141",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "type": "junction",
+      "history": [
+        {
+          "time_s": 263.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "yyyyyyyyrrrr",
+              "stage": "yellow",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 976.1430225400909,
+              "speed": 8.732308792054615,
+              "xy": [
+                999.4599087381064,
+                1721.4722395697743
+              ],
+              "angle": 95.6068214302976,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1042.0593941461548,
+              "speed": 7.285730776577012,
+              "xy": [
+                1067.3478910692322,
+                1723.247592759143
+              ],
+              "angle": 97.99356245086669,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 264.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 984.6081636077093,
+              "speed": 8.465141067618466,
+              "xy": [
+                1007.9104140204059,
+                1720.64264451113
+              ],
+              "angle": 95.60682143030407,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1049.2083013391396,
+              "speed": 7.148907192984816,
+              "xy": [
+                1074.4054290211593,
+                1722.2556722155862
+              ],
+              "angle": 98.00038427443803,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 265.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "rrrrrrrrrrrr",
+              "stage": "allred",
+              "green": 0,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0,
+              "clearing": []
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 992.8484175122987,
+              "speed": 8.240253904589414,
+              "xy": [
+                1016.1364209577969,
+                1719.8350886929084
+              ],
+              "angle": 95.60682143030407,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1056.1212464895277,
+              "speed": 6.912945150388159,
+              "xy": [
+                1081.230020730271,
+                1721.296491724632
+              ],
+              "angle": 98.00038427443927,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 266.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 0.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_197",
+                "h8_213"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1001.4229202615387,
+              "speed": 8.574502749239988,
+              "xy": [
+                1024.6960988411013,
+                1718.9947760443324
+              ],
+              "angle": 95.60682143029729,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1063.423610007934,
+              "speed": 7.302363518406392,
+              "xy": [
+                1088.4390537025404,
+                1720.2832789083382
+              ],
+              "angle": 98.00038427443911,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 267.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 1.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_197",
+                "h8_213"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1009.6251015837938,
+              "speed": 8.202181322255134,
+              "xy": [
+                1032.8482997743379,
+                1717.917392502868
+              ],
+              "angle": 97.97548300707635,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1070.6682222941877,
+              "speed": 7.244612286253587,
+              "xy": [
+                1095.6314916969725,
+                1719.0615721469774
+              ],
+              "angle": 98.99435667639405,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 268.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 2.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_197",
+                "h8_213"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1018.3874879315309,
+              "speed": 8.762386347737126,
+              "xy": [
+                1041.552572233582,
+                1716.6978847024056
+              ],
+              "angle": 97.97548300707635,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1077.9233209278907,
+              "speed": 7.2550986337030645,
+              "xy": [
+                1102.764459287525,
+                1717.8439227955594
+              ],
+              "angle": 99.68393060428261,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 269.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 3.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_197",
+                "h8_200",
+                "h8_213",
+                "h8_218"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1027.1180979517446,
+              "speed": 8.730610020213723,
+              "xy": [
+                1050.2252791122246,
+                1715.4827993820472
+              ],
+              "angle": 97.97548300707635,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1084.933368632689,
+              "speed": 7.01004770479839,
+              "xy": [
+                1109.6518616160338,
+                1716.6596859923122
+              ],
+              "angle": 99.72924596304566,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 270.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 4.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GrrrrrGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_197",
+                "h8_200",
+                "h8_213",
+                "h8_218"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1034.6409519593967,
+              "speed": 7.522854007651992,
+              "xy": [
+                1057.69804887884,
+                1714.4349903068558
+              ],
+              "angle": 97.99925240141144,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1092.17666725731,
+              "speed": 7.243298624620993,
+              "xy": [
+                1116.764556799664,
+                1715.4382911067748
+              ],
+              "angle": 99.74872117377359,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 271.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 5.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_197",
+                "h8_200",
+                "h8_218",
+                "h8_234"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1042.2161952021681,
+              "speed": 7.575243242771327,
+              "xy": [
+                1065.2220122421859,
+                1713.3733114751944
+              ],
+              "angle": 98.03177025338469,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1099.0499180133174,
+              "speed": 6.873250756007374,
+              "xy": [
+                1123.519497264395,
+                1714.288514006395
+              ],
+              "angle": 99.69355237259327,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 272.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 6.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_153",
+                "h8_200",
+                "h8_210",
+                "h8_218",
+                "h8_234"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1049.6055769013037,
+              "speed": 7.389381699135489,
+              "xy": [
+                1072.5613722337118,
+                1712.3376813472084
+              ],
+              "angle": 98.03177025337827,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1106.1967749818784,
+              "speed": 7.146856968560942,
+              "xy": [
+                1130.5803711273552,
+                1712.9506644981468
+              ],
+              "angle": 100.2987565688367,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 273.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "yrrrrryy",
+              "stage": "yellow",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 7.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_153",
+                "h8_200",
+                "h8_210",
+                "h8_234"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1058.184857445364,
+              "speed": 8.579280544060245,
+              "xy": [
+                1081.0825761645522,
+                1711.1352855623331
+              ],
+              "angle": 98.03177025338469,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1113.168407461431,
+              "speed": 6.9716324795524,
+              "xy": [
+                1137.208720858714,
+                1710.6333601588128
+              ],
+              "angle": 105.86247487859198,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 274.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 8.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0,
+              "clearing": [
+                "h8_225",
+                "h8_234",
+                "h8_237"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1066.5310819967904,
+              "speed": 8.346224551426209,
+              "xy": [
+                1089.3598254778021,
+                1709.8997663598732
+              ],
+              "angle": 99.66617088856192,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "638531682",
+              "lane": "638531682_0",
+              "position": 1120.1232688682985,
+              "speed": 6.954861406867613,
+              "xy": [
+                1143.8206629199508,
+                1708.319269607836
+              ],
+              "angle": 107.85366500883693,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 275.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "rrrrrrrr",
+              "stage": "allred",
+              "green": 2,
+              "elapsed": 10.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 9.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0,
+              "clearing": []
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0,
+              "clearing": [
+                "h8_204",
+                "h8_225",
+                "h8_237"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1074.843365738787,
+              "speed": 8.312283741996586,
+              "xy": [
+                1097.5792540125117,
+                1708.4997879947637
+              ],
+              "angle": 99.66617088856084,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 3.955895564315342,
+              "speed": 5.222626696016797,
+              "xy": [
+                1148.8054446403667,
+                1706.2429456743264
+              ],
+              "angle": 110.03291405939646,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 276.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 0.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 10.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0,
+              "clearing": [
+                "h8_126",
+                "h8_314"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 11.0,
+              "clearing": [
+                "h8_204",
+                "h8_223",
+                "h8_225"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1083.5918091311132,
+              "speed": 8.748443392326086,
+              "xy": [
+                1106.2282445297271,
+                1707.0169890603302
+              ],
+              "angle": 99.75617839104842,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 7.604745206945227,
+              "speed": 3.648849642629884,
+              "xy": [
+                1152.164746273715,
+                1704.4927288457015
+              ],
+              "angle": 112.49965600057209,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 277.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 1.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 11.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0,
+              "clearing": [
+                "h8_126",
+                "h8_314",
+                "h8_97"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 12.0,
+              "clearing": [
+                "h8_147",
+                "h8_204",
+                "h8_223",
+                "h8_225"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1092.2103352992688,
+              "speed": 8.618526168155446,
+              "xy": [
+                1114.7486196154975,
+                1705.5534034851862
+              ],
+              "angle": 99.71597213438557,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 9.538977826377177,
+              "speed": 1.93423261943195,
+              "xy": [
+                1153.8883966585868,
+                1703.3011514139746
+              ],
+              "angle": 114.72063839690989,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 278.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 2.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 12.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0,
+              "clearing": [
+                "h8_120",
+                "h8_126",
+                "h8_314",
+                "h8_97"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 13.0,
+              "clearing": [
+                "h8_147",
+                "h8_204",
+                "h8_225"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1099.983947308036,
+              "speed": 7.773612008767165,
+              "xy": [
+                1122.4364064954825,
+                1704.2501091428712
+              ],
+              "angle": 99.62175353084058,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 9.538977826377177,
+              "speed": 0.0,
+              "xy": [
+                1153.8883966585868,
+                1703.3011514139746
+              ],
+              "angle": 114.72063839690989,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 279.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 3.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 13.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0,
+              "clearing": [
+                "h8_120",
+                "h8_97"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 14.0,
+              "clearing": [
+                "h8_147",
+                "h8_204",
+                "h8_225"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1108.5748567180592,
+              "speed": 8.590909410023093,
+              "xy": [
+                1130.8959205558162,
+                1702.6206785004215
+              ],
+              "angle": 101.08113005141037,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 10.530473724207642,
+              "speed": 0.991495897830464,
+              "xy": [
+                1154.8610167841184,
+                1703.0909867352466
+              ],
+              "angle": 113.7681098527391,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 280.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 4.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 14.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0,
+              "clearing": [
+                "h8_120",
+                "h8_256",
+                "h8_97"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 15.0,
+              "clearing": [
+                "h8_147",
+                "h8_204",
+                "h8_228"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "638531682",
+              "lane": "638531682_1",
+              "position": 1117.3119828343388,
+              "speed": 8.737126116279475,
+              "xy": [
+                1139.4964744245501,
+                1700.936258284227
+              ],
+              "angle": 101.08113005140912,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_0",
+              "position": 12.25670188156868,
+              "speed": 1.7262281573610383,
+              "xy": [
+                1156.9279420147943,
+                1702.6889210592872
+              ],
+              "angle": 112.02874632146022,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 281.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 5.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 15.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0,
+              "clearing": [
+                "h8_120",
+                "h8_141",
+                "h8_97"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 16.0,
+              "clearing": [
+                "h8_147",
+                "h8_228"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 4.320409926214979,
+              "speed": 8.398427091876007,
+              "xy": [
+                1147.86786410327,
+                1700.2244786587225
+              ],
+              "angle": 95.46501485313901,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_0",
+              "position": 1.2632709590599749,
+              "speed": 2.466569077491295,
+              "xy": [
+                1159.2653756353964,
+                1703.422009854466
+              ],
+              "angle": 104.25329999015706,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 282.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 6.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 16.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0,
+              "clearing": [
+                "h8_120",
+                "h8_141",
+                "h8_97"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 17.0,
+              "clearing": [
+                "h8_221",
+                "h8_228",
+                "h8_278",
+                "h8_318"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": "1199674749#0",
+              "lane": "1199674749#0_1",
+              "position": 9.692150743407096,
+              "speed": 5.371740817192117,
+              "xy": [
+                1153.435681473899,
+                1700.5500324948885
+              ],
+              "angle": 86.65343815654367,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_0",
+              "position": 4.3737748967132415,
+              "speed": 3.110503937653266,
+              "xy": [
+                1162.4480632726318,
+                1703.8750907895992
+              ],
+              "angle": 98.06789300748198,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        },
+        {
+          "time_s": 283.0,
+          "signals_before": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 7.0
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 17.0
+            }
+          },
+          "signals_after": {
+            "GS_cluster_11337846009_11337846011": {
+              "state": "GGGGGgrr",
+              "stage": null,
+              "green": 0,
+              "elapsed": 8.0,
+              "clearing": [
+                "h8_141",
+                "h8_190",
+                "h8_250",
+                "h8_97"
+              ]
+            },
+            "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+              "state": "GrrrrrrrGGGG",
+              "stage": null,
+              "green": 2,
+              "elapsed": 18.0,
+              "clearing": [
+                "h8_221",
+                "h8_228",
+                "h8_254"
+              ]
+            }
+          },
+          "vehicles": {
+            "h8_190": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_1",
+              "position": 4.3654424419170255,
+              "speed": 8.133291698509932,
+              "xy": [
+                1160.9975696053318,
+                1699.805433853347
+              ],
+              "angle": 91.54468038032341,
+              "length": 2.0,
+              "width": 0.75
+            },
+            "h8_141": {
+              "road": ":cluster_11337846009_11337846011_3",
+              "lane": ":cluster_11337846009_11337846011_3_0",
+              "position": 8.480882940336398,
+              "speed": 4.107108043623157,
+              "xy": [
+                1166.016207245182,
+                1701.7970022154586
+              ],
+              "angle": 105.05278791356761,
+              "length": 12.0,
+              "width": 2.5
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Exact saved demand/controller inputs; pair-only 21-tick history. Traces identify mechanism candidates, not field validation."
+}

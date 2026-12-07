@@ -1,0 +1,29 @@
+{
+  "id": "state_capture_trinity",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "collision_trace",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d1_s4101_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "trace": true,
+  "source_case": "055_load_trinity",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\055_load_trinity\\spec.json",
+  "save_times": [
+    202.0,
+    206.0
+  ],
+  "replay_end": 215.0,
+  "capture": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\trinity\\capture\\capture.json",
+  "snapshot_time": 206.0,
+  "variant": "lateral_experiment",
+  "pair": [
+    "h8_137",
+    "h8_164"
+  ],
+  "treatment": "sublane_zero"
+}

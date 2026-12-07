@@ -1,0 +1,49 @@
+{
+  "drivers": [
+    {
+      "applied": 179,
+      "restored": 179,
+      "removed_active": 0,
+      "still_active": 0
+    }
+  ],
+  "events": [
+    {
+      "time_s": 239.0,
+      "collider": "h8_101",
+      "victim": "h8_57",
+      "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_3_1"
+    },
+    {
+      "time_s": 240.0,
+      "collider": "h8_101",
+      "victim": "h8_57",
+      "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_3_1"
+    },
+    {
+      "time_s": 695.0,
+      "collider": "h8_70",
+      "victim": "h8_201",
+      "lane": "1212051314#0_1"
+    },
+    {
+      "time_s": 999.0,
+      "collider": "h8_68",
+      "victim": "h8_13",
+      "lane": ":cluster_253180008_298830842_0_1"
+    },
+    {
+      "time_s": 1000.0,
+      "collider": "h8_68",
+      "victim": "h8_13",
+      "lane": ":cluster_253180008_298830842_0_1"
+    },
+    {
+      "time_s": 1001.0,
+      "collider": "h8_68",
+      "victim": "h8_13",
+      "lane": ":cluster_253180008_298830842_0_1"
+    }
+  ],
+  "limit": "Local one-factor diagnostic; production driving/network configurations remain unchanged"
+}

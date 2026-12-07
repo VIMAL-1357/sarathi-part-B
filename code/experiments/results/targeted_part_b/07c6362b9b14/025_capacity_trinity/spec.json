@@ -1,0 +1,15 @@
+{
+  "id": "025_capacity_trinity",
+  "area": "trinity",
+  "load": 1.5,
+  "seed": 4102,
+  "controller": "ppo",
+  "category": "capacity",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\targeted_part_b\\07c6362b9b14\\routes\\trinity_s4102_d1.5.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "source_case": "046_load_trinity",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\046_load_trinity\\spec.json"
+}

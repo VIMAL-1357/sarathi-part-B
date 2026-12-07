@@ -1,0 +1,17 @@
+{
+  "area": "old_airport_road",
+  "mode": "train",
+  "seed": 11,
+  "steps": 1024,
+  "visits": {
+    "13392231547": 3,
+    "GS_cluster_11155831177_11228965364_11228965365_11228965373": 3,
+    "cluster_4703745979_6884057005": 3,
+    "GS_cluster_1454651919_3776848084": 2,
+    "GS_cluster_10034231484_10034231485_10034231486_10034231487": 2,
+    "GS_cluster_12134224862_12134224863_3806514512_3806514513": 2,
+    "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": 2
+  },
+  "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\training\\s11_train_old_airport_road_ppo_stage_e9001_d1.0",
+  "communication_paths": 1
+}

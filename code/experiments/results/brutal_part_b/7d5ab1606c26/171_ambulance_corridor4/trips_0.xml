@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-06T21:47:22.833481+05:30 by Eclipse SUMO libsumo 1.29.0
+<libsumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="E:\final yr project\zorvik-plume-7q\code\scenarios\corridor4\corridor.net.xml"/>
+        <route-files value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\7d5ab1606c26\routes\corridor4_d0_s4502_c300_opposing.xml"/>
+        <additional-files value="E:\final yr project\zorvik-plume-7q\code\scenarios\corridor4\vtypes.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\7d5ab1606c26\171_ambulance_corridor4\trips_0.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+    </output>
+
+    <time>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <lateral-resolution value="0.4"/>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <collision.mingap-factor value="0"/>
+        <time-to-teleport value="600"/>
+    </processing>
+
+    <report>
+        <no-warnings value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="4502"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+    </gui_only>
+
+</libsumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="emergency_E" depart="120.00" departLane="W0_J1_0" departPos="5.10" departPosLat="0.00" departSpeed="13.90" departDelay="0.00" arrival="267.00" arrivalLane="J4_E5_0" arrivalPos="292.80" arrivalPosLat="0.00" arrivalSpeed="13.62" duration="147.00" routeLength="1494.90" waitingTime="20.00" waitingCount="2" stopTime="0.00" timeLoss="38.79" rerouteNo="0" devices="tripinfo_emergency_E" vType="stress_emergency" speedFactor="1.00" vaporized=""/>
+    <tripinfo id="emergency_W" depart="120.00" departLane="E5_J4_0" departPos="5.10" departPosLat="0.00" departSpeed="13.90" departDelay="0.00" arrival="267.00" arrivalLane="J1_W0_0" arrivalPos="292.80" arrivalPosLat="0.00" arrivalSpeed="13.76" duration="147.00" routeLength="1494.90" waitingTime="23.00" waitingCount="2" stopTime="0.00" timeLoss="38.47" rerouteNo="0" devices="tripinfo_emergency_W" vType="stress_emergency" speedFactor="1.00" vaporized=""/>
+</tripinfos>

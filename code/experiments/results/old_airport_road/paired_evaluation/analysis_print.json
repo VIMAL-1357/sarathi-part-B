@@ -1,0 +1,564 @@
+{
+  "limitations": [
+    "700-second pilot, no demand cutoff/drain protocol",
+    "Five paired seeds per demand; intervals exploratory and uncorrected for multiple comparisons",
+    "delay_s includes time loss truncated at simulation end for unfinished vehicles",
+    "Collision topology classification does not establish the cause"
+  ],
+  "paired": [
+    {
+      "demand": 0.6,
+      "direction": "message-aware minus local",
+      "metrics": {
+        "completed_trips": {
+          "pairs": 5,
+          "differences": [
+            5,
+            1,
+            0,
+            1,
+            0
+          ],
+          "mean_difference": 1.4,
+          "exploratory_95_t_interval": [
+            -1.174356494349607,
+            3.974356494349607
+          ]
+        },
+        "delay_s": {
+          "pairs": 5,
+          "differences": [
+            -0.9854189944134113,
+            -1.029464882943138,
+            0.324043887147333,
+            -0.3000591715976313,
+            -0.37775384615384766
+          ],
+          "mean_difference": -0.4737306015921391,
+          "exploratory_95_t_interval": [
+            -1.1667536060459807,
+            0.21929240286170248
+          ]
+        },
+        "insertion_backlog": {
+          "pairs": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_difference": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "running_vehicles": {
+          "pairs": 5,
+          "differences": [
+            -5,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          "mean_difference": -1.4,
+          "exploratory_95_t_interval": [
+            -3.974356494349607,
+            1.174356494349607
+          ]
+        },
+        "junction_collisions": {
+          "pairs": 5,
+          "differences": [
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean_difference": -0.2,
+          "exploratory_95_t_interval": [
+            -0.7551999999999999,
+            0.3551999999999999
+          ]
+        }
+      }
+    },
+    {
+      "demand": 1.0,
+      "direction": "message-aware minus local",
+      "metrics": {
+        "completed_trips": {
+          "pairs": 5,
+          "differences": [
+            4,
+            -5,
+            -1,
+            4,
+            21
+          ],
+          "mean_difference": 4.6,
+          "exploratory_95_t_interval": [
+            -7.708672558809905,
+            16.908672558809904
+          ]
+        },
+        "delay_s": {
+          "pairs": 5,
+          "differences": [
+            -0.2870998116760859,
+            -0.09994230769230228,
+            1.0009374999999991,
+            -1.0760866502414217,
+            -11.049926240008539
+          ],
+          "mean_difference": -2.30242350192367,
+          "exploratory_95_t_interval": [
+            -8.442573843325391,
+            3.8377268394780515
+          ]
+        },
+        "insertion_backlog": {
+          "pairs": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            1,
+            -1
+          ],
+          "mean_difference": 0,
+          "exploratory_95_t_interval": [
+            -0.877848278462742,
+            0.877848278462742
+          ]
+        },
+        "running_vehicles": {
+          "pairs": 5,
+          "differences": [
+            -4,
+            5,
+            1,
+            -5,
+            -20
+          ],
+          "mean_difference": -4.6,
+          "exploratory_95_t_interval": [
+            -16.39718350115823,
+            7.19718350115823
+          ]
+        },
+        "junction_collisions": {
+          "pairs": 5,
+          "differences": [
+            0,
+            1,
+            0,
+            -3,
+            -2
+          ],
+          "mean_difference": -0.8,
+          "exploratory_95_t_interval": [
+            -2.8399350577898304,
+            1.2399350577898305
+          ]
+        }
+      }
+    }
+  ],
+  "collision_locations": {
+    "1497089834#0-AddedOffRampNode": 3,
+    "cluster_1454651919_3776848084": 1,
+    "256093160": 3,
+    "cluster_12134224862_12134224863_3806514512_3806514513": 2,
+    "4017395228": 2,
+    "10588579709": 1,
+    "13392488511": 1,
+    "11337845995": 1,
+    "cluster_11155831177_11228965364_11228965365_11228965373": 1,
+    "cluster_4703745979_6884057005": 1,
+    "10588574300": 1
+  },
+  "controlled_events": 5,
+  "other_events": 12,
+  "collision_events": [
+    {
+      "controller": "maxp",
+      "seed": 103,
+      "demand": 0.6,
+      "time": 612.0,
+      "lane": ":1497089834#0-AddedOffRampNode_0_1",
+      "node": "1497089834#0-AddedOffRampNode",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_143",
+        "h8_140"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "maxp",
+      "seed": 104,
+      "demand": 0.6,
+      "time": 569.0,
+      "lane": ":cluster_1454651919_3776848084_3_0",
+      "node": "cluster_1454651919_3776848084",
+      "node_type": "traffic_light",
+      "controlled_signal": "GS_cluster_1454651919_3776848084",
+      "signal_state": "rrrGGGrr",
+      "vehicles": [
+        "h8_177",
+        "h8_144"
+      ],
+      "permission_candidates": {
+        "h8_177": [
+          {
+            "incoming": "-29148050#8",
+            "outgoing": "29147905#0",
+            "link_index": 3,
+            "permission": "G"
+          }
+        ],
+        "h8_144": [
+          {
+            "incoming": "-29148050#8",
+            "outgoing": "546327982#9",
+            "link_index": 4,
+            "permission": "G"
+          }
+        ]
+      }
+    },
+    {
+      "controller": "message_maxp",
+      "seed": 104,
+      "demand": 0.6,
+      "time": 346.0,
+      "lane": ":256093160_6_0",
+      "node": "256093160",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_8",
+        "h8_86"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "maxp",
+      "seed": 101,
+      "demand": 1.0,
+      "time": 318.0,
+      "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_0_1",
+      "node": "cluster_12134224862_12134224863_3806514512_3806514513",
+      "node_type": "traffic_light",
+      "controlled_signal": "GS_cluster_12134224862_12134224863_3806514512_3806514513",
+      "signal_state": "GGgrrGGG",
+      "vehicles": [
+        "h8_71",
+        "h8_144"
+      ],
+      "permission_candidates": {
+        "h8_71": [
+          {
+            "incoming": "1259593805#0",
+            "outgoing": "1259593805#6",
+            "link_index": 0,
+            "permission": "G"
+          },
+          {
+            "incoming": "1259593805#0",
+            "outgoing": "1259593805#6",
+            "link_index": 1,
+            "permission": "G"
+          }
+        ],
+        "h8_144": [
+          {
+            "incoming": "1259593805#0",
+            "outgoing": "1091238150#1",
+            "link_index": 2,
+            "permission": "g"
+          }
+        ]
+      }
+    },
+    {
+      "controller": "maxp",
+      "seed": 101,
+      "demand": 1.0,
+      "time": 618.0,
+      "lane": ":4017395228_0_2",
+      "node": "4017395228",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_422",
+        "h8_390"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "message_maxp",
+      "seed": 101,
+      "demand": 1.0,
+      "time": 618.0,
+      "lane": ":4017395228_0_2",
+      "node": "4017395228",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_422",
+        "h8_390"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "message_maxp",
+      "seed": 101,
+      "demand": 1.0,
+      "time": 693.0,
+      "lane": ":256093160_6_0",
+      "node": "256093160",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_110",
+        "h8_240"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "message_maxp",
+      "seed": 102,
+      "demand": 1.0,
+      "time": 657.0,
+      "lane": ":1497089834#0-AddedOffRampNode_0_0",
+      "node": "1497089834#0-AddedOffRampNode",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_377",
+        "h8_381"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "maxp",
+      "seed": 103,
+      "demand": 1.0,
+      "time": 528.0,
+      "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_5_0",
+      "node": "cluster_12134224862_12134224863_3806514512_3806514513",
+      "node_type": "traffic_light",
+      "controlled_signal": "GS_cluster_12134224862_12134224863_3806514512_3806514513",
+      "signal_state": "GGgrrGGG",
+      "vehicles": [
+        "h8_185",
+        "h8_170"
+      ],
+      "permission_candidates": {
+        "h8_185": [
+          {
+            "incoming": "1259593804#0",
+            "outgoing": "1091238150#1",
+            "link_index": 5,
+            "permission": "G"
+          }
+        ],
+        "h8_170": [
+          {
+            "incoming": "1259593804#0",
+            "outgoing": "1259593804#5",
+            "link_index": 6,
+            "permission": "G"
+          },
+          {
+            "incoming": "1259593804#0",
+            "outgoing": "1259593804#5",
+            "link_index": 7,
+            "permission": "G"
+          }
+        ]
+      }
+    },
+    {
+      "controller": "maxp",
+      "seed": 103,
+      "demand": 1.0,
+      "time": 531.0,
+      "lane": ":10588579709_2_0",
+      "node": "10588579709",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_109",
+        "h8_150"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "message_maxp",
+      "seed": 103,
+      "demand": 1.0,
+      "time": 542.0,
+      "lane": ":13392488511_2_1",
+      "node": "13392488511",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_343",
+        "h8_377"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "message_maxp",
+      "seed": 103,
+      "demand": 1.0,
+      "time": 696.0,
+      "lane": ":1497089834#0-AddedOffRampNode_0_1",
+      "node": "1497089834#0-AddedOffRampNode",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_308",
+        "h8_312"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "maxp",
+      "seed": 104,
+      "demand": 1.0,
+      "time": 417.0,
+      "lane": ":11337845995_5_0",
+      "node": "11337845995",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_294",
+        "h8_315"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "maxp",
+      "seed": 104,
+      "demand": 1.0,
+      "time": 465.0,
+      "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0",
+      "node": "cluster_11155831177_11228965364_11228965365_11228965373",
+      "node_type": "traffic_light",
+      "controlled_signal": "GS_cluster_11155831177_11228965364_11228965365_11228965373",
+      "signal_state": "GGGGGgrr",
+      "vehicles": [
+        "h8_148",
+        "h8_219"
+      ],
+      "permission_candidates": {
+        "h8_148": [
+          {
+            "incoming": "1194673414",
+            "outgoing": "1203468965#0",
+            "link_index": 5,
+            "permission": "g"
+          }
+        ],
+        "h8_219": [
+          {
+            "incoming": "1194673414",
+            "outgoing": "1359583089#9",
+            "link_index": 3,
+            "permission": "G"
+          },
+          {
+            "incoming": "1194673414",
+            "outgoing": "1359583089#9",
+            "link_index": 4,
+            "permission": "G"
+          }
+        ]
+      }
+    },
+    {
+      "controller": "maxp",
+      "seed": 104,
+      "demand": 1.0,
+      "time": 595.0,
+      "lane": ":cluster_4703745979_6884057005_5_0",
+      "node": "cluster_4703745979_6884057005",
+      "node_type": "traffic_light",
+      "controlled_signal": "cluster_4703745979_6884057005",
+      "signal_state": "rrrGGGrrr",
+      "vehicles": [
+        "h8_330",
+        "h8_219"
+      ],
+      "permission_candidates": {
+        "h8_330": [
+          {
+            "incoming": "1259587207#0",
+            "outgoing": "173431799#7",
+            "link_index": 5,
+            "permission": "G"
+          }
+        ],
+        "h8_219": [
+          {
+            "incoming": "1259587207#0",
+            "outgoing": "476953455#0",
+            "link_index": 3,
+            "permission": "G"
+          }
+        ]
+      }
+    },
+    {
+      "controller": "maxp",
+      "seed": 105,
+      "demand": 1.0,
+      "time": 318.0,
+      "lane": ":256093160_6_0",
+      "node": "256093160",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_1",
+        "h8_18"
+      ],
+      "permission_candidates": {}
+    },
+    {
+      "controller": "maxp",
+      "seed": 105,
+      "demand": 1.0,
+      "time": 558.0,
+      "lane": ":10588574300_0_1",
+      "node": "10588574300",
+      "node_type": "priority",
+      "controlled_signal": null,
+      "signal_state": null,
+      "vehicles": [
+        "h8_144",
+        "h8_382"
+      ],
+      "permission_candidates": {}
+    }
+  ]
+}

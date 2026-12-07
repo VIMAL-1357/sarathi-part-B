@@ -1,0 +1,977 @@
+{
+  "default_changed": false,
+  "rotation": {
+    "directory": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\e964f6d6e2fa",
+    "integrity": {
+      "changed_inputs": []
+    },
+    "rows": [
+      {
+        "id": "000_wind_rotation_s4107_d1",
+        "seed": 4107,
+        "load": 1,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed": {
+            "candidate": 208,
+            "reference": 208
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 55.738653846153845,
+            "reference": 57.35019230769231
+          },
+          "peak_queue_pcu": {
+            "candidate": 23.0,
+            "reference": 32.5
+          }
+        }
+      },
+      {
+        "id": "001_legacy_control_s4107_d1",
+        "seed": 4107,
+        "load": 1,
+        "treatment": "legacy_control",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed": {
+            "candidate": 208,
+            "reference": 208
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 57.35019230769231,
+            "reference": 57.35019230769231
+          },
+          "peak_queue_pcu": {
+            "candidate": 32.5,
+            "reference": 32.5
+          }
+        }
+      },
+      {
+        "id": "002_combined_rotation_s4107_d1",
+        "seed": 4107,
+        "load": 1,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed": {
+            "candidate": 208,
+            "reference": 208
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 60.61221153846154,
+            "reference": 63.30283653846154
+          },
+          "peak_queue_pcu": {
+            "candidate": 28.0,
+            "reference": 22.9
+          }
+        }
+      },
+      {
+        "id": "003_wind_rotation_s4107_d2",
+        "seed": 4107,
+        "load": 2,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 3,
+            "reference": 4
+          },
+          "completed": {
+            "candidate": 403,
+            "reference": 399
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 67.44977667493797,
+            "reference": 69.77408521303258
+          },
+          "peak_queue_pcu": {
+            "candidate": 43.2,
+            "reference": 54.6
+          }
+        }
+      },
+      {
+        "id": "004_combined_rotation_s4107_d2",
+        "seed": 4107,
+        "load": 2,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 3,
+            "reference": 2
+          },
+          "completed": {
+            "candidate": 396,
+            "reference": 386
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 77.71484848484849,
+            "reference": 75.3308031088083
+          },
+          "peak_queue_pcu": {
+            "candidate": 57.8,
+            "reference": 63.6
+          }
+        }
+      },
+      {
+        "id": "005_wind_rotation_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 14,
+            "reference": 10
+          },
+          "completed": {
+            "candidate": 452,
+            "reference": 481
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 4,
+            "reference": 4
+          },
+          "completed_delay_s": {
+            "candidate": 97.27758849557522,
+            "reference": 107.6954261954262
+          },
+          "peak_queue_pcu": {
+            "candidate": 140.1,
+            "reference": 141.3
+          }
+        }
+      },
+      {
+        "id": "006_legacy_control_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "legacy_control",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 10,
+            "reference": 10
+          },
+          "completed": {
+            "candidate": 481,
+            "reference": 481
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 4,
+            "reference": 4
+          },
+          "completed_delay_s": {
+            "candidate": 107.6954261954262,
+            "reference": 107.6954261954262
+          },
+          "peak_queue_pcu": {
+            "candidate": 141.3,
+            "reference": 141.3
+          }
+        }
+      },
+      {
+        "id": "007_combined_rotation_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 8,
+            "reference": 9
+          },
+          "completed": {
+            "candidate": 429,
+            "reference": 426
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 3,
+            "reference": 4
+          },
+          "completed_delay_s": {
+            "candidate": 98.42109557109558,
+            "reference": 100.70415492957747
+          },
+          "peak_queue_pcu": {
+            "candidate": 176.4,
+            "reference": 176.4
+          }
+        }
+      },
+      {
+        "id": "008_wind_rotation_s4107_d8",
+        "seed": 4107,
+        "load": 8,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 30,
+            "reference": 30
+          },
+          "completed": {
+            "candidate": 607,
+            "reference": 607
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 7,
+            "reference": 7
+          },
+          "completed_delay_s": {
+            "candidate": 168.55125205930807,
+            "reference": 168.55125205930807
+          },
+          "peak_queue_pcu": {
+            "candidate": 297.29999999999995,
+            "reference": 297.29999999999995
+          }
+        }
+      },
+      {
+        "id": "009_combined_rotation_s4107_d8",
+        "seed": 4107,
+        "load": 8,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 12,
+            "reference": 12
+          },
+          "completed": {
+            "candidate": 553,
+            "reference": 553
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 12,
+            "reference": 12
+          },
+          "completed_delay_s": {
+            "candidate": 156.31945750452078,
+            "reference": 156.31945750452078
+          },
+          "peak_queue_pcu": {
+            "candidate": 309.0,
+            "reference": 309.0
+          }
+        }
+      },
+      {
+        "id": "010_wind_rotation_s4108_d1",
+        "seed": 4108,
+        "load": 1,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 2,
+            "reference": 2
+          },
+          "completed": {
+            "candidate": 237,
+            "reference": 237
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 56.25683544303797,
+            "reference": 57.05848101265823
+          },
+          "peak_queue_pcu": {
+            "candidate": 20.4,
+            "reference": 20.4
+          }
+        }
+      },
+      {
+        "id": "011_combined_rotation_s4108_d1",
+        "seed": 4108,
+        "load": 1,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 2,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 237,
+            "reference": 237
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 60.02552742616034,
+            "reference": 61.469071729957804
+          },
+          "peak_queue_pcu": {
+            "candidate": 25.1,
+            "reference": 25.1
+          }
+        }
+      },
+      {
+        "id": "012_wind_rotation_s4108_d2",
+        "seed": 4108,
+        "load": 2,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 2,
+            "reference": 2
+          },
+          "completed": {
+            "candidate": 348,
+            "reference": 345
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 62.287183908045975,
+            "reference": 63.460608695652176
+          },
+          "peak_queue_pcu": {
+            "candidate": 50.6,
+            "reference": 50.6
+          }
+        }
+      },
+      {
+        "id": "013_combined_rotation_s4108_d2",
+        "seed": 4108,
+        "load": 2,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 4,
+            "reference": 3
+          },
+          "completed": {
+            "candidate": 341,
+            "reference": 339
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 65.31967741935483,
+            "reference": 65.52174041297936
+          },
+          "peak_queue_pcu": {
+            "candidate": 50.3,
+            "reference": 50.3
+          }
+        }
+      },
+      {
+        "id": "014_wind_rotation_s4108_d4",
+        "seed": 4108,
+        "load": 4,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 12,
+            "reference": 17
+          },
+          "completed": {
+            "candidate": 633,
+            "reference": 553
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 4
+          },
+          "completed_delay_s": {
+            "candidate": 110.06391785150079,
+            "reference": 116.90998191681736
+          },
+          "peak_queue_pcu": {
+            "candidate": 147.0,
+            "reference": 149.29999999999998
+          }
+        }
+      },
+      {
+        "id": "015_combined_rotation_s4108_d4",
+        "seed": 4108,
+        "load": 4,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 12,
+            "reference": 18
+          },
+          "completed": {
+            "candidate": 553,
+            "reference": 538
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 13,
+            "reference": 1
+          },
+          "completed_delay_s": {
+            "candidate": 112.36244122965643,
+            "reference": 109.04836431226765
+          },
+          "peak_queue_pcu": {
+            "candidate": 142.7,
+            "reference": 134.7
+          }
+        }
+      },
+      {
+        "id": "016_wind_rotation_s4108_d8",
+        "seed": 4108,
+        "load": 8,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 26,
+            "reference": 18
+          },
+          "completed": {
+            "candidate": 578,
+            "reference": 610
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 10,
+            "reference": 13
+          },
+          "completed_delay_s": {
+            "candidate": 151.80951557093425,
+            "reference": 158.74965573770493
+          },
+          "peak_queue_pcu": {
+            "candidate": 285.59999999999997,
+            "reference": 260.5
+          }
+        }
+      },
+      {
+        "id": "017_combined_rotation_s4108_d8",
+        "seed": 4108,
+        "load": 8,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 20,
+            "reference": 17
+          },
+          "completed": {
+            "candidate": 543,
+            "reference": 580
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 10,
+            "reference": 14
+          },
+          "completed_delay_s": {
+            "candidate": 153.4019152854512,
+            "reference": 165.9899827586207
+          },
+          "peak_queue_pcu": {
+            "candidate": 336.2,
+            "reference": 318.2
+          }
+        }
+      },
+      {
+        "id": "018_wind_rotation_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "treatment": "wind_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 236,
+            "reference": 236
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 56.7,
+            "reference": 56.71203389830509
+          },
+          "peak_queue_pcu": {
+            "candidate": 25.8,
+            "reference": 21.7
+          }
+        }
+      },
+      {
+        "id": "019_combined_rotation_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "treatment": "combined_rotation",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 236,
+            "reference": 236
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 60.177754237288134,
+            "reference": 59.059322033898304
+          },
+          "peak_queue_pcu": {
+            "candidate": 24.8,
+            "reference": 21.7
+          }
+        }
+      }
+    ]
+  },
+  "yielding": {
+    "directory": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\db8c15ef5cb1",
+    "integrity": {
+      "changed_inputs": []
+    },
+    "rows": [
+      {
+        "id": "000_extra_gap_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "extra_gap",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 13,
+            "reference": 9
+          },
+          "completed": {
+            "candidate": 435,
+            "reference": 426
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 5,
+            "reference": 4
+          },
+          "completed_delay_s": {
+            "candidate": 98.84402298850574,
+            "reference": 100.70415492957747
+          },
+          "peak_queue_pcu": {
+            "candidate": 163.9,
+            "reference": 176.4
+          }
+        }
+      },
+      {
+        "id": "001_extra_gap_s4108_d1",
+        "seed": 4108,
+        "load": 1,
+        "treatment": "extra_gap",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 237,
+            "reference": 237
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 61.49869198312236,
+            "reference": 61.469071729957804
+          },
+          "peak_queue_pcu": {
+            "candidate": 20.6,
+            "reference": 25.1
+          }
+        }
+      },
+      {
+        "id": "002_extra_gap_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "treatment": "extra_gap",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 2,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 236,
+            "reference": 236
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 60.17533898305085,
+            "reference": 59.059322033898304
+          },
+          "peak_queue_pcu": {
+            "candidate": 28.4,
+            "reference": 21.7
+          }
+        }
+      },
+      {
+        "id": "003_wait_buffer_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "wait_buffer",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 9,
+            "reference": 9
+          },
+          "completed": {
+            "candidate": 425,
+            "reference": 426
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 3,
+            "reference": 4
+          },
+          "completed_delay_s": {
+            "candidate": 104.48743529411765,
+            "reference": 100.70415492957747
+          },
+          "peak_queue_pcu": {
+            "candidate": 173.2,
+            "reference": 176.4
+          }
+        }
+      },
+      {
+        "id": "004_wait_buffer_s4108_d1",
+        "seed": 4108,
+        "load": 1,
+        "treatment": "wait_buffer",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 1,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 237,
+            "reference": 237
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 59.81873417721519,
+            "reference": 61.469071729957804
+          },
+          "peak_queue_pcu": {
+            "candidate": 21.6,
+            "reference": 25.1
+          }
+        }
+      },
+      {
+        "id": "005_wait_buffer_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "treatment": "wait_buffer",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 236,
+            "reference": 236
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 60.681991525423726,
+            "reference": 59.059322033898304
+          },
+          "peak_queue_pcu": {
+            "candidate": 24.4,
+            "reference": 21.7
+          }
+        }
+      },
+      {
+        "id": "006_cautious_filtering_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "cautious_filtering",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 8,
+            "reference": 9
+          },
+          "completed": {
+            "candidate": 326,
+            "reference": 426
+          },
+          "fully_drained": {
+            "candidate": false,
+            "reference": false
+          },
+          "teleports": {
+            "candidate": 5,
+            "reference": 4
+          },
+          "completed_delay_s": {
+            "candidate": 94.73717791411043,
+            "reference": 100.70415492957747
+          },
+          "peak_queue_pcu": {
+            "candidate": 162.6,
+            "reference": 176.4
+          }
+        }
+      },
+      {
+        "id": "007_cautious_filtering_s4108_d1",
+        "seed": 4108,
+        "load": 1,
+        "treatment": "cautious_filtering",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 237,
+            "reference": 237
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 60.85337552742616,
+            "reference": 61.469071729957804
+          },
+          "peak_queue_pcu": {
+            "candidate": 20.7,
+            "reference": 25.1
+          }
+        }
+      },
+      {
+        "id": "008_cautious_filtering_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "treatment": "cautious_filtering",
+        "software_passed": true,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "reference": 1
+          },
+          "completed": {
+            "candidate": 236,
+            "reference": 236
+          },
+          "fully_drained": {
+            "candidate": true,
+            "reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 62.01966101694915,
+            "reference": 59.059322033898304
+          },
+          "peak_queue_pcu": {
+            "candidate": 23.2,
+            "reference": 21.7
+          }
+        }
+      }
+    ]
+  },
+  "conclusion": "No corridor-wide correction qualified for default activation. Optional demand-aware rotation is shell-owned and remains disabled. Yielding changes remain experimental: reducing collisions also reduced heavy-load throughput. Filtering and collision detection remain enabled."
+}

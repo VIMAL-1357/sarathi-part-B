@@ -1,0 +1,315 @@
+{
+  "area": "domlur_width_experiment",
+  "mode": "forgetting_runtime_check",
+  "seed": 33,
+  "seconds": 1300.0,
+  "choices": [
+    0,
+    496
+  ],
+  "reward": -16.980000000000008,
+  "controller": "ppo",
+  "eval_seed": 9005,
+  "demand": 1.0,
+  "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+  "completed": 899,
+  "completed_delay_s": 49.471058243052546,
+  "running": 38,
+  "insertion_backlog": 0,
+  "collision_events": 4,
+  "teleports": 1,
+  "emergency_stops": 3,
+  "residual_vehicles": [
+    {
+      "id": "h8_412",
+      "road": "1314297629",
+      "speed": 0.0,
+      "waiting_s": 338.0
+    },
+    {
+      "id": "h8_435",
+      "road": "1302988907",
+      "speed": 0.0,
+      "waiting_s": 333.0
+    },
+    {
+      "id": "h8_438",
+      "road": ":325156509_1",
+      "speed": 0.0,
+      "waiting_s": 335.0
+    },
+    {
+      "id": "h8_445",
+      "road": ":325156509_2",
+      "speed": 0.0,
+      "waiting_s": 337.0
+    },
+    {
+      "id": "h8_468",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 333.0
+    },
+    {
+      "id": "h8_472",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 332.0
+    },
+    {
+      "id": "h8_474",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 334.0
+    },
+    {
+      "id": "h8_487",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 331.0
+    },
+    {
+      "id": "h8_504",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 330.0
+    },
+    {
+      "id": "h8_526",
+      "road": "1314297629",
+      "speed": 0.0,
+      "waiting_s": 338.0
+    },
+    {
+      "id": "h8_533",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 328.0
+    },
+    {
+      "id": "h8_565",
+      "road": ":325156509_0",
+      "speed": 0.0,
+      "waiting_s": 336.0
+    },
+    {
+      "id": "h8_567",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 327.0
+    },
+    {
+      "id": "h8_571",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 325.0
+    },
+    {
+      "id": "h8_582",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 321.0
+    },
+    {
+      "id": "h8_593",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 332.0
+    },
+    {
+      "id": "h8_612",
+      "road": ":325156509_0",
+      "speed": 0.0,
+      "waiting_s": 335.0
+    },
+    {
+      "id": "h8_648",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 329.0
+    },
+    {
+      "id": "h8_665",
+      "road": "-28709352",
+      "speed": 0.0,
+      "waiting_s": 333.0
+    },
+    {
+      "id": "h8_676",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 320.0
+    },
+    {
+      "id": "h8_679",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 318.0
+    },
+    {
+      "id": "h8_692",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 327.0
+    },
+    {
+      "id": "h8_708",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 326.0
+    },
+    {
+      "id": "h8_725",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 324.0
+    },
+    {
+      "id": "h8_785",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 322.0
+    },
+    {
+      "id": "h8_788",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 320.0
+    },
+    {
+      "id": "h8_795",
+      "road": "-28709352",
+      "speed": 0.0,
+      "waiting_s": 332.0
+    },
+    {
+      "id": "h8_806",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 317.0
+    },
+    {
+      "id": "h8_809",
+      "road": "-28709352",
+      "speed": 0.0,
+      "waiting_s": 331.0
+    },
+    {
+      "id": "h8_819",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 314.0
+    },
+    {
+      "id": "h8_859",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 319.0
+    },
+    {
+      "id": "h8_882",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 315.0
+    },
+    {
+      "id": "h8_885",
+      "road": "-28709352",
+      "speed": 0.0,
+      "waiting_s": 330.0
+    },
+    {
+      "id": "h8_886",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 313.0
+    },
+    {
+      "id": "h8_907",
+      "road": "-28709352",
+      "speed": 0.0,
+      "waiting_s": 328.0
+    },
+    {
+      "id": "h8_910",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 324.0
+    },
+    {
+      "id": "h8_922",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 318.0
+    },
+    {
+      "id": "h8_927",
+      "road": "208944724#4",
+      "speed": 0.0,
+      "waiting_s": 316.0
+    }
+  ],
+  "shell_clearance": {
+    "GS_cluster_11337846009_11337846011": {
+      "extended_s": 0.0,
+      "stage": null,
+      "clearing": []
+    },
+    "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+      "extended_s": 3.0,
+      "stage": null,
+      "clearing": []
+    }
+  },
+  "collision_details": [
+    {
+      "time": 546.0,
+      "collider": "h8_473",
+      "victim": "h8_590",
+      "lane": ":cluster_1282881320_287912297_3_0",
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GrrrrrGG",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "Gyyyyyyyrrrr"
+      }
+    },
+    {
+      "time": 563.0,
+      "collider": "h8_462",
+      "victim": "h8_718",
+      "lane": ":287912215_3_0",
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 596.0,
+      "collider": "h8_746",
+      "victim": "h8_754",
+      "lane": ":13392231547_0_1",
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 946.0,
+      "collider": "h8_365",
+      "victim": "h8_369",
+      "lane": ":325156509_1_0",
+      "history": [],
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    }
+  ],
+  "demand_cutoff_s": 700.0,
+  "drain_seconds": 600.0,
+  "fully_drained": false,
+  "limitation": "Completed delay excludes final simulation step; undrained trips remain censored",
+  "communication_paths": 2
+}

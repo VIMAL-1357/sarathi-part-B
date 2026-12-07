@@ -139,8 +139,10 @@ def vehicle_types_xml(profile: str | None = None) -> str:
         'lateral_alignment': 'latAlignment', 'min_lateral_gap_m': 'minGapLat',
         'lc_sublane': 'lcSublane', 'lc_pushy': 'lcPushy',
         'impatience': 'impatience', 'jm_timegap_minor_s': 'jmTimegapMinor',
+        'jm_advance': 'jmAdvance',
         'lc_assertive': 'lcAssertive', 'lc_speed_gain': 'lcSpeedGain',
         'lc_keep_right': 'lcKeepRight', 'max_speed_lat_mps': 'maxSpeedLat',
+        'lc_turn_alignment_distance_m': 'lcTurnAlignmentDistance',
         'lc_max_speed_lat_standing_mps': 'lcMaxSpeedLatStanding',
     }
     for vehicle_id, values in SCENARIO.vehicle_types(profile).items():
@@ -189,6 +191,17 @@ def main() -> None:
         build_osm_network(SCENARIO_DIR)
     else:
         build_network(SCENARIO_DIR)
+    if SCENARIO.network.get('protected_turns', False):
+        from saarathi.signal_plan import protect_turns
+        protect_turns(SCENARIO_DIR / 'corridor.net.xml',
+                      SCENARIO.data['safety']['yellow_s'], SCENARIO.data['safety']['all_red_s'])
+    if SCENARIO.network.get('protected_permissive_links'):
+        from saarathi.signal_plan import protect_selected_turns
+        protect_selected_turns(SCENARIO_DIR / 'corridor.net.xml',
+                              SCENARIO.network['protected_permissive_links'],
+                              SCENARIO.data['safety']['yellow_s'],
+                              SCENARIO.data['safety']['all_red_s'],
+                              SCENARIO.data['safety']['min_green_s'])
     (SCENARIO_DIR / 'vtypes.add.xml').write_text(vehicle_types_xml())
     for profile in SCENARIO.profiles:
         if profile != 'default':

@@ -1,0 +1,17 @@
+{
+  "id": "011_trinity_dt0.2_s4102",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4102,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d1_s4102_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\170c2ae41319\\011_trinity_dt0.2_s4102\\spec.json",
+  "scenario_manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\170c2ae41319\\scenarios\\trinity_dt0.2\\corridor.yaml",
+  "step_s": 0.2,
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\058_load_trinity\\spec.json"
+}

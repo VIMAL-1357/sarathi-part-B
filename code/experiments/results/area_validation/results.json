@@ -1,0 +1,70 @@
+[
+  {
+    "area": "old_airport_road",
+    "status": "ok",
+    "signals": 7,
+    "observation_shape": [
+      16
+    ],
+    "communication_links": 0,
+    "communication_paths": 1,
+    "runtime_checked": true,
+    "checked_actions": [
+      0,
+      1
+    ],
+    "checked_junctions_per_action": 7,
+    "simulated_seconds": 70.0
+  },
+  {
+    "area": "silk_board",
+    "status": "ok",
+    "signals": 1,
+    "observation_shape": [
+      16
+    ],
+    "communication_links": 0,
+    "communication_paths": 0,
+    "runtime_checked": true,
+    "checked_actions": [
+      0,
+      1
+    ],
+    "checked_junctions_per_action": 1,
+    "simulated_seconds": 70.0
+  },
+  {
+    "area": "trinity",
+    "status": "ok",
+    "signals": 9,
+    "observation_shape": [
+      16
+    ],
+    "communication_links": 0,
+    "communication_paths": 8,
+    "runtime_checked": true,
+    "checked_actions": [
+      0,
+      1
+    ],
+    "checked_junctions_per_action": 9,
+    "simulated_seconds": 70.0
+  },
+  {
+    "area": "domlur",
+    "status": "ok",
+    "signals": 2,
+    "observation_shape": [
+      16
+    ],
+    "communication_links": 0,
+    "communication_paths": 2,
+    "runtime_checked": true,
+    "checked_actions": [
+      0,
+      1
+    ],
+    "checked_junctions_per_action": 2,
+    "simulated_seconds": 70.0
+  }
+]

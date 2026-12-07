@@ -1,0 +1,24 @@
+[
+  {
+    "id": "078_soak_trinity",
+    "original_budget_s": 600,
+    "retry_budget_s": 1200,
+    "serial_retry": true,
+    "return_code": 1,
+    "wall_seconds": 20.95299910000176,
+    "software_passed": false,
+    "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\retests\\078_soak_trinity\\result.json",
+    "note": "An extended serial retry does not erase the original concurrent-budget timeout"
+  },
+  {
+    "id": "119_soak_domlur",
+    "original_budget_s": 600,
+    "retry_budget_s": 1200,
+    "serial_retry": true,
+    "return_code": 0,
+    "wall_seconds": 975.0057507000165,
+    "software_passed": true,
+    "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\retests\\119_soak_domlur\\result.json",
+    "note": "An extended serial retry does not erase the original concurrent-budget timeout"
+  }
+]

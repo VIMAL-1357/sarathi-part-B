@@ -4,7 +4,9 @@ Flows follow HOURLY_PROFILE (the junction's daily rhythm) and the Bengaluru
 modal split. Deterministic given a seed, so experiments are reproducible.
 """
 import random
+import math
 from pathlib import Path
+import xml.etree.ElementTree as ET
 
 from .config import (SCENARIO, SCENARIO_DIR, HOURLY_PROFILE, PEAK_FLOWS,
                      MODAL_SPLIT, N_JUNCTIONS)
@@ -26,13 +28,36 @@ def _streams():
         yield f'turn_out_{i}', chain_e[:i] + [f'J{i}_S{i}'], PEAK_FLOWS['turn']
 
 
+def apply_cutoff(path, cutoff_s):
+    if cutoff_s is None:
+        return path
+    if not math.isfinite(cutoff_s) or cutoff_s <= 0:
+        raise ValueError('Demand cutoff must be positive')
+    tree = ET.parse(path)
+    for element in list(tree.getroot()):
+        if element.tag in ('vehicle', 'trip') and float(element.get('depart')) >= cutoff_s:
+            tree.getroot().remove(element)
+        elif element.tag == 'flow':
+            if float(element.get('begin', 0)) >= cutoff_s:
+                tree.getroot().remove(element)
+            else:
+                element.set('end', str(min(float(element.get('end')), cutoff_s)))
+    tree.write(path, encoding='utf-8', xml_declaration=True)
+    return path
+
+
 def generate(hours=(8, 10), seed=0, out: Path | None = None,
-             scale: float = 1.0) -> Path:
+             scale: float = 1.0, cutoff_s=None) -> Path:
     """Write flows for sim time 0..(hours span), applying the hourly profile."""
+    if not math.isfinite(scale) or scale < 0:
+        raise ValueError('Demand scale must be finite and nonnegative')
     rng = random.Random(seed)
     out = out or SCENARIO_DIR / 'routes.rou.xml'
+    if scale == 0:
+        ET.ElementTree(ET.Element('routes')).write(out, encoding='utf-8', xml_declaration=True)
+        return apply_cutoff(out, cutoff_s)
     if SCENARIO.is_osm:
-        return _generate_osm(hours, seed, out, scale)
+        return apply_cutoff(_generate_osm(hours, seed, out, scale), cutoff_s)
     lines = ['<routes>']
     fid = 0
     for h in range(hours[0], hours[1]):
@@ -55,7 +80,7 @@ def generate(hours=(8, 10), seed=0, out: Path | None = None,
                 fid += 1
     lines.append('</routes>')
     out.write_text('\n'.join(lines))
-    return out
+    return apply_cutoff(out, cutoff_s)
 
 
 def _generate_osm(hours, seed, out: Path, scale: float) -> Path:

@@ -1,0 +1,886 @@
+[
+  {
+    "source": "ambulance_validation\\s201_d0.3_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 109.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 208.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 208.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 208.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_validation\\s201_d0.3_t580\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      }
+    ]
+  },
+  {
+    "source": "ambulance_validation\\s201_d0.6_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 230.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 230.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 5.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 5.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 2.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 2.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 289.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_validation\\s201_d0.6_t580\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      }
+    ]
+  },
+  {
+    "source": "ambulance_validation\\s202_d0.3_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 36.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 36.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 36.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 31.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 31.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 31.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 18.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 18.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 18.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_validation\\s202_d0.3_t580\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      }
+    ]
+  },
+  {
+    "source": "ambulance_validation\\s202_d0.6_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 0.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 35.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 149.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 0.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 35.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 148.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 0.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 34.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 88.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_validation\\s202_d0.6_t580\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": null,
+        "censored": true
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": null,
+        "censored": true
+      }
+    ]
+  },
+  {
+    "source": "ambulance_drained_s201_d06\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 230.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 230.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 303.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 5.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 5.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 303.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 2.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 2.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 289.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_drain_validation\\s201_d0.3_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 109.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 208.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 208.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 32.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 208.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_drain_validation\\s201_d0.6_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 230.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 230.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 303.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 5.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 5.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 303.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 2.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 2.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 289.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_drain_validation\\s202_d0.3_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 36.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 36.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 36.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 31.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 31.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 31.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 18.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 18.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 18.0,
+        "censored": false
+      }
+    ]
+  },
+  {
+    "source": "ambulance_drain_validation\\s202_d0.6_t120\\results.json",
+    "measurements": [
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 0.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 35.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.0,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 149.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 0.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 35.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.1,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 148.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 15,
+        "recovery_s": 0.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 30,
+        "recovery_s": 34.0,
+        "censored": false
+      },
+      {
+        "relative_tolerance": 0.2,
+        "absolute_tolerance_pcu": 1.0,
+        "stable_seconds": 60,
+        "recovery_s": 88.0,
+        "censored": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "057_load_trinity",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4102,
+  "controller": "message_maxp",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d1_s4102_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip"
+}

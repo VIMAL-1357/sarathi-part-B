@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "timesteps": 256,
+  "optimizer_updates": 16,
+  "focus_junction_visits": {
+    "J1": 5,
+    "J2": 4,
+    "J3": 4,
+    "J4": 4
+  },
+  "finite_parameters": true,
+  "checkpoint_roundtrip": true,
+  "shared_evaluation_decisions": 64,
+  "gym_checks": [
+    "FocusLocalTrainingEnv",
+    "SharedLocalEnv"
+  ],
+  "limit": "Short integration check; does not establish convergence, model quality or collision-free traffic"
+}

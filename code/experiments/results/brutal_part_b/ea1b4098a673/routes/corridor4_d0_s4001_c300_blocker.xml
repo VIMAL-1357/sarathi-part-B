@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes><route id="stress_turn" edges="N4_J4 J4_E5" /><route id="stress_west" edges="E5_J4 J4_J3 J3_J2 J2_J1 J1_W0" /><route id="stress_east" edges="W0_J1 J1_J2 J2_J3 J3_J4 J4_E5" /><vehicle id="stress_blocker" type="bus" route="stress_east" depart="80" departLane="0"><stop lane="J1_J2_0" endPos="6" duration="180" /></vehicle></routes>

@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 101,
+    "demand": 0.6,
+    "status": "ok",
+    "choices": [
+      212,
+      0
+    ],
+    "decisions": 212,
+    "disagreements": 14,
+    "legal_disagreements": 3
+  },
+  {
+    "seed": 102,
+    "demand": 0.6,
+    "status": "ok",
+    "choices": [
+      212,
+      0
+    ],
+    "decisions": 212,
+    "disagreements": 7,
+    "legal_disagreements": 4
+  },
+  {
+    "seed": 101,
+    "demand": 1.0,
+    "status": "ok",
+    "choices": [
+      212,
+      0
+    ],
+    "decisions": 212,
+    "disagreements": 5,
+    "legal_disagreements": 2
+  },
+  {
+    "seed": 102,
+    "demand": 1.0,
+    "status": "ok",
+    "choices": [
+      212,
+      0
+    ],
+    "decisions": 212,
+    "disagreements": 7,
+    "legal_disagreements": 2
+  }
+]

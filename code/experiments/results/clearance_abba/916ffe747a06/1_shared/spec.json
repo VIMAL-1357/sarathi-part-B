@@ -1,0 +1,15 @@
+{
+  "id": "1_shared",
+  "area": "trinity",
+  "load": 8,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 600,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d8_s4101_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\073_load_trinity\\spec.json",
+  "scan_mode": "shared"
+}

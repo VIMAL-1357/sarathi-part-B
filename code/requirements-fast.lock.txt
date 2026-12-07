@@ -1,0 +1,3 @@
+# Optional in-process backend matching the preserved simulation snapshot.
+-r requirements-part-b.lock.txt
+libsumo==1.29.0

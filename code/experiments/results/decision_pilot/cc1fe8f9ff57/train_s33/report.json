@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "seed": 33,
+  "steps": 256,
+  "statistics": {
+    "decisions": 256,
+    "actionable_starts": 215,
+    "elapsed_s": 13110.0
+  },
+  "visits": {
+    "cluster_4703745979_6884057005": 41
+  },
+  "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\decision_pilot\\cc1fe8f9ff57\\train_s33\\focused.zip",
+  "sha256": "1a3d9df8dda35596712819f1178b88f64c573cd3e7199cd97f0237205363251b",
+  "limit": "Decision-focused pilot on eligible message-linked junctions only. Episodic objective/optimizer differs from conventional fine-tuning; no balanced-area or convergence claim"
+}

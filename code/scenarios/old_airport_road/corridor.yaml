@@ -9,9 +9,22 @@ description: >-
 
 network:
   source: osm
+  # Separate the reproduced through/turn sublane conflict at Wind Tunnel.
+  # This is a simulation safety correction; heavy-load throughput cost is
+  # retained in the evaluation. It is not a field signal-timing claim.
+  protected_permissive_links:
+    - tls: GS_cluster_11155831177_11228965364_11228965365_11228965373
+      link_index: 5
   # Rebuild raw net from OSM: bash scenarios/old_airport_road/fetch_osm.sh
   raw_net_file: osm.net.xml
   osm_date: 2026-11-10            # OSM API download date (ODbL, (c) OSM contributors)
+  # Pilot path: Wind Tunnel -> ISRO. Routing/ETA must follow all listed edges.
+  communication_paths:
+    - from: GS_cluster_11155831177_11228965364_11228965365_11228965373
+      to: cluster_4703745979_6884057005
+      from_node: cluster_11155831177_11228965364_11228965365_11228965373
+      to_node: cluster_4703745979_6884057005
+      edges: ["1359583089#9", "1359583089#12", "1359583089#17", "1497089833", "1497089829#0", "1497089830", "1497089834#0", "1497089834#0-AddedOffRampEdge", "1259587207#0"]
   # friendly name -> SUMO traffic-light id. Mapping BTP junction -> node is by
   # location and street names (status: provisional), see docs/assumptions.md.
   signals:

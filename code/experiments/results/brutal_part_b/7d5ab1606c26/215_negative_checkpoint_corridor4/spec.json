@@ -1,0 +1,16 @@
+{
+  "id": "215_negative_checkpoint_corridor4",
+  "area": "corridor4",
+  "load": 0,
+  "seed": 4701,
+  "controller": "ppo",
+  "category": "negative_checkpoint",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\corridor4_d0_s4701_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\models\\local_shared_verified.zip",
+  "expected_errors": [
+    "ValueError"
+  ]
+}

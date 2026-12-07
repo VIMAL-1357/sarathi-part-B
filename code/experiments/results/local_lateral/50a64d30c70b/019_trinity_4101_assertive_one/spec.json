@@ -1,0 +1,17 @@
+{
+  "id": "019_trinity_4101_assertive_one",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d1_s4101_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\local_lateral\\50a64d30c70b\\019_trinity_4101_assertive_one\\spec.json",
+  "treatment": "assertive_one",
+  "node": "cluster_10560858054_11707460716_1698055324_2694706126",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\055_load_trinity\\spec.json"
+}

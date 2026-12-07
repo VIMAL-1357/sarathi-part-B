@@ -1,0 +1,207 @@
+{
+  "expected_workers": 9,
+  "finished_workers": 9,
+  "software_failures": [],
+  "all_software_checks_passed": true,
+  "total_episodes": 11,
+  "expected_input_rejections": [],
+  "monitored_ticks": 5850,
+  "load_table": [
+    {
+      "category": "zero",
+      "area": "domlur",
+      "controller": "maxp",
+      "message_fault": null,
+      "demand_multiplier": 0,
+      "episodes": 1,
+      "mean_completion_fraction": 1.0,
+      "conditional_completed_delay_s": null,
+      "maximum_pending": 0,
+      "collision_episodes": 0,
+      "teleport_episodes": 0,
+      "undrained_episodes": 0,
+      "peak_queue_pcu": 0.0,
+      "worst_decision_p95_ms": 0.0,
+      "peak_worker_rss_mb": 237.52734375
+    },
+    {
+      "category": "smoke",
+      "area": "old_airport_road",
+      "controller": "ppo",
+      "message_fault": null,
+      "demand_multiplier": 1,
+      "episodes": 1,
+      "mean_completion_fraction": 0.8403755868544601,
+      "conditional_completed_delay_s": 50.310837988826826,
+      "maximum_pending": 0,
+      "collision_episodes": 0,
+      "teleport_episodes": 0,
+      "undrained_episodes": 1,
+      "peak_queue_pcu": 15.399999999999999,
+      "worst_decision_p95_ms": 33.78095001244219,
+      "peak_worker_rss_mb": 320.42578125
+    },
+    {
+      "category": "smoke",
+      "area": "trinity",
+      "controller": "ppo",
+      "message_fault": null,
+      "demand_multiplier": 1,
+      "episodes": 1,
+      "mean_completion_fraction": 0.9099756690997567,
+      "conditional_completed_delay_s": 107.98034759358289,
+      "maximum_pending": 0,
+      "collision_episodes": 1,
+      "teleport_episodes": 1,
+      "undrained_episodes": 1,
+      "peak_queue_pcu": 106.9,
+      "worst_decision_p95_ms": 42.488054996647456,
+      "peak_worker_rss_mb": 316.7734375
+    },
+    {
+      "category": "smoke",
+      "area": "domlur",
+      "controller": "ppo",
+      "message_fault": null,
+      "demand_multiplier": 1,
+      "episodes": 1,
+      "mean_completion_fraction": 0.9857142857142858,
+      "conditional_completed_delay_s": 32.58246376811594,
+      "maximum_pending": 0,
+      "collision_episodes": 1,
+      "teleport_episodes": 0,
+      "undrained_episodes": 1,
+      "peak_queue_pcu": 18.9,
+      "worst_decision_p95_ms": 46.15477500919951,
+      "peak_worker_rss_mb": 316.18359375
+    },
+    {
+      "category": "blocker",
+      "area": "corridor4",
+      "controller": "switch_storm",
+      "message_fault": null,
+      "demand_multiplier": 0,
+      "episodes": 1,
+      "mean_completion_fraction": 1.0,
+      "conditional_completed_delay_s": 224.05,
+      "maximum_pending": 0,
+      "collision_episodes": 0,
+      "teleport_episodes": 0,
+      "undrained_episodes": 0,
+      "peak_queue_pcu": 3.0,
+      "worst_decision_p95_ms": 0.37787999608553946,
+      "peak_worker_rss_mb": 234.42578125
+    },
+    {
+      "category": "smoke",
+      "area": "silk_board",
+      "controller": "ppo",
+      "message_fault": null,
+      "demand_multiplier": 1,
+      "episodes": 1,
+      "mean_completion_fraction": 1.0,
+      "conditional_completed_delay_s": 29.469306666666665,
+      "maximum_pending": 0,
+      "collision_episodes": 1,
+      "teleport_episodes": 0,
+      "undrained_episodes": 0,
+      "peak_queue_pcu": 26.0,
+      "worst_decision_p95_ms": 40.60300000128336,
+      "peak_worker_rss_mb": 318.2734375
+    },
+    {
+      "category": "ambulance",
+      "area": "corridor4",
+      "controller": "ppo",
+      "message_fault": null,
+      "demand_multiplier": 1,
+      "episodes": 1,
+      "mean_completion_fraction": 1.0,
+      "conditional_completed_delay_s": 164.72288220551377,
+      "maximum_pending": 0,
+      "collision_episodes": 0,
+      "teleport_episodes": 0,
+      "undrained_episodes": 0,
+      "peak_queue_pcu": 184.8,
+      "worst_decision_p95_ms": 41.886960004922,
+      "peak_worker_rss_mb": 314.2109375
+    },
+    {
+      "category": "lifecycle",
+      "area": "silk_board",
+      "controller": "maxp",
+      "message_fault": null,
+      "demand_multiplier": 0.25,
+      "episodes": 3,
+      "mean_completion_fraction": 0.22580645161290322,
+      "conditional_completed_delay_s": 9.17047619047619,
+      "maximum_pending": 0,
+      "collision_episodes": 0,
+      "teleport_episodes": 0,
+      "undrained_episodes": 3,
+      "peak_queue_pcu": 2.0,
+      "worst_decision_p95_ms": 8.447794984385835,
+      "peak_worker_rss_mb": 246.64453125
+    },
+    {
+      "category": "message",
+      "area": "old_airport_road",
+      "controller": "ppo",
+      "message_fault": "storm",
+      "demand_multiplier": 1,
+      "episodes": 1,
+      "mean_completion_fraction": 0.14084507042253522,
+      "conditional_completed_delay_s": 20.625333333333334,
+      "maximum_pending": 0,
+      "collision_episodes": 0,
+      "teleport_episodes": 0,
+      "undrained_episodes": 1,
+      "peak_queue_pcu": 25.8,
+      "worst_decision_p95_ms": 48.811799999384675,
+      "peak_worker_rss_mb": 320.25390625
+    }
+  ],
+  "coverage": {
+    "blocked_junction_exercised": true,
+    "fallback_checks": [],
+    "concurrency_preserves_outcomes": null
+  },
+  "lifecycle": [
+    {
+      "id": "008_lifecycle_silk_board",
+      "cycles": 3,
+      "first_rss_mb": 241.4921875,
+      "last_rss_mb": 246.64453125,
+      "range_mb": 5.15234375,
+      "note": "Observed working-set trend, not a proof of leak absence"
+    }
+  ],
+  "ambulance_pairs": [],
+  "execution": {
+    "batch_timings": {
+      "main": {
+        "new_jobs": 9,
+        "workers": 3,
+        "wall_seconds": 39.81529549998231
+      },
+      "perf_sequential": {
+        "new_jobs": 0,
+        "workers": 1,
+        "wall_seconds": 8.58000130392611e-05
+      },
+      "perf_parallel": {
+        "new_jobs": 0,
+        "workers": 3,
+        "wall_seconds": 2.47000134550035e-05
+      }
+    },
+    "changed_inputs": []
+  },
+  "limitations": [
+    "Finite campaign, not every possible test or deployment certification",
+    "Demand multipliers refer to provisional scenario demand, not measured road capacity",
+    "Message storms inject in-memory messages, not real network traffic",
+    "Conditional completed-trip delays and censored ambulance costs are not all-trip performance claims",
+    "Working-set observations and a four-job scaling sample do not prove leak absence or a production SLA"
+  ]
+}

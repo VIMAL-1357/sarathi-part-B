@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "id": "000_wind_rotation_s4107_d1",
+      "return_code": 0,
+      "software_passed": true,
+      "comparison": {
+        "completed": {
+          "actual": 208,
+          "reference": 208
+        },
+        "collisions": {
+          "actual": 0,
+          "reference": 0
+        },
+        "fully_drained": {
+          "actual": true,
+          "reference": true
+        },
+        "teleports": {
+          "actual": 0,
+          "reference": 0
+        },
+        "mean_time_loss_s": {
+          "actual": null,
+          "reference": null
+        },
+        "max_queue_pcu": {
+          "actual": null,
+          "reference": null
+        }
+      },
+      "matches": true
+    },
+    {
+      "id": "001_legacy_control_s4107_d1",
+      "return_code": 0,
+      "software_passed": true,
+      "comparison": {
+        "completed": {
+          "actual": 208,
+          "reference": 208
+        },
+        "collisions": {
+          "actual": 0,
+          "reference": 0
+        },
+        "fully_drained": {
+          "actual": true,
+          "reference": true
+        },
+        "teleports": {
+          "actual": 0,
+          "reference": 0
+        },
+        "mean_time_loss_s": {
+          "actual": null,
+          "reference": null
+        },
+        "max_queue_pcu": {
+          "actual": null,
+          "reference": null
+        }
+      },
+      "matches": true
+    },
+    {
+      "id": "014_wind_rotation_s4108_d4",
+      "return_code": 0,
+      "software_passed": true,
+      "comparison": {
+        "completed": {
+          "actual": 633,
+          "reference": 633
+        },
+        "collisions": {
+          "actual": 12,
+          "reference": 12
+        },
+        "fully_drained": {
+          "actual": false,
+          "reference": false
+        },
+        "teleports": {
+          "actual": 0,
+          "reference": 0
+        },
+        "mean_time_loss_s": {
+          "actual": null,
+          "reference": null
+        },
+        "max_queue_pcu": {
+          "actual": null,
+          "reference": null
+        }
+      },
+      "matches": true
+    }
+  ],
+  "changed_inputs": []
+}

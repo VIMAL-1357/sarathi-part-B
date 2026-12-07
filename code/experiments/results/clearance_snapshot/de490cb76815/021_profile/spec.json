@@ -1,0 +1,18 @@
+{
+  "id": "021_profile",
+  "area": "domlur",
+  "load": 8,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "profile",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\domlur_d8_s4101_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "profile": true,
+  "source_case": "114_load_domlur",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\114_load_domlur\\spec.json",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\clearance_snapshot\\de490cb76815\\021_profile\\spec.json",
+  "profile_reference": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\targeted_part_b\\07c6362b9b14\\015_profile_domlur\\spec.json"
+}

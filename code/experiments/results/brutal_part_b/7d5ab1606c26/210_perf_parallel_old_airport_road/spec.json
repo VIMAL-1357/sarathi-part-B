@@ -1,0 +1,13 @@
+{
+  "id": "210_perf_parallel_old_airport_road",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4601,
+  "controller": "maxp",
+  "category": "perf_parallel",
+  "cutoff": 300,
+  "horizon": 600,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\old_airport_road_d1_s4601_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s33.zip"
+}

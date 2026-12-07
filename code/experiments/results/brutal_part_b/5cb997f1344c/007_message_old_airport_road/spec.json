@@ -1,0 +1,14 @@
+{
+  "id": "007_message_old_airport_road",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4001,
+  "controller": "ppo",
+  "category": "message",
+  "cutoff": 300,
+  "horizon": 400,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\5cb997f1344c\\routes\\old_airport_road_d1_s4001_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\5cb997f1344c\\models\\s33.zip",
+  "message_fault": "storm"
+}

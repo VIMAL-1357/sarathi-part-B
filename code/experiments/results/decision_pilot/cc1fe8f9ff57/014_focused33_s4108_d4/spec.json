@@ -1,0 +1,20 @@
+{
+  "id": "014_focused33_s4108_d4",
+  "area": "old_airport_road",
+  "load": 4,
+  "seed": 4108,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\routes\\old_airport_road_s4108_d4.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\decision_pilot\\cc1fe8f9ff57\\train_s33\\focused.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\decision_pilot\\cc1fe8f9ff57\\014_focused33_s4108_d4\\spec.json",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json",
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\001_s4102_d1\\spec.json",
+  "phase_treatment": "selective_protected_turn",
+  "plan_treatment": "current",
+  "model_label": "focused_s33"
+}

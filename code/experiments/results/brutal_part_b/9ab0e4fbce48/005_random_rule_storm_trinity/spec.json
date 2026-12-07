@@ -1,0 +1,13 @@
+{
+  "id": "005_random_rule_storm_trinity",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4801,
+  "controller": "random",
+  "category": "random_rule_storm",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\9ab0e4fbce48\\routes\\trinity_d1_s4801_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\9ab0e4fbce48\\models\\s22.zip"
+}

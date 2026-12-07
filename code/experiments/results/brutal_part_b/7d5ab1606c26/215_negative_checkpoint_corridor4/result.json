@@ -1,0 +1,33 @@
+{
+  "spec": {
+    "id": "215_negative_checkpoint_corridor4",
+    "area": "corridor4",
+    "load": 0,
+    "seed": 4701,
+    "controller": "ppo",
+    "category": "negative_checkpoint",
+    "cutoff": 300,
+    "horizon": 900,
+    "pattern": "normal",
+    "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\corridor4_d0_s4701_c300_normal.xml",
+    "model": "E:\\final yr project\\zorvik-plume-7q\\code\\models\\local_shared_verified.zip",
+    "expected_errors": [
+      "ValueError"
+    ]
+  },
+  "software_passed": true,
+  "cycles": [],
+  "error": {
+    "type": "ValueError",
+    "message": "Checkpoint space mismatch",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py\", line 128, in main\n    raise ValueError('Checkpoint space mismatch')\nValueError: Checkpoint space mismatch\n"
+  },
+  "expected_rejection": true,
+  "wall_seconds": 2.2325227999826893,
+  "cpu_seconds": 1.859375,
+  "memory": {
+    "rss_mb": 304.359375,
+    "peak_rss_mb": 304.359375
+  },
+  "simulation_passed": false
+}

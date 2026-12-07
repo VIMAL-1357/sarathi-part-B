@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "id": "000_wind_rotation_s4107_d1",
+      "return_code": 0,
+      "software_passed": true,
+      "comparison": {
+        "completed": {
+          "actual": 208,
+          "reference": 208
+        },
+        "collisions": {
+          "actual": 0,
+          "reference": 0
+        },
+        "fully_drained": {
+          "actual": true,
+          "reference": true
+        },
+        "teleports": {
+          "actual": 0,
+          "reference": 0
+        },
+        "completed_delay_s": {
+          "actual": 55.738653846153845,
+          "reference": 55.738653846153845
+        },
+        "peak_queue_pcu": {
+          "actual": 23.0,
+          "reference": 23.0
+        }
+      },
+      "matches": true
+    },
+    {
+      "id": "001_legacy_control_s4107_d1",
+      "return_code": 0,
+      "software_passed": true,
+      "comparison": {
+        "completed": {
+          "actual": 208,
+          "reference": 208
+        },
+        "collisions": {
+          "actual": 0,
+          "reference": 0
+        },
+        "fully_drained": {
+          "actual": true,
+          "reference": true
+        },
+        "teleports": {
+          "actual": 0,
+          "reference": 0
+        },
+        "completed_delay_s": {
+          "actual": 57.35019230769231,
+          "reference": 57.35019230769231
+        },
+        "peak_queue_pcu": {
+          "actual": 32.5,
+          "reference": 32.5
+        }
+      },
+      "matches": true
+    },
+    {
+      "id": "014_wind_rotation_s4108_d4",
+      "return_code": 0,
+      "software_passed": true,
+      "comparison": {
+        "completed": {
+          "actual": 633,
+          "reference": 633
+        },
+        "collisions": {
+          "actual": 12,
+          "reference": 12
+        },
+        "fully_drained": {
+          "actual": false,
+          "reference": false
+        },
+        "teleports": {
+          "actual": 0,
+          "reference": 0
+        },
+        "completed_delay_s": {
+          "actual": 110.06391785150079,
+          "reference": 110.06391785150079
+        },
+        "peak_queue_pcu": {
+          "actual": 147.0,
+          "reference": 147.0
+        }
+      },
+      "matches": true
+    }
+  ],
+  "changed_inputs": []
+}

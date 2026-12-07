@@ -1,0 +1,13 @@
+{
+  "id": "205_blocker_corridor4",
+  "area": "corridor4",
+  "load": 0,
+  "seed": 4501,
+  "controller": "switch_storm",
+  "category": "blocker",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "blocker",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\corridor4_d0_s4501_c300_blocker.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip"
+}

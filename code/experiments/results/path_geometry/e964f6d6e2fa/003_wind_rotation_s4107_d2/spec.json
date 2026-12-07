@@ -1,0 +1,21 @@
+{
+  "id": "003_wind_rotation_s4107_d2",
+  "area": "old_airport_road",
+  "load": 2,
+  "seed": 4107,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\routes\\old_airport_road_s4107_d2.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\e964f6d6e2fa\\003_wind_rotation_s4107_d2\\spec.json",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json",
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\002_s4107_d2_current\\spec.json",
+  "phase_treatment": "selective_protected_turn",
+  "plan_treatment": "current",
+  "rotation_treatment": "wind_rotation",
+  "scenario_manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\e964f6d6e2fa\\scenarios\\wind\\corridor.yaml"
+}

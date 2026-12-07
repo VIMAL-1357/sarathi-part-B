@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "seconds": 1300.0,
+    "completed": 842,
+    "completed_delay_s": 117.43959444093029,
+    "running": 95,
+    "insertion_backlog": 0,
+    "collision_events": 18,
+    "teleports": null,
+    "emergency_stops": null,
+    "fully_drained": false
+  },
+  "classic_lanes": {
+    "seconds": 1300.0,
+    "completed": 894,
+    "completed_delay_s": 53.23130536900627,
+    "running": 43,
+    "insertion_backlog": 0,
+    "collision_events": 6,
+    "teleports": 2,
+    "emergency_stops": 0,
+    "fully_drained": false
+  },
+  "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+  "limitation": "Post-evaluation single-seed driving-model sensitivity on original geometry; not a calibrated correction or new unseen-area evidence",
+  "remaining_collision_locations": [
+    {
+      "junction": "287912215",
+      "lane": ":287912215_3_0",
+      "edge": ":287912215_3",
+      "events": 4,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    },
+    {
+      "junction": "cluster_1282881320_287912297",
+      "lane": ":cluster_1282881320_287912297_1_1",
+      "edge": ":cluster_1282881320_287912297_1",
+      "events": 1,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    },
+    {
+      "junction": "cluster_13392488509_347261831",
+      "lane": ":cluster_13392488509_347261831_9_0",
+      "edge": ":cluster_13392488509_347261831_9",
+      "events": 1,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    }
+  ]
+}

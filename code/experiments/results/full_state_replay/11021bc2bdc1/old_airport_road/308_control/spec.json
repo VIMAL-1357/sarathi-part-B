@@ -1,0 +1,28 @@
+{
+  "id": "state_capture_old_airport_road",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4102,
+  "controller": "ppo",
+  "category": "collision_trace",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\old_airport_road_d1_s4102_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "trace": true,
+  "source_case": "017_load_old_airport_road",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json",
+  "save_times": [
+    308.0,
+    312.0
+  ],
+  "replay_end": 321.0,
+  "capture": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\full_state_replay\\11021bc2bdc1\\old_airport_road\\capture\\capture.json",
+  "snapshot_time": 308.0,
+  "variant": "control",
+  "pair": [
+    "h8_30",
+    "h8_137"
+  ]
+}

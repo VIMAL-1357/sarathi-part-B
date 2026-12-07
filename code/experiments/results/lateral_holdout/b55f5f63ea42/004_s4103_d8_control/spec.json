@@ -1,0 +1,17 @@
+{
+  "id": "004_s4103_d8_control",
+  "area": "trinity",
+  "load": 8,
+  "seed": 4103,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\lateral_holdout\\b55f5f63ea42\\routes\\trinity_s4103_d8.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s33.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\lateral_holdout\\b55f5f63ea42\\004_s4103_d8_control\\spec.json",
+  "treatment": "control",
+  "node": "cluster_10560858054_11707460716_1698055324_2694706126",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\055_load_trinity\\spec.json"
+}

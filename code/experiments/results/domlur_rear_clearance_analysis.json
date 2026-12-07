@@ -1,0 +1,58 @@
+{
+  "records": [
+    {
+      "time_s": 415.0,
+      "junction": "287912215",
+      "vehicle": "h8_509",
+      "vehicle_type": "car",
+      "road": "26284196",
+      "front_position_m": 0.7869754348201177,
+      "vehicle_length_m": 4.4,
+      "rear_distance_past_outgoing_start_m": -3.6130245651798827,
+      "rear_not_past_outgoing_start": true
+    },
+    {
+      "time_s": 564.0,
+      "junction": "287912215",
+      "vehicle": "h8_718",
+      "vehicle_type": "bus",
+      "road": "26284196",
+      "front_position_m": 5.7175190914563245,
+      "vehicle_length_m": 12.0,
+      "rear_distance_past_outgoing_start_m": -6.2824809085436755,
+      "rear_not_past_outgoing_start": true
+    },
+    {
+      "time_s": 636.0,
+      "junction": "287912215",
+      "vehicle": "h8_816",
+      "vehicle_type": "truck",
+      "road": "26284196",
+      "front_position_m": 4.486796014685332,
+      "vehicle_length_m": 9.5,
+      "rear_distance_past_outgoing_start_m": -5.013203985314668,
+      "rear_not_past_outgoing_start": true
+    },
+    {
+      "time_s": 722.0,
+      "junction": "287912215",
+      "vehicle": "h8_920",
+      "vehicle_type": "truck",
+      "road": "26284196",
+      "front_position_m": 4.072918801142606,
+      "vehicle_length_m": 9.5,
+      "rear_distance_past_outgoing_start_m": -5.427081198857394,
+      "rear_not_past_outgoing_start": true
+    }
+  ],
+  "conflict_declaration": {
+    "junction": "287912215",
+    "entering_movement_index": 3,
+    "exiting_movement_index": 1,
+    "declared_foes": true,
+    "entering_yields_to_exiting": true,
+    "interpretation": "Installed SUMO network declares this conflict and yielding relationship; a missing conflict flag is not supported as the cause"
+  },
+  "flagged_samples": 4,
+  "limitation": "Lane-position proxy on collision-time snapshots; does not establish exact body-polygon clearance or justify changing yielding parameters"
+}

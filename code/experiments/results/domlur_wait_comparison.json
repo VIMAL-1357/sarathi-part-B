@@ -1,0 +1,51 @@
+{
+  "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+  "limitation": "Single-seed full-traffic diagnostic after reduced-pair reproduction; no default change or calibration claim",
+  "advance_enabled": {
+    "seconds": 1300.0,
+    "completed": 907,
+    "completed_delay_s": 51.763179379113694,
+    "running": 30,
+    "insertion_backlog": 0,
+    "collision_events": 5,
+    "teleports": 1,
+    "emergency_stops": 0,
+    "fully_drained": false
+  },
+  "wait_for_foes": {
+    "seconds": 1300.0,
+    "completed": 898,
+    "completed_delay_s": 58.30399681882815,
+    "running": 39,
+    "insertion_backlog": 0,
+    "collision_events": 3,
+    "teleports": 2,
+    "emergency_stops": 0,
+    "fully_drained": false
+  },
+  "target_junction_events_before": 1,
+  "target_junction_events_after": 0,
+  "remaining_locations": [
+    {
+      "junction": "cluster_1282881320_287912297",
+      "lane": ":cluster_1282881320_287912297_3_0",
+      "edge": ":cluster_1282881320_287912297_3",
+      "events": 2,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    },
+    {
+      "junction": "cluster_13392488509_347261831",
+      "lane": ":cluster_13392488509_347261831_9_0",
+      "edge": ":cluster_13392488509_347261831_9",
+      "events": 1,
+      "junction_type": "priority",
+      "width_transition_at_same_junction": false,
+      "classification": "junction",
+      "action": "Inspect trajectory, yielding and lane-changing interactions"
+    }
+  ],
+  "safety_validation_passed": false
+}

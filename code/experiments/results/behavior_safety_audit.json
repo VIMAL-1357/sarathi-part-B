@@ -1,0 +1,180 @@
+{
+  "old_airport_road": {
+    "findings": [
+      {
+        "vehicle_type": "bike",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "auto",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "car",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "lcv",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "bus",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "truck",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      }
+    ],
+    "conservative_gap_check_passed": false,
+    "source": "https://sumo.dlr.de/docs/Simulation/Safety.html",
+    "interpretation": "Values below one second are documented intersection-collision risk factors; a clean audit would not establish calibrated or collision-free behavior"
+  },
+  "trinity": {
+    "findings": [
+      {
+        "vehicle_type": "bike",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "auto",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "car",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "lcv",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "bus",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "truck",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      }
+    ],
+    "conservative_gap_check_passed": false,
+    "source": "https://sumo.dlr.de/docs/Simulation/Safety.html",
+    "interpretation": "Values below one second are documented intersection-collision risk factors; a clean audit would not establish calibrated or collision-free behavior"
+  },
+  "domlur": {
+    "findings": [
+      {
+        "vehicle_type": "bike",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "auto",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "car",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "lcv",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "bus",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "truck",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      }
+    ],
+    "conservative_gap_check_passed": false,
+    "source": "https://sumo.dlr.de/docs/Simulation/Safety.html",
+    "interpretation": "Values below one second are documented intersection-collision risk factors; a clean audit would not establish calibrated or collision-free behavior"
+  },
+  "silk_board": {
+    "findings": [
+      {
+        "vehicle_type": "bike",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "auto",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "car",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "lcv",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "bus",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      },
+      {
+        "vehicle_type": "truck",
+        "parameter": "jmTimegapMinor",
+        "value_s": 0.5,
+        "documented_reference_s": 1.0
+      }
+    ],
+    "conservative_gap_check_passed": false,
+    "source": "https://sumo.dlr.de/docs/Simulation/Safety.html",
+    "interpretation": "Values below one second are documented intersection-collision risk factors; a clean audit would not establish calibrated or collision-free behavior"
+  },
+  "corridor4": {
+    "findings": [],
+    "conservative_gap_check_passed": true,
+    "source": "https://sumo.dlr.de/docs/Simulation/Safety.html",
+    "interpretation": "Values below one second are documented intersection-collision risk factors; a clean audit would not establish calibrated or collision-free behavior"
+  }
+}

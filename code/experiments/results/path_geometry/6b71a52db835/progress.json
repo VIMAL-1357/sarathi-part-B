@@ -1,0 +1,62 @@
+[
+  {
+    "id": "001_sham_s4102",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\001_sham_s4102\\spec.json",
+    "seed": 4102,
+    "treatment": "sham",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 2,
+    "fully_drained": true
+  },
+  {
+    "id": "002_foes_only_s4101",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\002_foes_only_s4101\\spec.json",
+    "seed": 4101,
+    "treatment": "foes_only",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "fully_drained": true
+  },
+  {
+    "id": "000_sham_s4101",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\000_sham_s4101\\spec.json",
+    "seed": 4101,
+    "treatment": "sham",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "fully_drained": true
+  },
+  {
+    "id": "004_foes_entry_yield_s4101",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\004_foes_entry_yield_s4101\\spec.json",
+    "seed": 4101,
+    "treatment": "foes_entry_yield",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "fully_drained": true
+  },
+  {
+    "id": "003_foes_only_s4102",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\003_foes_only_s4102\\spec.json",
+    "seed": 4102,
+    "treatment": "foes_only",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 2,
+    "fully_drained": true
+  },
+  {
+    "id": "005_foes_entry_yield_s4102",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\005_foes_entry_yield_s4102\\spec.json",
+    "seed": 4102,
+    "treatment": "foes_entry_yield",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "fully_drained": true
+  }
+]

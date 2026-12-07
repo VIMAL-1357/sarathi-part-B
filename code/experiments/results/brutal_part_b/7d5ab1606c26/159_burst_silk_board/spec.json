@@ -1,0 +1,13 @@
+{
+  "id": "159_burst_silk_board",
+  "area": "silk_board",
+  "load": 1,
+  "seed": 4201,
+  "controller": "ppo",
+  "category": "burst",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "burst",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\silk_board_d1_s4201_c300_burst.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip"
+}

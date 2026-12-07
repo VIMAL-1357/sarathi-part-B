@@ -1,0 +1,45 @@
+{
+  "time_s": 515.0,
+  "overlap": true,
+  "minimum_axis_overlap_m": 0.045375679011158354,
+  "body_rectangles": [
+    [
+      [
+        1463.0137908199088,
+        1619.8236158491266
+      ],
+      [
+        1464.768380861832,
+        1619.4218525048748
+      ],
+      [
+        1465.7504690366693,
+        1623.7108503851312
+      ],
+      [
+        1463.9958789947461,
+        1624.112613729383
+      ]
+    ],
+    [
+      [
+        1463.2032944707012,
+        1621.1028043961812
+      ],
+      [
+        1461.4145677400224,
+        1621.3039428633026
+      ],
+      [
+        1460.9228959315035,
+        1616.9314997438662
+      ],
+      [
+        1462.7116226621822,
+        1616.7303612767448
+      ]
+    ]
+  ],
+  "source": "https://sumo.dlr.de/docs/Simulation/Output/FCDOutput.html",
+  "limitation": "Observed pose rectangles approximate vehicle bodies; not a proof of faulty road geometry or an exact reimplementation of SUMO collision shapes"
+}

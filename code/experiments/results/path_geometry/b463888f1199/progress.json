@@ -1,0 +1,58 @@
+[
+  {
+    "id": "000_single_turn_s4107_d1",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "completed": 208,
+    "fully_drained": true
+  },
+  {
+    "id": "002_control_s4108_d1",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 2,
+    "completed": 237,
+    "fully_drained": true
+  },
+  {
+    "id": "001_single_turn_s4108_d1",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "completed": 237,
+    "fully_drained": true
+  },
+  {
+    "id": "003_single_turn_s4108_d4",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 13,
+    "completed": 586,
+    "fully_drained": false
+  },
+  {
+    "id": "004_control_s4108_d4",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 17,
+    "completed": 553,
+    "fully_drained": false
+  },
+  {
+    "id": "006_single_turn_s4102_d1",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "005_single_turn_s4108_d8",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 21,
+    "completed": 554,
+    "fully_drained": false
+  }
+]

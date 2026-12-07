@@ -1,0 +1,74 @@
+[
+  {
+    "id": "000_doddanekundi_s4102_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\ef1cb820ecb8\\000_doddanekundi_s4102_d1\\spec.json",
+    "seed": 4102,
+    "load": 1,
+    "treatment": "doddanekundi",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "002_yamlur_s4102_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\ef1cb820ecb8\\002_yamlur_s4102_d1\\spec.json",
+    "seed": 4102,
+    "load": 1,
+    "treatment": "yamlur",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 0,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "004_combined_s4102_d1",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\ef1cb820ecb8\\004_combined_s4102_d1\\spec.json",
+    "seed": 4102,
+    "load": 1,
+    "treatment": "combined",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 1,
+    "completed": 236,
+    "fully_drained": true
+  },
+  {
+    "id": "001_doddanekundi_s4105_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\ef1cb820ecb8\\001_doddanekundi_s4105_d4\\spec.json",
+    "seed": 4105,
+    "load": 4,
+    "treatment": "doddanekundi",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 11,
+    "completed": 569,
+    "fully_drained": false
+  },
+  {
+    "id": "003_yamlur_s4105_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\ef1cb820ecb8\\003_yamlur_s4105_d4\\spec.json",
+    "seed": 4105,
+    "load": 4,
+    "treatment": "yamlur",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 12,
+    "completed": 574,
+    "fully_drained": false
+  },
+  {
+    "id": "005_combined_s4105_d4",
+    "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\ef1cb820ecb8\\005_combined_s4105_d4\\spec.json",
+    "seed": 4105,
+    "load": 4,
+    "treatment": "combined",
+    "return_code": 0,
+    "software_passed": true,
+    "collisions": 14,
+    "completed": 495,
+    "fully_drained": false
+  }
+]

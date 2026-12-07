@@ -1,0 +1,37 @@
+{
+  "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+  "changes": [
+    {
+      "type": "bike",
+      "before": "0.5",
+      "after": "1.0"
+    },
+    {
+      "type": "auto",
+      "before": "0.5",
+      "after": "1.0"
+    },
+    {
+      "type": "car",
+      "before": "0.5",
+      "after": "1.0"
+    },
+    {
+      "type": "lcv",
+      "before": "0.5",
+      "after": "1.0"
+    },
+    {
+      "type": "bus",
+      "before": "0.5",
+      "after": "1.0"
+    },
+    {
+      "type": "truck",
+      "before": "0.5",
+      "after": "1.0"
+    }
+  ],
+  "source": "https://sumo.dlr.de/docs/Simulation/Safety.html",
+  "scope": "Separate one-factor behavioral diagnostic; does not revise original held-out results"
+}

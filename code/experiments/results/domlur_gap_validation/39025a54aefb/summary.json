@@ -1,0 +1,30 @@
+{
+  "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+  "limitation": "Post-evaluation single-seed driving-model sensitivity on original geometry; not a calibrated correction or new unseen-area evidence",
+  "model_sha256": "88984c00bd3fe57f75477ad095af094b41363d9f7f0112322f09c849a916b5c7",
+  "eval_seed": 9006,
+  "scope": "Independent simulator seed on fixed routes; no geometry changes and no new unseen-area claim",
+  "candidate_safety_passed": false,
+  "gap_0_5_s": {
+    "seconds": 1300.0,
+    "completed": 885,
+    "completed_delay_s": 52.031652731673816,
+    "running": 52,
+    "insertion_backlog": 0,
+    "collision_events": 3,
+    "teleports": 1,
+    "emergency_stops": 2,
+    "fully_drained": false
+  },
+  "gap_1_s": {
+    "seconds": 1300.0,
+    "completed": 885,
+    "completed_delay_s": 51.708637891249964,
+    "running": 52,
+    "insertion_backlog": 0,
+    "collision_events": 6,
+    "teleports": 1,
+    "emergency_stops": 0,
+    "fully_drained": false
+  }
+}

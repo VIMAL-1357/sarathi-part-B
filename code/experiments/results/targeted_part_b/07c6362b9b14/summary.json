@@ -1,0 +1,3239 @@
+{
+  "expected": 52,
+  "attempted": 52,
+  "returned": 52,
+  "failures": [],
+  "integrity_failures": [],
+  "profiles": [
+    {
+      "components": {
+        "SUMO_native_step": {
+          "calls": 900,
+          "wall_s": 4.147999600128969,
+          "cpu_s": 4.328125
+        },
+        "shell_step": {
+          "calls": 8100,
+          "wall_s": 4.569746399240103,
+          "cpu_s": 4.046875
+        },
+        "release_message_step": {
+          "calls": 900,
+          "wall_s": 0.5613118995097466,
+          "cpu_s": 0.40625
+        },
+        "corridor_observation": {
+          "calls": 1069,
+          "wall_s": 0.5410828994063195,
+          "cpu_s": 0.5625
+        },
+        "local_pressure": {
+          "calls": 10084,
+          "wall_s": 1.1787409003009088,
+          "cpu_s": 1.015625
+        },
+        "local_observation": {
+          "calls": 1513,
+          "wall_s": 0.9600996999070048,
+          "cpu_s": 0.75
+        },
+        "PPO_predict": {
+          "calls": 1512,
+          "wall_s": 1.150676099670818,
+          "cpu_s": 1.09375
+        }
+      },
+      "top_exclusive": [
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 4.1307869,
+          "cumulative_s": 4.1307869
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 8100,
+          "exclusive_s": 1.3462640000000001,
+          "cumulative_s": 4.5189778
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoadID>",
+          "calls": 1868757,
+          "exclusive_s": 1.2119067000000001,
+          "cumulative_s": 1.2119067000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 1542697,
+          "exclusive_s": 0.7594806000000001,
+          "cumulative_s": 1.66459
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _io.open_code>",
+          "calls": 816,
+          "exclusive_s": 0.6528471,
+          "cumulative_s": 0.6528471
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 104,
+          "function": "<genexpr>",
+          "calls": 3057966,
+          "exclusive_s": 0.5852474000000001,
+          "cumulative_s": 0.886602
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5142,
+          "function": "getRoadID",
+          "calls": 1868757,
+          "exclusive_s": 0.4196325,
+          "cumulative_s": 1.6315392000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'startswith' of 'str' objects>",
+          "calls": 1726756,
+          "exclusive_s": 0.3456805,
+          "cumulative_s": 0.3456805
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt.stat>",
+          "calls": 3105,
+          "exclusive_s": 0.318297,
+          "cumulative_s": 0.3183325
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'read' of '_io.BufferedReader' objects>",
+          "calls": 886,
+          "exclusive_s": 0.2584885,
+          "cumulative_s": 0.2585368
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 205,
+          "function": "_pressure",
+          "calls": 10084,
+          "exclusive_s": 0.24010890000000001,
+          "cumulative_s": 1.1455949
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 16,
+          "function": "lane_queue_pcu",
+          "calls": 159522,
+          "exclusive_s": 0.22196860000000002,
+          "cumulative_s": 0.9807867
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getSpeed>",
+          "calls": 358716,
+          "exclusive_s": 0.2005249,
+          "cumulative_s": 0.2005249
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.lane_getLastStepVehicleIDs>",
+          "calls": 195150,
+          "exclusive_s": 0.19356710000000002,
+          "cumulative_s": 0.19356710000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 9,
+          "function": "vehicle_pcu",
+          "calls": 197238,
+          "exclusive_s": 0.175321,
+          "cumulative_s": 0.4043408
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getIDList>",
+          "calls": 9900,
+          "exclusive_s": 0.16748870000000002,
+          "cumulative_s": 0.16748870000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method marshal.loads>",
+          "calls": 816,
+          "exclusive_s": 0.1419077,
+          "cumulative_s": 0.1419077
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.trafficlight_getControlledLinks>",
+          "calls": 15144,
+          "exclusive_s": 0.13941220000000001,
+          "cumulative_s": 0.13941220000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt._getfinalpathname>",
+          "calls": 2061,
+          "exclusive_s": 0.1317699,
+          "cumulative_s": 0.1317699
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 100,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.1217275,
+          "cumulative_s": 0.34484220000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getTypeID>",
+          "calls": 197238,
+          "exclusive_s": 0.1206634,
+          "cumulative_s": 0.1206634
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.exec>",
+          "calls": 2452,
+          "exclusive_s": 0.12055740000000001,
+          "cumulative_s": 0.0087493
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 29,
+          "function": "wrapped",
+          "calls": 24078,
+          "exclusive_s": 0.11444860000000001,
+          "cumulative_s": 12.540245700000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoute>",
+          "calls": 53724,
+          "exclusive_s": 0.10198270000000001,
+          "cumulative_s": 0.10198270000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method torch._C._nn.linear>",
+          "calls": 4536,
+          "exclusive_s": 0.1012792,
+          "cumulative_s": 0.1012792
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'logsumexp' of 'torch._C.TensorBase' objects>",
+          "calls": 1512,
+          "exclusive_s": 0.1012093,
+          "cumulative_s": 0.1012093
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 130,
+          "function": "for_signal",
+          "calls": 8100,
+          "exclusive_s": 0.09313260000000001,
+          "cumulative_s": 0.238105
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "calls": 81276,
+          "exclusive_s": 0.08787070000000001,
+          "cumulative_s": 1.2365087000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5110,
+          "function": "getSpeed",
+          "calls": 358716,
+          "exclusive_s": 0.0857389,
+          "cumulative_s": 0.2862638
+        },
+        {
+          "file": "<frozen importlib._bootstrap_external>",
+          "line": 96,
+          "function": "_path_join",
+          "calls": 5307,
+          "exclusive_s": 0.0854556,
+          "cumulative_s": 0.1017273
+        }
+      ],
+      "top_cumulative": [
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 882,
+          "function": "wrap",
+          "calls": 46,
+          "exclusive_s": 0.0004912,
+          "cumulative_s": 34.0533652
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\single_dim_strategy.py",
+          "line": 627,
+          "function": "_resolve_foreach_elementwise_overload",
+          "calls": 225,
+          "exclusive_s": 0.006763300000000001,
+          "cumulative_s": 30.8388637
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 29,
+          "function": "wrapped",
+          "calls": 24078,
+          "exclusive_s": 0.11444860000000001,
+          "cumulative_s": 12.540245700000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py",
+          "line": 62,
+          "function": "step",
+          "calls": 1512,
+          "exclusive_s": 0.008587800000000001,
+          "cumulative_s": 12.2344608
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 151,
+          "function": "step",
+          "calls": 168,
+          "exclusive_s": 0.028458400000000002,
+          "cumulative_s": 11.233793200000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py",
+          "line": 67,
+          "function": "monitored",
+          "calls": 900,
+          "exclusive_s": 0.08331920000000001,
+          "cumulative_s": 10.5377215
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 272,
+          "function": "define",
+          "calls": 45,
+          "exclusive_s": 0.0030208,
+          "cumulative_s": 9.862083
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 52,
+          "function": "observe",
+          "calls": 900,
+          "exclusive_s": 0.004074,
+          "cumulative_s": 9.614073000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 136,
+          "function": "_sim_step",
+          "calls": 900,
+          "exclusive_s": 0.0316407,
+          "cumulative_s": 9.591212500000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\autogen.py",
+          "line": 337,
+          "function": "_find_foreach_variants",
+          "calls": 902,
+          "exclusive_s": 0.0026236000000000002,
+          "cumulative_s": 9.491694500000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 441,
+          "function": "impl",
+          "calls": 162,
+          "exclusive_s": 0.0042388,
+          "cumulative_s": 7.409381600000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 8100,
+          "exclusive_s": 1.3462640000000001,
+          "cumulative_s": 4.5189778
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\__init__.py",
+          "line": 231,
+          "function": "simulationStep",
+          "calls": 900,
+          "exclusive_s": 0.004299,
+          "cumulative_s": 4.141941800000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 3725,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.0014458000000000001,
+          "cumulative_s": 4.1322327
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 4.1307869,
+          "cumulative_s": 4.1307869
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_flat_param.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 4.46e-05,
+          "cumulative_s": 2.1800011
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_fsdp_extensions.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 6.21e-05,
+          "cumulative_s": 2.1757299000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_shard_utils.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 5.6800000000000005e-05,
+          "cumulative_s": 2.1548862
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 1542697,
+          "exclusive_s": 0.7594806000000001,
+          "cumulative_s": 1.66459
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5142,
+          "function": "getRoadID",
+          "calls": 1868757,
+          "exclusive_s": 0.4196325,
+          "cumulative_s": 1.6315392000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\_dynamo\\exc.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 8.060000000000001e-05,
+          "cumulative_s": 1.3926806
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\_dynamo\\utils.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.0008531000000000001,
+          "cumulative_s": 1.3877563000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\fx\\experimental\\symbolic_shapes.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.00034280000000000004,
+          "cumulative_s": 1.3096400000000001
+        },
+        {
+          "file": "<frozen importlib._bootstrap_external>",
+          "line": 1062,
+          "function": "get_code",
+          "calls": 816,
+          "exclusive_s": 0.0122398,
+          "cumulative_s": 1.2738999
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\sympy\\__init__.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.0002123,
+          "cumulative_s": 1.2511791
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "calls": 81276,
+          "exclusive_s": 0.08787070000000001,
+          "cumulative_s": 1.2365087000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoadID>",
+          "calls": 1868757,
+          "exclusive_s": 1.2119067000000001,
+          "cumulative_s": 1.2119067000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 205,
+          "function": "_pressure",
+          "calls": 10084,
+          "exclusive_s": 0.24010890000000001,
+          "cumulative_s": 1.1455949
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\stable_baselines3\\common\\base_class.py",
+          "line": 537,
+          "function": "predict",
+          "calls": 1512,
+          "exclusive_s": 0.0059395,
+          "cumulative_s": 1.1434845
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\stable_baselines3\\common\\policies.py",
+          "line": 331,
+          "function": "predict",
+          "calls": 1512,
+          "exclusive_s": 0.026464,
+          "cumulative_s": 1.137545
+        }
+      ],
+      "wall_s": 16.75485719999415,
+      "note": "Instrumented diagnostic; component timings overlap and must not be added; cProfile adds overhead",
+      "id": "012_profile_trinity",
+      "area": "trinity",
+      "load": 1,
+      "outcomes_match_original": true,
+      "cpu_s": 14.84375
+    },
+    {
+      "components": {
+        "SUMO_native_step": {
+          "calls": 900,
+          "wall_s": 53.46307579992572,
+          "cpu_s": 52.390625
+        },
+        "shell_step": {
+          "calls": 8100,
+          "wall_s": 42.46886989905033,
+          "cpu_s": 41.21875
+        },
+        "release_message_step": {
+          "calls": 900,
+          "wall_s": 4.445774699706817,
+          "cpu_s": 4.359375
+        },
+        "corridor_observation": {
+          "calls": 1069,
+          "wall_s": 3.140634300070815,
+          "cpu_s": 3.046875
+        },
+        "local_pressure": {
+          "calls": 10084,
+          "wall_s": 6.499546599108726,
+          "cpu_s": 6.1875
+        },
+        "local_observation": {
+          "calls": 1513,
+          "wall_s": 4.109296300215647,
+          "cpu_s": 4.140625
+        },
+        "PPO_predict": {
+          "calls": 1512,
+          "wall_s": 1.3149761999084149,
+          "cpu_s": 1.359375
+        }
+      },
+      "top_exclusive": [
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 53.4372583,
+          "cumulative_s": 53.4372583
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoadID>",
+          "calls": 13822435,
+          "exclusive_s": 12.9751618,
+          "cumulative_s": 12.9751618
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 8100,
+          "exclusive_s": 11.905315300000002,
+          "cumulative_s": 42.0860799
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 11333454,
+          "exclusive_s": 6.532818000000001,
+          "cumulative_s": 14.2478341
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 104,
+          "function": "<genexpr>",
+          "calls": 22618530,
+          "exclusive_s": 4.985971500000001,
+          "cumulative_s": 7.6707559000000005
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5142,
+          "function": "getRoadID",
+          "calls": 13822435,
+          "exclusive_s": 3.6459985,
+          "cumulative_s": 16.6211603
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'startswith' of 'str' objects>",
+          "calls": 11610105,
+          "exclusive_s": 2.7839796000000003,
+          "cumulative_s": 2.7839796000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getSpeed>",
+          "calls": 3333111,
+          "exclusive_s": 2.3729548,
+          "cumulative_s": 2.3729548
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getIDList>",
+          "calls": 9900,
+          "exclusive_s": 2.0720462,
+          "cumulative_s": 2.0720462
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 9,
+          "function": "vehicle_pcu",
+          "calls": 2171333,
+          "exclusive_s": 1.6091650000000002,
+          "cumulative_s": 3.9137378000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 205,
+          "function": "_pressure",
+          "calls": 10084,
+          "exclusive_s": 1.3600803000000001,
+          "cumulative_s": 6.454330000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 16,
+          "function": "lane_queue_pcu",
+          "calls": 159522,
+          "exclusive_s": 1.3281461,
+          "cumulative_s": 7.1712984
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getTypeID>",
+          "calls": 2171333,
+          "exclusive_s": 1.2715499000000001,
+          "cumulative_s": 1.2715499000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoute>",
+          "calls": 593366,
+          "exclusive_s": 1.135847,
+          "cumulative_s": 1.135847
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _io.open_code>",
+          "calls": 816,
+          "exclusive_s": 0.9759345,
+          "cumulative_s": 0.9759345
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5110,
+          "function": "getSpeed",
+          "calls": 3333111,
+          "exclusive_s": 0.8475352,
+          "cumulative_s": 3.2204900000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 100,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.7732447,
+          "cumulative_s": 2.5351116
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt.stat>",
+          "calls": 3105,
+          "exclusive_s": 0.6941823,
+          "cumulative_s": 0.6942144
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.lane_getLastStepVehicleIDs>",
+          "calls": 195150,
+          "exclusive_s": 0.6067992,
+          "cumulative_s": 0.6067992
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt._getfinalpathname>",
+          "calls": 2061,
+          "exclusive_s": 0.5538789000000001,
+          "cumulative_s": 0.5538789000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5166,
+          "function": "getTypeID",
+          "calls": 2171333,
+          "exclusive_s": 0.5270467,
+          "cumulative_s": 1.7985966000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 28,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.5234647,
+          "cumulative_s": 4.4401866000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'split' of 'str' objects>",
+          "calls": 2188995,
+          "exclusive_s": 0.5175294,
+          "cumulative_s": 0.5175294
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 130,
+          "function": "for_signal",
+          "calls": 8100,
+          "exclusive_s": 0.48221780000000003,
+          "cumulative_s": 1.2624777
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 29,
+          "function": "wrapped",
+          "calls": 24078,
+          "exclusive_s": 0.4713165,
+          "cumulative_s": 112.27593300000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRouteIndex>",
+          "calls": 593366,
+          "exclusive_s": 0.3889477,
+          "cumulative_s": 0.3889477
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.exec>",
+          "calls": 2452,
+          "exclusive_s": 0.32831520000000003,
+          "cumulative_s": 0.0043908
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'get' of 'dict' objects>",
+          "calls": 613678,
+          "exclusive_s": 0.20602120000000002,
+          "cumulative_s": 0.20711130000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt._path_exists>",
+          "calls": 1054,
+          "exclusive_s": 0.20295990000000003,
+          "cumulative_s": 0.20295990000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method marshal.loads>",
+          "calls": 816,
+          "exclusive_s": 0.1964766,
+          "cumulative_s": 0.1964766
+        }
+      ],
+      "top_cumulative": [
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py",
+          "line": 62,
+          "function": "step",
+          "calls": 1512,
+          "exclusive_s": 0.009509400000000001,
+          "cumulative_s": 113.56423980000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 29,
+          "function": "wrapped",
+          "calls": 24078,
+          "exclusive_s": 0.4713165,
+          "cumulative_s": 112.27593300000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 151,
+          "function": "step",
+          "calls": 168,
+          "exclusive_s": 0.040692000000000006,
+          "cumulative_s": 109.4103058
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py",
+          "line": 67,
+          "function": "monitored",
+          "calls": 900,
+          "exclusive_s": 0.105064,
+          "cumulative_s": 106.97795070000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 52,
+          "function": "observe",
+          "calls": 900,
+          "exclusive_s": 0.0050632,
+          "cumulative_s": 101.8014354
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 136,
+          "function": "_sim_step",
+          "calls": 900,
+          "exclusive_s": 0.0545399,
+          "cumulative_s": 101.7786947
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\single_dim_strategy.py",
+          "line": 627,
+          "function": "_resolve_foreach_elementwise_overload",
+          "calls": 225,
+          "exclusive_s": 0.0198381,
+          "cumulative_s": 91.84688840000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 882,
+          "function": "wrap",
+          "calls": 46,
+          "exclusive_s": 0.0011059000000000002,
+          "cumulative_s": 62.716992000000005
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\__init__.py",
+          "line": 231,
+          "function": "simulationStep",
+          "calls": 900,
+          "exclusive_s": 0.00606,
+          "cumulative_s": 53.4534735
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 3725,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.0026017,
+          "cumulative_s": 53.43986
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 53.4372583,
+          "cumulative_s": 53.4372583
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 8100,
+          "exclusive_s": 11.905315300000002,
+          "cumulative_s": 42.0860799
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\autogen.py",
+          "line": 337,
+          "function": "_find_foreach_variants",
+          "calls": 902,
+          "exclusive_s": 0.007667800000000001,
+          "cumulative_s": 28.420387400000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 441,
+          "function": "impl",
+          "calls": 162,
+          "exclusive_s": 0.0115811,
+          "cumulative_s": 27.8850973
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 272,
+          "function": "define",
+          "calls": 45,
+          "exclusive_s": 0.007850300000000001,
+          "cumulative_s": 23.302376300000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5142,
+          "function": "getRoadID",
+          "calls": 13822435,
+          "exclusive_s": 3.6459985,
+          "cumulative_s": 16.6211603
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 11333454,
+          "exclusive_s": 6.532818000000001,
+          "cumulative_s": 14.2478341
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoadID>",
+          "calls": 13822435,
+          "exclusive_s": 12.9751618,
+          "cumulative_s": 12.9751618
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 104,
+          "function": "<genexpr>",
+          "calls": 22618530,
+          "exclusive_s": 4.985971500000001,
+          "cumulative_s": 7.6707559000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "calls": 108981,
+          "exclusive_s": 0.14552700000000002,
+          "cumulative_s": 7.559923700000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 16,
+          "function": "lane_queue_pcu",
+          "calls": 159522,
+          "exclusive_s": 1.3281461,
+          "cumulative_s": 7.1712984
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 205,
+          "function": "_pressure",
+          "calls": 10084,
+          "exclusive_s": 1.3600803000000001,
+          "cumulative_s": 6.454330000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 28,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.5234647,
+          "cumulative_s": 4.4401866000000005
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py",
+          "line": 35,
+          "function": "_obs",
+          "calls": 1513,
+          "exclusive_s": 0.043713600000000005,
+          "cumulative_s": 4.1006276
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_flat_param.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 8.130000000000001e-05,
+          "cumulative_s": 3.9477998000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_fsdp_extensions.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 5.7100000000000006e-05,
+          "cumulative_s": 3.9428592000000005
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_shard_utils.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 6.390000000000001e-05,
+          "cumulative_s": 3.9295342000000004
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 9,
+          "function": "vehicle_pcu",
+          "calls": 2171333,
+          "exclusive_s": 1.6091650000000002,
+          "cumulative_s": 3.9137378000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 269,
+          "function": "_pressure",
+          "calls": 5042,
+          "exclusive_s": 0.10478050000000001,
+          "cumulative_s": 3.4977852
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5110,
+          "function": "getSpeed",
+          "calls": 3333111,
+          "exclusive_s": 0.8475352,
+          "cumulative_s": 3.2204900000000003
+        }
+      ],
+      "wall_s": 122.97723250000854,
+      "note": "Instrumented diagnostic; component timings overlap and must not be added; cProfile adds overhead",
+      "id": "013_profile_trinity",
+      "area": "trinity",
+      "load": 8,
+      "outcomes_match_original": true,
+      "cpu_s": 119.28125
+    },
+    {
+      "components": {
+        "SUMO_native_step": {
+          "calls": 900,
+          "wall_s": 1.5681450999400113,
+          "cpu_s": 1.65625
+        },
+        "shell_step": {
+          "calls": 1800,
+          "wall_s": 0.4297939012758434,
+          "cpu_s": 0.3125
+        },
+        "release_message_step": {
+          "calls": 900,
+          "wall_s": 0.18107720045372844,
+          "cpu_s": 0.203125
+        },
+        "corridor_observation": {
+          "calls": 1069,
+          "wall_s": 0.08679360017413273,
+          "cpu_s": 0.125
+        },
+        "local_pressure": {
+          "calls": 2692,
+          "wall_s": 0.14022429988835938,
+          "cpu_s": 0.0625
+        },
+        "local_observation": {
+          "calls": 337,
+          "wall_s": 0.12180260050809011,
+          "cpu_s": 0.109375
+        },
+        "PPO_predict": {
+          "calls": 336,
+          "wall_s": 0.18832019995898008,
+          "cpu_s": 0.140625
+        }
+      },
+      "top_exclusive": [
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 1.5602032000000001,
+          "cumulative_s": 1.5602032000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _io.open_code>",
+          "calls": 816,
+          "exclusive_s": 0.4525115,
+          "cumulative_s": 0.4525115
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt.stat>",
+          "calls": 3105,
+          "exclusive_s": 0.2501193,
+          "cumulative_s": 0.2501544
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoadID>",
+          "calls": 410276,
+          "exclusive_s": 0.1474618,
+          "cumulative_s": 0.1474618
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt._getfinalpathname>",
+          "calls": 2061,
+          "exclusive_s": 0.1284758,
+          "cumulative_s": 0.1284758
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 1800,
+          "exclusive_s": 0.1261285,
+          "cumulative_s": 0.4231825
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method marshal.loads>",
+          "calls": 816,
+          "exclusive_s": 0.11821730000000001,
+          "cumulative_s": 0.11821730000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.exec>",
+          "calls": 2452,
+          "exclusive_s": 0.1094702,
+          "cumulative_s": 0.0051706
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 213617,
+          "exclusive_s": 0.07702,
+          "cumulative_s": 0.17941120000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\autogen.py",
+          "line": 384,
+          "function": "_make_out_variant_strategy_fn",
+          "calls": 209,
+          "exclusive_s": 0.0727919,
+          "cumulative_s": 0.0736286
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5142,
+          "function": "getRoadID",
+          "calls": 410276,
+          "exclusive_s": 0.0633804,
+          "cumulative_s": 0.2108422
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\sympy\\multipledispatch\\conflict.py",
+          "line": 12,
+          "function": "consistent",
+          "calls": 6032,
+          "exclusive_s": 0.058750100000000006,
+          "cumulative_s": 0.0651549
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 104,
+          "function": "<genexpr>",
+          "calls": 410276,
+          "exclusive_s": 0.058074100000000003,
+          "cumulative_s": 0.0859483
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt._path_exists>",
+          "calls": 1054,
+          "exclusive_s": 0.0496879,
+          "cumulative_s": 0.0496879
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'startswith' of 'str' objects>",
+          "calls": 288516,
+          "exclusive_s": 0.042764800000000006,
+          "cumulative_s": 0.042764800000000006
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'read' of '_io.BufferedReader' objects>",
+          "calls": 886,
+          "exclusive_s": 0.038130700000000003,
+          "cumulative_s": 0.038179500000000005
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 100,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.0351375,
+          "cumulative_s": 0.1001481
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _io.open>",
+          "calls": 44,
+          "exclusive_s": 0.034144100000000004,
+          "cumulative_s": 0.0349524
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 205,
+          "function": "_pressure",
+          "calls": 2692,
+          "exclusive_s": 0.0330039,
+          "cumulative_s": 0.13471940000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getIDList>",
+          "calls": 3600,
+          "exclusive_s": 0.031614500000000004,
+          "cumulative_s": 0.031614500000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_start>",
+          "calls": 1,
+          "exclusive_s": 0.0314628,
+          "cumulative_s": 0.0314628
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.__build_class__>",
+          "calls": 2436,
+          "exclusive_s": 0.030749900000000004,
+          "cumulative_s": 0.1596895
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.lane_getLastStepVehicleIDs>",
+          "calls": 51887,
+          "exclusive_s": 0.0287313,
+          "cumulative_s": 0.0287313
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 16,
+          "function": "lane_queue_pcu",
+          "calls": 42467,
+          "exclusive_s": 0.0281822,
+          "cumulative_s": 0.09940410000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py",
+          "line": 67,
+          "function": "monitored",
+          "calls": 900,
+          "exclusive_s": 0.027490100000000003,
+          "cumulative_s": 2.4228697
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.trafficlight_getControlledLinks>",
+          "calls": 4042,
+          "exclusive_s": 0.0268122,
+          "cumulative_s": 0.0268122
+        },
+        {
+          "file": "<frozen importlib._bootstrap_external>",
+          "line": 96,
+          "function": "_path_join",
+          "calls": 5307,
+          "exclusive_s": 0.026712100000000003,
+          "cumulative_s": 0.040315500000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.getattr>",
+          "calls": 93764,
+          "exclusive_s": 0.026111600000000002,
+          "cumulative_s": 0.048755700000000006
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 187232,
+          "exclusive_s": 0.025950400000000002,
+          "cumulative_s": 0.0367993
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 28,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.0257199,
+          "cumulative_s": 0.1791705
+        }
+      ],
+      "top_cumulative": [
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\single_dim_strategy.py",
+          "line": 627,
+          "function": "_resolve_foreach_elementwise_overload",
+          "calls": 225,
+          "exclusive_s": 0.006863,
+          "cumulative_s": 27.783125400000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 882,
+          "function": "wrap",
+          "calls": 46,
+          "exclusive_s": 0.00039180000000000004,
+          "cumulative_s": 23.738126700000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\autogen.py",
+          "line": 337,
+          "function": "_find_foreach_variants",
+          "calls": 902,
+          "exclusive_s": 0.0025766,
+          "cumulative_s": 8.579346300000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 272,
+          "function": "define",
+          "calls": 45,
+          "exclusive_s": 0.0025251,
+          "cumulative_s": 7.8070484
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 441,
+          "function": "impl",
+          "calls": 162,
+          "exclusive_s": 0.0035061000000000003,
+          "cumulative_s": 7.0375724
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 29,
+          "function": "wrapped",
+          "calls": 8034,
+          "exclusive_s": 0.0227714,
+          "cumulative_s": 2.6552189000000004
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py",
+          "line": 62,
+          "function": "step",
+          "calls": 336,
+          "exclusive_s": 0.0017787,
+          "cumulative_s": 2.6139336
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 151,
+          "function": "step",
+          "calls": 168,
+          "exclusive_s": 0.0091108,
+          "cumulative_s": 2.4850836000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py",
+          "line": 67,
+          "function": "monitored",
+          "calls": 900,
+          "exclusive_s": 0.027490100000000003,
+          "cumulative_s": 2.4228697
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 52,
+          "function": "observe",
+          "calls": 900,
+          "exclusive_s": 0.0026013,
+          "cumulative_s": 2.2431433000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 136,
+          "function": "_sim_step",
+          "calls": 900,
+          "exclusive_s": 0.009117100000000001,
+          "cumulative_s": 2.2256143
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_flat_param.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 4.8200000000000006e-05,
+          "cumulative_s": 1.6517658000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_fsdp_extensions.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 4.64e-05,
+          "cumulative_s": 1.6489338
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_shard_utils.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 5.92e-05,
+          "cumulative_s": 1.6361817
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\__init__.py",
+          "line": 231,
+          "function": "simulationStep",
+          "calls": 900,
+          "exclusive_s": 0.0018593000000000001,
+          "cumulative_s": 1.5651988000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 3725,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.0007986,
+          "cumulative_s": 1.5610018
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 1.5602032000000001,
+          "cumulative_s": 1.5602032000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\_dynamo\\exc.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 6.7e-05,
+          "cumulative_s": 0.8831729
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\_dynamo\\utils.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.00044810000000000005,
+          "cumulative_s": 0.8799367
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\fx\\experimental\\symbolic_shapes.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.0003173,
+          "cumulative_s": 0.8294103
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\sympy\\__init__.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.00019600000000000002,
+          "cumulative_s": 0.7847439
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\__init__.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 3.88e-05,
+          "cumulative_s": 0.7436405
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\__init__.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 1.34e-05,
+          "cumulative_s": 0.7423866
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\autogen.py",
+          "line": 509,
+          "function": "auto_register_op_variants",
+          "calls": 1,
+          "exclusive_s": 0.000478,
+          "cumulative_s": 0.7423732000000001
+        },
+        {
+          "file": "<frozen importlib._bootstrap_external>",
+          "line": 1062,
+          "function": "get_code",
+          "calls": 816,
+          "exclusive_s": 0.0079053,
+          "cumulative_s": 0.7156736
+        },
+        {
+          "file": "<frozen importlib._bootstrap_external>",
+          "line": 1183,
+          "function": "get_data",
+          "calls": 816,
+          "exclusive_s": 0.0035746000000000003,
+          "cumulative_s": 0.5024307
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _io.open_code>",
+          "calls": 816,
+          "exclusive_s": 0.4525115,
+          "cumulative_s": 0.4525115
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 1800,
+          "exclusive_s": 0.1261285,
+          "cumulative_s": 0.4231825
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\sympy\\polys\\__init__.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 8.43e-05,
+          "cumulative_s": 0.36761760000000004
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\_conv_ops.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 6.170000000000001e-05,
+          "cumulative_s": 0.335957
+        }
+      ],
+      "wall_s": 5.181059599999571,
+      "note": "Instrumented diagnostic; component timings overlap and must not be added; cProfile adds overhead",
+      "id": "014_profile_domlur",
+      "area": "domlur",
+      "load": 1,
+      "outcomes_match_original": true,
+      "cpu_s": 4.84375
+    },
+    {
+      "components": {
+        "SUMO_native_step": {
+          "calls": 900,
+          "wall_s": 46.472291500569554,
+          "cpu_s": 45.765625
+        },
+        "shell_step": {
+          "calls": 1800,
+          "wall_s": 6.1746997000300325,
+          "cpu_s": 5.796875
+        },
+        "release_message_step": {
+          "calls": 900,
+          "wall_s": 2.4746716002118774,
+          "cpu_s": 2.375
+        },
+        "corridor_observation": {
+          "calls": 1069,
+          "wall_s": 0.44837299970095046,
+          "cpu_s": 0.265625
+        },
+        "local_pressure": {
+          "calls": 2692,
+          "wall_s": 0.6292613001714926,
+          "cpu_s": 0.625
+        },
+        "local_observation": {
+          "calls": 337,
+          "wall_s": 0.4364946997084189,
+          "cpu_s": 0.421875
+        },
+        "PPO_predict": {
+          "calls": 336,
+          "wall_s": 0.20149169999058358,
+          "cpu_s": 0.25
+        }
+      },
+      "top_exclusive": [
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 46.4553698,
+          "cumulative_s": 46.4553698
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoadID>",
+          "calls": 5689496,
+          "exclusive_s": 2.6281751,
+          "cumulative_s": 2.6281751
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 1800,
+          "exclusive_s": 1.7005644000000002,
+          "cumulative_s": 6.1078296000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 2858628,
+          "exclusive_s": 0.9810343,
+          "cumulative_s": 2.1493656000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5142,
+          "function": "getRoadID",
+          "calls": 5689496,
+          "exclusive_s": 0.8871516,
+          "cumulative_s": 3.5153267
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 104,
+          "function": "<genexpr>",
+          "calls": 5689496,
+          "exclusive_s": 0.7785488,
+          "cumulative_s": 1.1523793
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getIDList>",
+          "calls": 3600,
+          "exclusive_s": 0.48382470000000005,
+          "cumulative_s": 0.48382470000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _io.open_code>",
+          "calls": 816,
+          "exclusive_s": 0.42937420000000004,
+          "cumulative_s": 0.42937420000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'startswith' of 'str' objects>",
+          "calls": 2946106,
+          "exclusive_s": 0.3922205,
+          "cumulative_s": 0.3922205
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 100,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.3638961,
+          "cumulative_s": 1.2792305000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 28,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.3267589,
+          "cumulative_s": 2.471279
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getSpeed>",
+          "calls": 788305,
+          "exclusive_s": 0.31763410000000003,
+          "cumulative_s": 0.31763410000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt.stat>",
+          "calls": 3105,
+          "exclusive_s": 0.2351987,
+          "cumulative_s": 0.23523840000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 16,
+          "function": "lane_queue_pcu",
+          "calls": 42467,
+          "exclusive_s": 0.1761007,
+          "cumulative_s": 0.8733134
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 9,
+          "function": "vehicle_pcu",
+          "calls": 291647,
+          "exclusive_s": 0.1488352,
+          "cumulative_s": 0.3571087
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 205,
+          "function": "_pressure",
+          "calls": 2692,
+          "exclusive_s": 0.14394,
+          "cumulative_s": 0.6227099
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5110,
+          "function": "getSpeed",
+          "calls": 788305,
+          "exclusive_s": 0.12920420000000002,
+          "cumulative_s": 0.4468383
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoute>",
+          "calls": 85991,
+          "exclusive_s": 0.1270601,
+          "cumulative_s": 0.1270601
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method nt._getfinalpathname>",
+          "calls": 2061,
+          "exclusive_s": 0.12329280000000001,
+          "cumulative_s": 0.12329280000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method marshal.loads>",
+          "calls": 816,
+          "exclusive_s": 0.1132023,
+          "cumulative_s": 0.1132023
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getTypeID>",
+          "calls": 291647,
+          "exclusive_s": 0.1121457,
+          "cumulative_s": 0.1121457
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.exec>",
+          "calls": 2452,
+          "exclusive_s": 0.1040567,
+          "cumulative_s": 0.004767100000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.lane_getLastStepVehicleIDs>",
+          "calls": 51887,
+          "exclusive_s": 0.0907628,
+          "cumulative_s": 0.0907628
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 29,
+          "function": "wrapped",
+          "calls": 8034,
+          "exclusive_s": 0.0902585,
+          "cumulative_s": 56.5411165
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\autogen.py",
+          "line": 384,
+          "function": "_make_out_variant_strategy_fn",
+          "calls": 209,
+          "exclusive_s": 0.060380800000000005,
+          "cumulative_s": 0.06120780000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 130,
+          "function": "for_signal",
+          "calls": 1800,
+          "exclusive_s": 0.0576477,
+          "cumulative_s": 0.19374360000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\sympy\\multipledispatch\\conflict.py",
+          "line": 12,
+          "function": "consistent",
+          "calls": 6032,
+          "exclusive_s": 0.0540288,
+          "cumulative_s": 0.0604996
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _io.open>",
+          "calls": 44,
+          "exclusive_s": 0.0531874,
+          "cumulative_s": 0.053942500000000004
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5166,
+          "function": "getTypeID",
+          "calls": 291647,
+          "exclusive_s": 0.0519596,
+          "cumulative_s": 0.1641053
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'split' of 'str' objects>",
+          "calls": 308970,
+          "exclusive_s": 0.047859900000000004,
+          "cumulative_s": 0.047859900000000004
+        }
+      ],
+      "top_cumulative": [
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py",
+          "line": 62,
+          "function": "step",
+          "calls": 336,
+          "exclusive_s": 0.0022249,
+          "cumulative_s": 56.762697100000004
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 29,
+          "function": "wrapped",
+          "calls": 8034,
+          "exclusive_s": 0.0902585,
+          "cumulative_s": 56.5411165
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 151,
+          "function": "step",
+          "calls": 168,
+          "exclusive_s": 0.010964400000000001,
+          "cumulative_s": 56.318384300000005
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py",
+          "line": 67,
+          "function": "monitored",
+          "calls": 900,
+          "exclusive_s": 0.044928600000000006,
+          "cumulative_s": 56.1930818
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\targeted_part_b_worker.py",
+          "line": 52,
+          "function": "observe",
+          "calls": 900,
+          "exclusive_s": 0.0032292,
+          "cumulative_s": 55.3691237
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py",
+          "line": 136,
+          "function": "_sim_step",
+          "calls": 900,
+          "exclusive_s": 0.0189022,
+          "cumulative_s": 55.3560865
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\__init__.py",
+          "line": 231,
+          "function": "simulationStep",
+          "calls": 900,
+          "exclusive_s": 0.0038351,
+          "cumulative_s": 46.4664093
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 3725,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.0017677,
+          "cumulative_s": 46.4571375
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.simulation_step>",
+          "calls": 900,
+          "exclusive_s": 46.4553698,
+          "cumulative_s": 46.4553698
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\single_dim_strategy.py",
+          "line": 627,
+          "function": "_resolve_foreach_elementwise_overload",
+          "calls": 225,
+          "exclusive_s": 0.0064438,
+          "cumulative_s": 27.729925400000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 882,
+          "function": "wrap",
+          "calls": 46,
+          "exclusive_s": 0.00040760000000000004,
+          "cumulative_s": 22.7461562
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\tensor\\_ops\\autogen.py",
+          "line": 337,
+          "function": "_find_foreach_variants",
+          "calls": 902,
+          "exclusive_s": 0.0024974000000000003,
+          "cumulative_s": 8.570909
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 272,
+          "function": "define",
+          "calls": 45,
+          "exclusive_s": 0.0024062000000000003,
+          "cumulative_s": 7.621397600000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\library.py",
+          "line": 441,
+          "function": "impl",
+          "calls": 162,
+          "exclusive_s": 0.0035115000000000003,
+          "cumulative_s": 6.971393300000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 95,
+          "function": "step",
+          "calls": 1800,
+          "exclusive_s": 1.7005644000000002,
+          "cumulative_s": 6.1078296000000005
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py",
+          "line": 5142,
+          "function": "getRoadID",
+          "calls": 5689496,
+          "exclusive_s": 0.8871516,
+          "cumulative_s": 3.5153267
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method libsumo._libsumo.vehicle_getRoadID>",
+          "calls": 5689496,
+          "exclusive_s": 2.6281751,
+          "cumulative_s": 2.6281751
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 28,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.3267589,
+          "cumulative_s": 2.471279
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 2858628,
+          "exclusive_s": 0.9810343,
+          "cumulative_s": 2.1493656000000003
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_flat_param.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 5.1800000000000005e-05,
+          "cumulative_s": 1.5829843000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_fsdp_extensions.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 4.83e-05,
+          "cumulative_s": 1.5798211000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\distributed\\fsdp\\_shard_utils.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 5.17e-05,
+          "cumulative_s": 1.5673754000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\messages.py",
+          "line": 100,
+          "function": "step",
+          "calls": 900,
+          "exclusive_s": 0.3638961,
+          "cumulative_s": 1.2792305000000002
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\controllers.py",
+          "line": 104,
+          "function": "<genexpr>",
+          "calls": 5689496,
+          "exclusive_s": 0.7785488,
+          "cumulative_s": 1.1523793
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "calls": 29495,
+          "exclusive_s": 0.028735100000000003,
+          "cumulative_s": 0.9710613
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\pcu.py",
+          "line": 16,
+          "function": "lane_queue_pcu",
+          "calls": 42467,
+          "exclusive_s": 0.1761007,
+          "cumulative_s": 0.8733134
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\_dynamo\\exc.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 7.350000000000001e-05,
+          "cumulative_s": 0.8280587
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\_dynamo\\utils.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.0005245,
+          "cumulative_s": 0.8243816
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\torch\\fx\\experimental\\symbolic_shapes.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.0002724,
+          "cumulative_s": 0.7775089000000001
+        },
+        {
+          "file": "E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\sympy\\__init__.py",
+          "line": 1,
+          "function": "<module>",
+          "calls": 1,
+          "exclusive_s": 0.0001651,
+          "cumulative_s": 0.7366855
+        }
+      ],
+      "wall_s": 59.609744400018826,
+      "note": "Instrumented diagnostic; component timings overlap and must not be added; cProfile adds overhead",
+      "id": "015_profile_domlur",
+      "area": "domlur",
+      "load": 8,
+      "outcomes_match_original": true,
+      "cpu_s": 57.734375
+    }
+  ],
+  "collision_traces": [
+    {
+      "id": "001_collision_trace_old_airport_road",
+      "area": "old_airport_road",
+      "events": [
+        {
+          "time_s": 316.0,
+          "lane": ":cluster_11155831177_11228965364_11228965365_11228965373_5_0",
+          "tls": "GS_cluster_11155831177_11228965364_11228965365_11228965373",
+          "junction": {
+            "id": "cluster_11155831177_11228965364_11228965365_11228965373",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGGGGgrr",
+            "stage": null,
+            "green": 0,
+            "elapsed": 0.0
+          },
+          "collider": "h8_30",
+          "victim": "h8_137",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.014125984718248219
+          }
+        },
+        {
+          "time_s": 329.0,
+          "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0",
+          "tls": "GS_cluster_12134224862_12134224863_3806514512_3806514513",
+          "junction": {
+            "id": "cluster_12134224862_12134224863_3806514512_3806514513",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGgrrGGG",
+            "stage": null,
+            "green": 0,
+            "elapsed": 3.0
+          },
+          "collider": "h8_176",
+          "victim": "h8_173",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.4143636070136836
+          }
+        }
+      ],
+      "outcomes_match_original": true,
+      "trace_collision_count_matches_worker": true
+    },
+    {
+      "id": "003_collision_trace_trinity",
+      "area": "trinity",
+      "events": [
+        {
+          "time_s": 210.0,
+          "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_6_2",
+          "tls": null,
+          "junction": {
+            "id": "cluster_10560858054_11707460716_1698055324_2694706126",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_137",
+          "victim": "h8_164",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.15376956622822036
+          }
+        },
+        {
+          "time_s": 223.0,
+          "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_9_0",
+          "tls": null,
+          "junction": {
+            "id": "cluster_10560858054_11707460716_1698055324_2694706126",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_104",
+          "victim": "h8_117",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.07761802236973381
+          }
+        },
+        {
+          "time_s": 223.0,
+          "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_9_0",
+          "tls": null,
+          "junction": {
+            "id": "cluster_10560858054_11707460716_1698055324_2694706126",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_164",
+          "victim": "h8_137",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.0747929917519059
+          }
+        },
+        {
+          "time_s": 304.0,
+          "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_2_0",
+          "tls": "GS_cluster_10075533183_11432437448_11432458994_11432458996",
+          "junction": {
+            "id": "cluster_10075533183_11432437448_11432458994_11432458996",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGggrrrGGGG",
+            "stage": null,
+            "green": 0,
+            "elapsed": 8.0
+          },
+          "collider": "h8_159",
+          "victim": "h8_172",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.10741778845590488
+          }
+        },
+        {
+          "time_s": 386.0,
+          "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_2_0",
+          "tls": "GS_cluster_10075533183_11432437448_11432458994_11432458996",
+          "junction": {
+            "id": "cluster_10075533183_11432437448_11432458994_11432458996",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGggrrrGGGG",
+            "stage": null,
+            "green": 0,
+            "elapsed": 5.0
+          },
+          "collider": "h8_222",
+          "victim": "h8_351",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": false,
+            "minimum_axis_overlap_m": 0.0
+          }
+        },
+        {
+          "time_s": 424.0,
+          "lane": ":cluster_12460840938_12460840939_0_0",
+          "tls": "GS_cluster_12460840938_12460840939",
+          "junction": {
+            "id": "cluster_12460840938_12460840939",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGGGGGrrr",
+            "stage": null,
+            "green": 2,
+            "elapsed": 13.0
+          },
+          "collider": "h8_218",
+          "victim": "h8_406",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 1.2179405670694337
+          }
+        }
+      ],
+      "outcomes_match_original": true,
+      "trace_collision_count_matches_worker": true
+    },
+    {
+      "id": "005_collision_trace_trinity",
+      "area": "trinity",
+      "events": [
+        {
+          "time_s": 59.0,
+          "lane": "124316968#2-AddedOffRampEdge_0",
+          "tls": null,
+          "junction": null,
+          "signal_at_collision": null,
+          "collider": "h8_47",
+          "victim": "h8_57",
+          "type": "side",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": false,
+            "minimum_axis_overlap_m": 0.0
+          }
+        },
+        {
+          "time_s": 102.0,
+          "lane": "124316968#2-AddedOffRampEdge_0",
+          "tls": null,
+          "junction": null,
+          "signal_at_collision": null,
+          "collider": "h8_110",
+          "victim": "h8_136",
+          "type": "side",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": false,
+            "minimum_axis_overlap_m": 0.0
+          }
+        },
+        {
+          "time_s": 120.0,
+          "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_8_1",
+          "tls": "GS_cluster_10075533183_11432437448_11432458994_11432458996",
+          "junction": {
+            "id": "cluster_10075533183_11432437448_11432458994_11432458996",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGggrrrGGGG",
+            "stage": null,
+            "green": 0,
+            "elapsed": 9.0
+          },
+          "collider": "h8_137",
+          "victim": "h8_127",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.7500000000001137
+          }
+        },
+        {
+          "time_s": 213.0,
+          "lane": ":cluster_10075533183_11432437448_11432458994_11432458996_8_2",
+          "tls": "GS_cluster_10075533183_11432437448_11432458994_11432458996",
+          "junction": {
+            "id": "cluster_10075533183_11432437448_11432458994_11432458996",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGggrrrGGGG",
+            "stage": null,
+            "green": 0,
+            "elapsed": 7.0
+          },
+          "collider": "h8_257",
+          "victim": "h8_22",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.5015841438812458
+          }
+        },
+        {
+          "time_s": 320.0,
+          "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_6_2",
+          "tls": null,
+          "junction": {
+            "id": "cluster_10560858054_11707460716_1698055324_2694706126",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_351",
+          "victim": "h8_295",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.2488090700558132
+          }
+        },
+        {
+          "time_s": 366.0,
+          "lane": ":cluster_10560858054_11707460716_1698055324_2694706126_9_0",
+          "tls": null,
+          "junction": {
+            "id": "cluster_10560858054_11707460716_1698055324_2694706126",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_264",
+          "victim": "h8_297",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.12916594695036565
+          }
+        }
+      ],
+      "outcomes_match_original": true,
+      "trace_collision_count_matches_worker": true
+    },
+    {
+      "id": "007_collision_trace_domlur",
+      "area": "domlur",
+      "events": [
+        {
+          "time_s": 186.0,
+          "lane": ":cluster_1282881320_287912297_3_0",
+          "tls": null,
+          "junction": {
+            "id": "cluster_1282881320_287912297",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_82",
+          "victim": "h8_147",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.518728715497673
+          }
+        },
+        {
+          "time_s": 196.0,
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "tls": "GS_cluster_11337846009_11337846011",
+          "junction": {
+            "id": "cluster_11337846009_11337846011",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGGGGgrr",
+            "stage": null,
+            "green": 0,
+            "elapsed": 0.0
+          },
+          "collider": "h8_33",
+          "victim": "h8_31",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": false,
+            "minimum_axis_overlap_m": 0.0
+          }
+        },
+        {
+          "time_s": 196.0,
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "tls": "GS_cluster_11337846009_11337846011",
+          "junction": {
+            "id": "cluster_11337846009_11337846011",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGGGGgrr",
+            "stage": null,
+            "green": 0,
+            "elapsed": 0.0
+          },
+          "collider": "h8_79",
+          "victim": "h8_33",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": false,
+            "minimum_axis_overlap_m": 0.0
+          }
+        },
+        {
+          "time_s": 283.0,
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "tls": "GS_cluster_11337846009_11337846011",
+          "junction": {
+            "id": "cluster_11337846009_11337846011",
+            "type": "traffic_light"
+          },
+          "signal_at_collision": {
+            "state": "GGGGGgrr",
+            "stage": null,
+            "green": 0,
+            "elapsed": 7.0
+          },
+          "collider": "h8_190",
+          "victim": "h8_141",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": false,
+            "minimum_axis_overlap_m": 0.0
+          }
+        }
+      ],
+      "outcomes_match_original": true,
+      "trace_collision_count_matches_worker": true
+    },
+    {
+      "id": "009_collision_trace_domlur",
+      "area": "domlur",
+      "events": [
+        {
+          "time_s": 52.0,
+          "lane": ":cluster_13392488509_347261831_9_0",
+          "tls": null,
+          "junction": {
+            "id": "cluster_13392488509_347261831",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_53",
+          "victim": "h8_12",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 1.104429098413675
+          }
+        },
+        {
+          "time_s": 84.0,
+          "lane": ":cluster_13392488509_347261831_9_0",
+          "tls": null,
+          "junction": {
+            "id": "cluster_13392488509_347261831",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_53",
+          "victim": "h8_74",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.7500000000002274
+          }
+        }
+      ],
+      "outcomes_match_original": true,
+      "trace_collision_count_matches_worker": true
+    },
+    {
+      "id": "011_collision_trace_silk_board",
+      "area": "silk_board",
+      "events": [
+        {
+          "time_s": 110.0,
+          "lane": ":6521888739_4_0",
+          "tls": null,
+          "junction": {
+            "id": "6521888739",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_75",
+          "victim": "h8_41",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.6501336845121841
+          }
+        },
+        {
+          "time_s": 212.0,
+          "lane": ":cluster_10282796511_1723795924_3_0",
+          "tls": null,
+          "junction": {
+            "id": "cluster_10282796511_1723795924",
+            "type": "priority"
+          },
+          "signal_at_collision": null,
+          "collider": "h8_161",
+          "victim": "h8_93",
+          "type": "junction",
+          "stable_green_through_recorded_history": false,
+          "history_ticks": 21,
+          "body_overlap": {
+            "overlap": true,
+            "minimum_axis_overlap_m": 0.7500000000001137
+          }
+        }
+      ],
+      "outcomes_match_original": true,
+      "trace_collision_count_matches_worker": true
+    }
+  ],
+  "extended_drains": [
+    {
+      "id": "000_extended_drain_old_airport_road",
+      "area": "old_airport_road",
+      "seed": 4101,
+      "prefix_queue_series_matches_original": true,
+      "scheduled_match": true,
+      "completed_before": 184,
+      "completed_after": 217,
+      "horizon_before": 900.0,
+      "horizon_after": 1320.0,
+      "fully_drained": true,
+      "remaining": 0,
+      "last_observed_arrival_s": 1318.0,
+      "collisions": 0,
+      "teleports": 0
+    },
+    {
+      "id": "002_extended_drain_old_airport_road",
+      "area": "old_airport_road",
+      "seed": 4102,
+      "prefix_queue_series_matches_original": true,
+      "scheduled_match": true,
+      "completed_before": 197,
+      "completed_after": 236,
+      "horizon_before": 900.0,
+      "horizon_after": 1295.0,
+      "fully_drained": true,
+      "remaining": 0,
+      "last_observed_arrival_s": 1290.0,
+      "collisions": 2,
+      "teleports": 0
+    },
+    {
+      "id": "004_extended_drain_trinity",
+      "area": "trinity",
+      "seed": 4101,
+      "prefix_queue_series_matches_original": true,
+      "scheduled_match": true,
+      "completed_before": 259,
+      "completed_after": 419,
+      "horizon_before": 900.0,
+      "horizon_after": 1670.0,
+      "fully_drained": true,
+      "remaining": 0,
+      "last_observed_arrival_s": 1666.0,
+      "collisions": 7,
+      "teleports": 13
+    },
+    {
+      "id": "006_extended_drain_trinity",
+      "area": "trinity",
+      "seed": 4102,
+      "prefix_queue_series_matches_original": true,
+      "scheduled_match": true,
+      "completed_before": 445,
+      "completed_after": 450,
+      "horizon_before": 900.0,
+      "horizon_after": 920.0,
+      "fully_drained": true,
+      "remaining": 0,
+      "last_observed_arrival_s": 917.0,
+      "collisions": 6,
+      "teleports": 0
+    },
+    {
+      "id": "008_extended_drain_domlur",
+      "area": "domlur",
+      "seed": 4101,
+      "prefix_queue_series_matches_original": true,
+      "scheduled_match": true,
+      "completed_before": 375,
+      "completed_after": 388,
+      "horizon_before": 900.0,
+      "horizon_after": 1525.0,
+      "fully_drained": true,
+      "remaining": 0,
+      "last_observed_arrival_s": 1521.0,
+      "collisions": 4,
+      "teleports": 6
+    },
+    {
+      "id": "010_extended_drain_domlur",
+      "area": "domlur",
+      "seed": 4102,
+      "prefix_queue_series_matches_original": true,
+      "scheduled_match": true,
+      "completed_before": 370,
+      "completed_after": 378,
+      "horizon_before": 900.0,
+      "horizon_after": 1020.0,
+      "fully_drained": true,
+      "remaining": 0,
+      "last_observed_arrival_s": 1018.0,
+      "collisions": 2,
+      "teleports": 1
+    }
+  ],
+  "capacity": [
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 1.5,
+      "completion_fraction": 0.8187134502923976,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 62,
+      "peak_queue_pcu": 35.1,
+      "collisions": 6,
+      "teleports": 2
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 3,
+      "completion_fraction": 0.748211731044349,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 176,
+      "peak_queue_pcu": 102.6,
+      "collisions": 17,
+      "teleports": 0
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "load": 6,
+      "completion_fraction": 0.31943410275502604,
+      "fully_drained": false,
+      "pending": 1,
+      "running": 913,
+      "peak_queue_pcu": 542.2,
+      "collisions": 10,
+      "teleports": 5
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 1.5,
+      "completion_fraction": 0.8278688524590164,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 63,
+      "peak_queue_pcu": 37.1,
+      "collisions": 4,
+      "teleports": 0
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 3,
+      "completion_fraction": 0.7507598784194529,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 164,
+      "peak_queue_pcu": 99.7,
+      "collisions": 9,
+      "teleports": 0
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "load": 6,
+      "completion_fraction": 0.36181943487250173,
+      "fully_drained": false,
+      "pending": 1,
+      "running": 923,
+      "peak_queue_pcu": 251.2,
+      "collisions": 17,
+      "teleports": 12
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "load": 1.5,
+      "completion_fraction": 0.8032544378698225,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 133,
+      "peak_queue_pcu": 255.9,
+      "collisions": 5,
+      "teleports": 2
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "load": 3,
+      "completion_fraction": 0.5605947955390335,
+      "fully_drained": false,
+      "pending": 74,
+      "running": 517,
+      "peak_queue_pcu": 568.7,
+      "collisions": 23,
+      "teleports": 3
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "load": 6,
+      "completion_fraction": 0.11931166347992352,
+      "fully_drained": false,
+      "pending": 635,
+      "running": 1668,
+      "peak_queue_pcu": 1111.7,
+      "collisions": 38,
+      "teleports": 4
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "load": 1.5,
+      "completion_fraction": 0.8717156105100463,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 83,
+      "peak_queue_pcu": 166.4,
+      "collisions": 9,
+      "teleports": 4
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "load": 3,
+      "completion_fraction": 0.38843587842846555,
+      "fully_drained": false,
+      "pending": 77,
+      "running": 746,
+      "peak_queue_pcu": 610.1000000000001,
+      "collisions": 32,
+      "teleports": 7
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "load": 6,
+      "completion_fraction": 0.2685539403213466,
+      "fully_drained": false,
+      "pending": 439,
+      "running": 1473,
+      "peak_queue_pcu": 982.9000000000002,
+      "collisions": 42,
+      "teleports": 8
+    },
+    {
+      "area": "domlur",
+      "seed": 4101,
+      "load": 1.5,
+      "completion_fraction": 0.8718861209964412,
+      "fully_drained": false,
+      "pending": 1,
+      "running": 71,
+      "peak_queue_pcu": 26.199999999999996,
+      "collisions": 8,
+      "teleports": 4
+    },
+    {
+      "area": "domlur",
+      "seed": 4101,
+      "load": 3,
+      "completion_fraction": 0.7875226039783002,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 235,
+      "peak_queue_pcu": 118.4,
+      "collisions": 57,
+      "teleports": 13
+    },
+    {
+      "area": "domlur",
+      "seed": 4101,
+      "load": 6,
+      "completion_fraction": 0.5743766122098022,
+      "fully_drained": false,
+      "pending": 8,
+      "running": 982,
+      "peak_queue_pcu": 173.1,
+      "collisions": 132,
+      "teleports": 5
+    },
+    {
+      "area": "domlur",
+      "seed": 4102,
+      "load": 1.5,
+      "completion_fraction": 0.9767441860465116,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 13,
+      "peak_queue_pcu": 34.8,
+      "collisions": 10,
+      "teleports": 0
+    },
+    {
+      "area": "domlur",
+      "seed": 4102,
+      "load": 3,
+      "completion_fraction": 0.781618887015177,
+      "fully_drained": false,
+      "pending": 4,
+      "running": 255,
+      "peak_queue_pcu": 94.8,
+      "collisions": 85,
+      "teleports": 14
+    },
+    {
+      "area": "domlur",
+      "seed": 4102,
+      "load": 6,
+      "completion_fraction": 0.4611671785870996,
+      "fully_drained": false,
+      "pending": 13,
+      "running": 1215,
+      "peak_queue_pcu": 194.70000000000002,
+      "collisions": 136,
+      "teleports": 13
+    },
+    {
+      "area": "silk_board",
+      "seed": 4101,
+      "load": 1.5,
+      "completion_fraction": 1.0,
+      "fully_drained": true,
+      "pending": 0,
+      "running": 0,
+      "peak_queue_pcu": 38.6,
+      "collisions": 1,
+      "teleports": 0
+    },
+    {
+      "area": "silk_board",
+      "seed": 4101,
+      "load": 3,
+      "completion_fraction": 0.9352159468438538,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 78,
+      "peak_queue_pcu": 103.19999999999999,
+      "collisions": 6,
+      "teleports": 0
+    },
+    {
+      "area": "silk_board",
+      "seed": 4101,
+      "load": 6,
+      "completion_fraction": 0.5438066465256798,
+      "fully_drained": false,
+      "pending": 66,
+      "running": 990,
+      "peak_queue_pcu": 208.70000000000002,
+      "collisions": 19,
+      "teleports": 12
+    },
+    {
+      "area": "silk_board",
+      "seed": 4102,
+      "load": 1.5,
+      "completion_fraction": 1.0,
+      "fully_drained": true,
+      "pending": 0,
+      "running": 0,
+      "peak_queue_pcu": 32.7,
+      "collisions": 0,
+      "teleports": 0
+    },
+    {
+      "area": "silk_board",
+      "seed": 4102,
+      "load": 3,
+      "completion_fraction": 0.9588182632050134,
+      "fully_drained": false,
+      "pending": 0,
+      "running": 46,
+      "peak_queue_pcu": 71.8,
+      "collisions": 5,
+      "teleports": 0
+    },
+    {
+      "area": "silk_board",
+      "seed": 4102,
+      "load": 6,
+      "completion_fraction": 0.5332749562171629,
+      "fully_drained": false,
+      "pending": 29,
+      "running": 1034,
+      "peak_queue_pcu": 187.79999999999998,
+      "collisions": 7,
+      "teleports": 32
+    }
+  ],
+  "ambulance_pairs": [
+    {
+      "pattern": "opposing",
+      "load": 3,
+      "seed": 4501,
+      "ordinary_cost_censored": false,
+      "original_prefixes_match": true,
+      "fully_drained_off_on": [
+        true,
+        true
+      ],
+      "durations_off_on_s": {
+        "emergency_E": [
+          474.0,
+          255.0
+        ],
+        "emergency_W": [
+          352.0,
+          190.0
+        ]
+      },
+      "ordinary_extra_time_loss_s": -86549.75,
+      "recovery_minutes": 1.4666666666666666,
+      "collisions_off_on": [
+        1,
+        2
+      ],
+      "teleports_off_on": [
+        11,
+        6
+      ]
+    },
+    {
+      "pattern": "opposing",
+      "load": 3,
+      "seed": 4502,
+      "ordinary_cost_censored": false,
+      "original_prefixes_match": true,
+      "fully_drained_off_on": [
+        true,
+        true
+      ],
+      "durations_off_on_s": {
+        "emergency_E": [
+          437.0,
+          252.0
+        ],
+        "emergency_W": [
+          335.0,
+          167.0
+        ]
+      },
+      "ordinary_extra_time_loss_s": -52499.700000000004,
+      "recovery_minutes": 0.5333333333333333,
+      "collisions_off_on": [
+        2,
+        0
+      ],
+      "teleports_off_on": [
+        6,
+        5
+      ]
+    },
+    {
+      "pattern": "convoy",
+      "load": 3,
+      "seed": 4501,
+      "ordinary_cost_censored": false,
+      "original_prefixes_match": true,
+      "fully_drained_off_on": [
+        true,
+        true
+      ],
+      "durations_off_on_s": {
+        "emergency_E0": [
+          487.0,
+          253.0
+        ],
+        "emergency_E1": [
+          535.0,
+          260.0
+        ],
+        "emergency_E2": [
+          525.0,
+          246.0
+        ]
+      },
+      "ordinary_extra_time_loss_s": -49865.3,
+      "recovery_minutes": 0.23333333333333334,
+      "collisions_off_on": [
+        1,
+        0
+      ],
+      "teleports_off_on": [
+        2,
+        6
+      ]
+    },
+    {
+      "pattern": "convoy",
+      "load": 3,
+      "seed": 4502,
+      "ordinary_cost_censored": false,
+      "original_prefixes_match": true,
+      "fully_drained_off_on": [
+        true,
+        true
+      ],
+      "durations_off_on_s": {
+        "emergency_E0": [
+          489.0,
+          257.0
+        ],
+        "emergency_E1": [
+          484.0,
+          253.0
+        ],
+        "emergency_E2": [
+          598.0,
+          253.0
+        ]
+      },
+      "ordinary_extra_time_loss_s": -74629.2,
+      "recovery_minutes": 0.13333333333333333,
+      "collisions_off_on": [
+        1,
+        0
+      ],
+      "teleports_off_on": [
+        9,
+        2
+      ]
+    },
+    {
+      "pattern": "mixed",
+      "load": 3,
+      "seed": 4501,
+      "ordinary_cost_censored": false,
+      "original_prefixes_match": true,
+      "fully_drained_off_on": [
+        true,
+        true
+      ],
+      "durations_off_on_s": {
+        "emergency_E": [
+          478.0,
+          389.0
+        ],
+        "emergency_W": [
+          354.0,
+          182.0
+        ],
+        "emergency_T": [
+          1351.0,
+          312.0
+        ]
+      },
+      "ordinary_extra_time_loss_s": 34539.42,
+      "recovery_minutes": 0.38333333333333336,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        1,
+        6
+      ]
+    },
+    {
+      "pattern": "mixed",
+      "load": 3,
+      "seed": 4502,
+      "ordinary_cost_censored": false,
+      "original_prefixes_match": true,
+      "fully_drained_off_on": [
+        true,
+        true
+      ],
+      "durations_off_on_s": {
+        "emergency_E": [
+          440.0,
+          356.0
+        ],
+        "emergency_W": [
+          326.0,
+          187.0
+        ],
+        "emergency_T": [
+          1331.0,
+          283.0
+        ]
+      },
+      "ordinary_extra_time_loss_s": -49937.18,
+      "recovery_minutes": 1.9333333333333333,
+      "collisions_off_on": [
+        0,
+        0
+      ],
+      "teleports_off_on": [
+        9,
+        7
+      ]
+    }
+  ],
+  "limits": [
+    "Stable-green 21-tick histories are mechanism candidates, not proof of collision cause",
+    "Component timings overlap; cProfile overhead prevents treating these as production latency",
+    "Finite demand batches with fixed drains do not measure steady-state road capacity",
+    "Unfinished capacity cases remain censored; fully drained ambulance costs do not establish vehicle safety"
+  ]
+}

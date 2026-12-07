@@ -1,0 +1,25 @@
+{
+  "drivers": [
+    {
+      "applied": 175,
+      "restored": 174,
+      "removed_active": 1,
+      "still_active": 0
+    }
+  ],
+  "events": [
+    {
+      "time_s": 329.0,
+      "collider": "h8_176",
+      "victim": "h8_173",
+      "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+    },
+    {
+      "time_s": 330.0,
+      "collider": "h8_176",
+      "victim": "h8_173",
+      "lane": ":cluster_12134224862_12134224863_3806514512_3806514513_2_0"
+    }
+  ],
+  "limit": "Local one-factor diagnostic; production driving/network configurations remain unchanged"
+}

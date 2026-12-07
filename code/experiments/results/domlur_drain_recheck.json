@@ -1,0 +1,207 @@
+{
+  "area": "domlur",
+  "mode": "held_out_runtime_check",
+  "seed": 33,
+  "seconds": 1300.0,
+  "choices": [
+    0,
+    496
+  ],
+  "reward": -17.895000000000003,
+  "controller": "ppo",
+  "eval_seed": 9005,
+  "demand": 1.0,
+  "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+  "completed": 842,
+  "completed_delay_s": 117.43959444093029,
+  "running": 95,
+  "insertion_backlog": 0,
+  "collision_events": 18,
+  "collision_details": [
+    {
+      "time": 241.0,
+      "collider": "h8_78",
+      "victim": "h8_117",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "Gyyyyyyyrrrr"
+      }
+    },
+    {
+      "time": 267.0,
+      "collider": "h8_99",
+      "victim": "h8_292",
+      "lane": ":11337845996_7_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    },
+    {
+      "time": 321.0,
+      "collider": "h8_196",
+      "victim": "h8_227",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "Grrrrrrryyyy"
+      }
+    },
+    {
+      "time": 325.0,
+      "collider": "h8_205",
+      "victim": "h8_210",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    },
+    {
+      "time": 328.0,
+      "collider": "h8_214",
+      "victim": "h8_205",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    },
+    {
+      "time": 330.0,
+      "collider": "h8_214",
+      "victim": "h8_224",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    },
+    {
+      "time": 334.0,
+      "collider": "h8_228",
+      "victim": "h8_220",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    },
+    {
+      "time": 361.0,
+      "collider": "h8_229",
+      "victim": "h8_286",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 385.0,
+      "collider": "h8_278",
+      "victim": "h8_420",
+      "lane": ":cluster_1282881320_287912297_1_1",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GrrrrrGG",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 385.0,
+      "collider": "h8_336",
+      "victim": "h8_420",
+      "lane": ":cluster_1282881320_287912297_1_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GrrrrrGG",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 440.0,
+      "collider": "h8_393",
+      "victim": "h8_456",
+      "lane": ":11337845995_1_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 461.0,
+      "collider": "h8_407",
+      "victim": "h8_337",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "Gyyyyyyyrrrr"
+      }
+    },
+    {
+      "time": 651.0,
+      "collider": "h8_510",
+      "victim": "h8_696",
+      "lane": ":cluster_11337846009_11337846011_3_1",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 651.0,
+      "collider": "h8_665",
+      "victim": "h8_646",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 655.0,
+      "collider": "h8_607",
+      "victim": "h8_665",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 660.0,
+      "collider": "h8_643",
+      "victim": "h8_685",
+      "lane": ":cluster_11337846009_11337846011_3_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GGGGGGGgrrrr"
+      }
+    },
+    {
+      "time": 680.0,
+      "collider": "h8_737",
+      "victim": "h8_694",
+      "lane": ":cluster_11337846009_11337846011_3_1",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    },
+    {
+      "time": 825.0,
+      "collider": "h8_852",
+      "victim": "h8_862",
+      "lane": ":287912215_2_0",
+      "signals": {
+        "GS_cluster_11337846009_11337846011": "GGGGGgrr",
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": "GrrrrrrrGGGG"
+      }
+    }
+  ],
+  "demand_cutoff_s": 700.0,
+  "drain_seconds": 600.0,
+  "fully_drained": false,
+  "limitation": "Completed delay excludes final simulation step; undrained trips remain censored",
+  "communication_paths": 2
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 204,
+  "routes_sha256": "de0b700ea3ae940dca6d2dbe28c3afdb2dd626f350135f4378752f1d93e75f86",
+  "before": {
+    "ambulance_time_s": 1166.0,
+    "safety_clean": false,
+    "fully_drained": true,
+    "regular_populations_match": true,
+    "ambulance_arrived_both": true,
+    "acceptance_passed": false
+  },
+  "after": {
+    "ambulance_time_s": 111.0,
+    "safety_clean": false,
+    "fully_drained": true,
+    "regular_populations_match": true,
+    "ambulance_arrived_both": true,
+    "acceptance_passed": false
+  },
+  "limitation": "Matched diagnostic case; independent-seed validation remains required"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "034_capacity_silk_board",
+  "area": "silk_board",
+  "load": 1.5,
+  "seed": 4101,
+  "controller": "ppo",
+  "category": "capacity",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\targeted_part_b\\07c6362b9b14\\routes\\silk_board_s4101_d1.5.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "source_case": "125_load_silk_board",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\125_load_silk_board\\spec.json"
+}

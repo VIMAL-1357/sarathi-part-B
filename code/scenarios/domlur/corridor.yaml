@@ -7,6 +7,18 @@ description: User-selected OpenStreetMap area [12.9545, 77.6322, 12.967500000000
 network:
   source: osm
   raw_net_file: osm.net.xml
+  # Topology-derived pilot paths; traffic volumes and calibration remain provisional.
+  communication_paths:
+    - from: "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more"
+      to: "GS_cluster_11337846009_11337846011"
+      from_node: "cluster_1282881297_298815516_3677662641_6132913640_#1more"
+      to_node: "cluster_11337846009_11337846011"
+      edges: ["1109947892#0","1286537540","28451872","498550317-AddedOnRampEdge","498550317","1474400868","1148450816#0"]
+    - from: "GS_cluster_11337846009_11337846011"
+      to: "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more"
+      from_node: "cluster_11337846009_11337846011"
+      to_node: "cluster_1282881297_298815516_3677662641_6132913640_#1more"
+      edges: ["1202767853","464465171","1280763065","1280763065-AddedOffRampEdge","1314297635","1314297634-AddedOnRampEdge","1314297634","1109947893#0"]
   bbox:
   - 12.9545
   - 77.6322

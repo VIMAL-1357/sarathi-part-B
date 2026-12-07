@@ -1,0 +1,589 @@
+{
+  "expected_jobs": 100,
+  "recorded_jobs": 100,
+  "operationally_complete": 100,
+  "protocol_complete": true,
+  "pairing_errors": [],
+  "paired_results": [
+    {
+      "demand": 0.6,
+      "baseline": "maxp",
+      "direction": "PPO training-seed mean minus baseline",
+      "metrics": {
+        "completed": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.7666666666666628,
+          "interval_95": [
+            -2.320039820386495,
+            3.8533731537198204
+          ],
+          "differences": [
+            0,
+            0,
+            12,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -5.333333333333371,
+            0
+          ]
+        },
+        "completed_fraction": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.0014665637189270387,
+          "interval_95": [
+            -0.004367710884935679,
+            0.007300838322789757
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            0.02281368821292773,
+            0.0,
+            0.0,
+            0.0016920473773266442,
+            0.0,
+            0.0,
+            -0.009840098400983988,
+            0.0
+          ]
+        },
+        "completed_delay_s": {
+          "paired_traffic_seeds": 10,
+          "mean": -2.316304250409252,
+          "interval_95": [
+            -7.353346995971056,
+            2.7207384951525517
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            -22.329357204874107,
+            0.0,
+            0.0,
+            -1.096594531681525,
+            0.0,
+            0.0,
+            0.2629092324631088,
+            0.0
+          ]
+        },
+        "running": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.7666666666666667,
+          "interval_95": [
+            -3.85337315371982,
+            2.3200398203864867
+          ],
+          "differences": [
+            0,
+            0,
+            -12,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            5.333333333333333,
+            0
+          ]
+        },
+        "collision_events": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.36666666666666664,
+          "interval_95": [
+            -0.11616244525430552,
+            0.8494957785876388
+          ],
+          "differences": [
+            0,
+            0,
+            0.6666666666666665,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "teleports": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.06666666666666668,
+          "interval_95": [
+            -0.21747714418273278,
+            0.08414381084939943
+          ],
+          "differences": [
+            0,
+            0,
+            -0.6666666666666667,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "demand": 0.6,
+      "baseline": "message_maxp",
+      "direction": "PPO training-seed mean minus baseline",
+      "metrics": {
+        "completed": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.33333333333333715,
+          "interval_95": [
+            -1.8786808714313192,
+            1.2120142047646447
+          ],
+          "differences": [
+            0,
+            0,
+            -6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2.6666666666666288,
+            0
+          ]
+        },
+        "completed_fraction": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.0006486794905971816,
+          "interval_95": [
+            -0.0035702323384989606,
+            0.0022728733573045977
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            -0.011406844106463865,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.004920049200492049,
+            0.0
+          ]
+        },
+        "completed_delay_s": {
+          "paired_traffic_seeds": 10,
+          "mean": 1.1061452768493318,
+          "interval_95": [
+            -1.422181585520302,
+            3.634472139218966
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            11.16467860243705,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.10322583394373197,
+            0.0
+          ]
+        },
+        "running": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.3333333333333333,
+          "interval_95": [
+            -1.2120142047646532,
+            1.8786808714313197
+          ],
+          "differences": [
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2.666666666666667,
+            0
+          ]
+        },
+        "collision_events": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.03333333333333335,
+          "interval_95": [
+            -0.10873857209136642,
+            0.04207190542469973
+          ],
+          "differences": [
+            0,
+            0,
+            -0.3333333333333335,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "teleports": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.03333333333333333,
+          "interval_95": [
+            -0.042071905424699706,
+            0.10873857209136636
+          ],
+          "differences": [
+            0,
+            0,
+            0.3333333333333333,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "demand": 1.0,
+      "baseline": "maxp",
+      "direction": "PPO training-seed mean minus baseline",
+      "metrics": {
+        "completed": {
+          "paired_traffic_seeds": 10,
+          "mean": -2.266666666666674,
+          "interval_95": [
+            -12.303592094126259,
+            7.77025876079291
+          ],
+          "differences": [
+            0,
+            0,
+            -2.6666666666666288,
+            0,
+            0,
+            0,
+            -35.33333333333337,
+            22.66666666666663,
+            -7.333333333333371,
+            0
+          ]
+        },
+        "completed_fraction": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.0022999845213754313,
+          "interval_95": [
+            -0.012999873489657105,
+            0.008399904446906241
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            -0.0029465930018416353,
+            0.0,
+            0.0,
+            0.0,
+            -0.03695955369595538,
+            0.025018395879322974,
+            -0.008112094395280267,
+            0.0
+          ]
+        },
+        "completed_delay_s": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.8818753658619336,
+          "interval_95": [
+            -0.46842166242055616,
+            2.232172394144423
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            -0.8500113691290707,
+            0.0,
+            0.0,
+            0.0,
+            3.40492803957401,
+            5.120631344145288,
+            1.1432056440291092,
+            0.0
+          ]
+        },
+        "running": {
+          "paired_traffic_seeds": 10,
+          "mean": 2.266666666666667,
+          "interval_95": [
+            -7.4296117716788785,
+            11.962945105012214
+          ],
+          "differences": [
+            0,
+            0,
+            3.3333333333333357,
+            0,
+            0,
+            0,
+            34,
+            -22,
+            7.333333333333333,
+            0
+          ]
+        },
+        "collision_events": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.7333333333333332,
+          "interval_95": [
+            -0.17848476757625165,
+            1.6451514342429179
+          ],
+          "differences": [
+            0,
+            0,
+            1.333333333333334,
+            0,
+            0,
+            0,
+            1.3333333333333321,
+            0.6666666666666661,
+            4,
+            0
+          ]
+        },
+        "teleports": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.2,
+          "interval_95": [
+            -0.6524314325481984,
+            0.2524314325481983
+          ],
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "demand": 1.0,
+      "baseline": "message_maxp",
+      "direction": "PPO training-seed mean minus baseline",
+      "metrics": {
+        "completed": {
+          "paired_traffic_seeds": 10,
+          "mean": 1.1333333333333258,
+          "interval_95": [
+            -3.885129380396462,
+            6.1517960470631134
+          ],
+          "differences": [
+            0,
+            0,
+            1.3333333333333712,
+            0,
+            0,
+            0,
+            17.66666666666663,
+            -11.333333333333371,
+            3.6666666666666288,
+            0
+          ]
+        },
+        "completed_fraction": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.0011499922606876933,
+          "interval_95": [
+            -0.004199952223453139,
+            0.006499936744828526
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            0.0014732965009207621,
+            0.0,
+            0.0,
+            0.0,
+            0.018479776847977636,
+            -0.012509197939661543,
+            0.004056047197640078,
+            0.0
+          ]
+        },
+        "completed_delay_s": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.44093768293096647,
+          "interval_95": [
+            -1.1160861970722094,
+            0.23421083121027653
+          ],
+          "differences": [
+            0.0,
+            0.0,
+            0.4250056845645318,
+            0.0,
+            0.0,
+            0.0,
+            -1.7024640197870085,
+            -2.560315672072633,
+            -0.5716028220145546,
+            0.0
+          ]
+        },
+        "running": {
+          "paired_traffic_seeds": 10,
+          "mean": -1.133333333333333,
+          "interval_95": [
+            -5.981472552506106,
+            3.71480588583944
+          ],
+          "differences": [
+            0,
+            0,
+            -1.6666666666666643,
+            0,
+            0,
+            0,
+            -17,
+            11,
+            -3.666666666666667,
+            0
+          ]
+        },
+        "collision_events": {
+          "paired_traffic_seeds": 10,
+          "mean": -0.3666666666666668,
+          "interval_95": [
+            -0.8225757171214592,
+            0.0892423837881256
+          ],
+          "differences": [
+            0,
+            0,
+            -0.6666666666666661,
+            0,
+            0,
+            0,
+            -0.6666666666666679,
+            -0.3333333333333339,
+            -2,
+            0
+          ]
+        },
+        "teleports": {
+          "paired_traffic_seeds": 10,
+          "mean": 0.1,
+          "interval_95": [
+            -0.12621571627409914,
+            0.3262157162740992
+          ],
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "controller": "maxp",
+      "training_seed": null,
+      "runs": 20,
+      "rule_choice_counts": [
+        9700,
+        0
+      ],
+      "undrained": 15,
+      "collision_runs": 20,
+      "teleport_runs": 14
+    },
+    {
+      "controller": "message_maxp",
+      "training_seed": null,
+      "runs": 20,
+      "rule_choice_counts": [
+        0,
+        9704
+      ],
+      "undrained": 16,
+      "collision_runs": 20,
+      "teleport_runs": 13
+    },
+    {
+      "controller": "ppo",
+      "training_seed": 11,
+      "runs": 20,
+      "rule_choice_counts": [
+        8427,
+        1271
+      ],
+      "undrained": 15,
+      "collision_runs": 20,
+      "teleport_runs": 14
+    },
+    {
+      "controller": "ppo",
+      "training_seed": 22,
+      "runs": 20,
+      "rule_choice_counts": [
+        2,
+        9702
+      ],
+      "undrained": 16,
+      "collision_runs": 20,
+      "teleport_runs": 13
+    },
+    {
+      "controller": "ppo",
+      "training_seed": 33,
+      "runs": 20,
+      "rule_choice_counts": [
+        0,
+        9704
+      ],
+      "undrained": 16,
+      "collision_runs": 20,
+      "teleport_runs": 13
+    }
+  ],
+  "stress_runs": 100,
+  "limitations": [
+    "Frozen policies untrained on Domlur; area previously inspected diagnostically. This is not a new pristine unseen-area experiment.",
+    "Retain collisions, teleports, pending and unfinished trips; no all-trip delay claim from censored outcomes",
+    "Completed-delay intervals describe only arriving trips; no uncensored all-vehicle travel-time ranking is claimed",
+    "Ten simulator/traffic seeds; training-seed means are not thirty independent observations",
+    "Intervals are marginal and unadjusted for multiple comparisons",
+    "1024 training steps per area are preliminary; no extra policy tuning on Domlur",
+    "This evaluates Part B against its two rule baselines, not the complete Part A controller/robustness/field program"
+  ]
+}

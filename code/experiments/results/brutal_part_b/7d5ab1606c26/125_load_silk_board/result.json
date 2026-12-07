@@ -1,0 +1,296 @@
+{
+  "spec": {
+    "id": "125_load_silk_board",
+    "area": "silk_board",
+    "load": 0,
+    "seed": 4101,
+    "controller": "ppo",
+    "category": "load",
+    "cutoff": 300,
+    "horizon": 900,
+    "pattern": "normal",
+    "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\silk_board_d0_s4101_c300_normal.xml",
+    "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip"
+  },
+  "software_passed": true,
+  "cycles": [
+    {
+      "cycle": 0,
+      "seconds": 60.0,
+      "scheduled": 0,
+      "completed": 0,
+      "running": 0,
+      "pending": 0,
+      "fully_drained": true,
+      "collisions": 0,
+      "teleports": 0,
+      "emergency_stops": 0,
+      "completed_delay_s": null,
+      "peak_queue_pcu": 0.0,
+      "clearance_extension_s": 0.0,
+      "priority_request_samples": 0,
+      "green_changes": 0,
+      "monitored_ticks": 60,
+      "message_samples": 0,
+      "decision_p95_ms": 0.0,
+      "sim_step_p95_ms": 0.10342500027036293,
+      "memory": {
+        "rss_mb": 314.46484375,
+        "peak_rss_mb": 314.46484375
+      },
+      "emergency_trips": [],
+      "regular_loss": {},
+      "regular_unfinished": 0,
+      "queues": [
+        {
+          "time_s": 1.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 2.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 3.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 4.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 5.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 6.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 7.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 8.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 9.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 10.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 11.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 12.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 13.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 14.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 15.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 16.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 17.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 18.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 19.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 20.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 21.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 22.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 23.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 24.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 25.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 26.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 27.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 28.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 29.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 30.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 31.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 32.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 33.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 34.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 35.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 36.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 37.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 38.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 39.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 40.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 41.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 42.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 43.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 44.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 45.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 46.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 47.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 48.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 49.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 50.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 51.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 52.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 53.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 54.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 55.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 56.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 57.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 58.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 59.0,
+          "queue_pcu": 0.0
+        },
+        {
+          "time_s": 60.0,
+          "queue_pcu": 0.0
+        }
+      ]
+    }
+  ],
+  "error": null,
+  "wall_seconds": 7.486249399982626,
+  "cpu_seconds": 5.484375,
+  "memory": {
+    "rss_mb": 314.46484375,
+    "peak_rss_mb": 314.46484375
+  },
+  "simulation_passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "003_third_model_overload_trinity",
+  "area": "trinity",
+  "load": 4,
+  "seed": 4103,
+  "controller": "ppo",
+  "category": "third_model_overload",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\9ab0e4fbce48\\routes\\trinity_d4_s4103_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\9ab0e4fbce48\\models\\s33.zip"
+}

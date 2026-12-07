@@ -1,0 +1,22 @@
+{
+  "area": "old_airport_road",
+  "mode": "forgetting_runtime_check",
+  "seed": 22,
+  "seconds": 700.0,
+  "choices": [
+    0,
+    896
+  ],
+  "reward": -12.576000000000004,
+  "controller": "ppo",
+  "eval_seed": 9001,
+  "demand": 1.0,
+  "routes_sha256": "916f02fe5d804cebdf46d75192216fce9e541b85fc9a0630b632d0728029d912",
+  "completed": 142,
+  "completed_delay_s": 39.52495245456725,
+  "running": 417,
+  "insertion_backlog": 0,
+  "collision_events": 1,
+  "limitation": "Short fixed horizon, no drain period; completed delay excludes final simulation step",
+  "communication_paths": 1
+}

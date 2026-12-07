@@ -1,0 +1,134 @@
+[
+  {
+    "seed": 101,
+    "window": 5,
+    "status": "ok",
+    "demand": 0.6,
+    "seconds": 325,
+    "controller": "message_maxp",
+    "message_window_s": 5.0,
+    "completed": 162,
+    "completed_delay_s": 73.39803313458535,
+    "collisions": 0,
+    "running": 106,
+    "insertion_backlog": 0,
+    "legal_disagreements": 3,
+    "choices": [
+      0,
+      212
+    ],
+    "junction_decisions": 212,
+    "different_targets": 14,
+    "transition_blocked": 4
+  },
+  {
+    "seed": 101,
+    "window": 15,
+    "status": "ok",
+    "demand": 0.6,
+    "seconds": 325,
+    "controller": "message_maxp",
+    "message_window_s": 15.0,
+    "completed": 140,
+    "completed_delay_s": 76.80624841088604,
+    "collisions": 0,
+    "running": 128,
+    "insertion_backlog": 0,
+    "legal_disagreements": 14,
+    "choices": [
+      0,
+      212
+    ],
+    "junction_decisions": 212,
+    "different_targets": 41,
+    "transition_blocked": 4
+  },
+  {
+    "seed": 101,
+    "window": 30,
+    "status": "ok",
+    "demand": 0.6,
+    "seconds": 325,
+    "controller": "message_maxp",
+    "message_window_s": 30.0,
+    "completed": 135,
+    "completed_delay_s": 63.84555541709108,
+    "collisions": 0,
+    "running": 133,
+    "insertion_backlog": 0,
+    "legal_disagreements": 20,
+    "choices": [
+      0,
+      212
+    ],
+    "junction_decisions": 212,
+    "different_targets": 60,
+    "transition_blocked": 4
+  },
+  {
+    "seed": 102,
+    "window": 5,
+    "status": "ok",
+    "demand": 0.6,
+    "seconds": 325,
+    "controller": "message_maxp",
+    "message_window_s": 5.0,
+    "completed": 158,
+    "completed_delay_s": 72.18909570793976,
+    "collisions": 0,
+    "running": 110,
+    "insertion_backlog": 0,
+    "legal_disagreements": 4,
+    "choices": [
+      0,
+      212
+    ],
+    "junction_decisions": 212,
+    "different_targets": 8,
+    "transition_blocked": 4
+  },
+  {
+    "seed": 102,
+    "window": 15,
+    "status": "ok",
+    "demand": 0.6,
+    "seconds": 325,
+    "controller": "message_maxp",
+    "message_window_s": 15.0,
+    "completed": 162,
+    "completed_delay_s": 75.23928878906918,
+    "collisions": 0,
+    "running": 106,
+    "insertion_backlog": 0,
+    "legal_disagreements": 6,
+    "choices": [
+      0,
+      212
+    ],
+    "junction_decisions": 212,
+    "different_targets": 20,
+    "transition_blocked": 4
+  },
+  {
+    "seed": 102,
+    "window": 30,
+    "status": "ok",
+    "demand": 0.6,
+    "seconds": 325,
+    "controller": "message_maxp",
+    "message_window_s": 30.0,
+    "completed": 148,
+    "completed_delay_s": 73.07446667084805,
+    "collisions": 0,
+    "running": 120,
+    "insertion_backlog": 0,
+    "legal_disagreements": 21,
+    "choices": [
+      0,
+      212
+    ],
+    "junction_decisions": 212,
+    "different_targets": 68,
+    "transition_blocked": 4
+  }
+]

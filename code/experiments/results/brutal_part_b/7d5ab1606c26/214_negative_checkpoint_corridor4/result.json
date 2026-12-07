@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "id": "214_negative_checkpoint_corridor4",
+    "area": "corridor4",
+    "load": 0,
+    "seed": 4701,
+    "controller": "ppo",
+    "category": "negative_checkpoint",
+    "cutoff": 300,
+    "horizon": 900,
+    "pattern": "normal",
+    "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\corridor4_d0_s4701_c300_normal.xml",
+    "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\corrupt.zip",
+    "expected_errors": [
+      "ValueError",
+      "BadZipFile",
+      "UnpicklingError"
+    ]
+  },
+  "software_passed": true,
+  "cycles": [],
+  "error": {
+    "type": "ValueError",
+    "message": "Error: the file E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\corrupt.zip wasn't a zip-file",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\stable_baselines3\\common\\save_util.py\", line 410, in load_from_zip_file\n    with zipfile.ZipFile(file) as archive:\n         ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\vimal\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\zipfile\\__init__.py\", line 1341, in __init__\n    self._RealGetContents()\n  File \"C:\\Users\\vimal\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\zipfile\\__init__.py\", line 1408, in _RealGetContents\n    raise BadZipFile(\"File is not a zip file\")\nzipfile.BadZipFile: File is not a zip file\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py\", line 126, in main\n    model = PPO.load(spec['model'])\n            ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\stable_baselines3\\common\\base_class.py\", line 681, in load\n    data, params, pytorch_variables = load_from_zip_file(\n                                      ^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\stable_baselines3\\common\\save_util.py\", line 453, in load_from_zip_file\n    raise ValueError(f\"Error: the file {load_path} wasn't a zip-file\") from e\nValueError: Error: the file E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\corrupt.zip wasn't a zip-file\n"
+  },
+  "expected_rejection": true,
+  "wall_seconds": 0.11209510001935996,
+  "cpu_seconds": 0.078125,
+  "memory": {
+    "rss_mb": 227.6328125,
+    "peak_rss_mb": 227.6328125
+  },
+  "simulation_passed": false
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "000_s4107_d1_current",
+    "return_code": 0,
+    "software_passed": true,
+    "isro_records": 0,
+    "metrics": {
+      "collisions": [
+        0,
+        0
+      ],
+      "completed": [
+        208,
+        208
+      ],
+      "teleports": [
+        0,
+        0
+      ],
+      "fully_drained": [
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "id": "004_s4107_d4_current",
+    "return_code": 0,
+    "software_passed": true,
+    "isro_records": 0,
+    "metrics": {
+      "collisions": [
+        10,
+        8
+      ],
+      "completed": [
+        481,
+        344
+      ],
+      "teleports": [
+        4,
+        6
+      ],
+      "fully_drained": [
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "id": "012_s4108_d4_current",
+    "return_code": 0,
+    "software_passed": true,
+    "isro_records": 0,
+    "metrics": {
+      "collisions": [
+        17,
+        19
+      ],
+      "completed": [
+        553,
+        460
+      ],
+      "teleports": [
+        4,
+        8
+      ],
+      "fully_drained": [
+        false,
+        false
+      ]
+    }
+  }
+]

@@ -6,6 +6,7 @@ description: >-
 
 network:
   source: synthetic
+  protected_turns: true
   junctions: 4
   spacing_m: 300
   side_road_length_m: 200
@@ -13,6 +14,16 @@ network:
   side_lanes: 1
   main_speed_mps: 13.9
   side_speed_mps: 11.1
+  corridor_links:
+    - from: J1
+      to: J2
+      edge: J1_J2
+    - from: J2
+      to: J3
+      edge: J2_J3
+    - from: J3
+      to: J4
+      edge: J3_J4
 
 simulation:
   step_length_s: 1.0

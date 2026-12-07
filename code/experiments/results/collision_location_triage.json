@@ -1,0 +1,169 @@
+{
+  "scope": "Diagnostic replays of one traffic seed, not independent held-out trials",
+  "records": [
+    {
+      "experiment": "domlur_drain_recheck",
+      "scenario": "domlur",
+      "result_sha256": "424c0ec12cb94fa4897ea74107eb5c215ec0c22cff03324f4a36ae61984b10cf",
+      "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+      "locations": [
+        {
+          "junction": "cluster_11337846009_11337846011",
+          "lane": ":cluster_11337846009_11337846011_3_0",
+          "edge": ":cluster_11337846009_11337846011_3",
+          "events": 11,
+          "junction_type": "traffic_light",
+          "width_transition_at_same_junction": true,
+          "classification": "junction",
+          "action": "Inspect trajectory and connected-lane geometry; width flag is not causal proof"
+        },
+        {
+          "junction": "cluster_11337846009_11337846011",
+          "lane": ":cluster_11337846009_11337846011_3_1",
+          "edge": ":cluster_11337846009_11337846011_3",
+          "events": 2,
+          "junction_type": "traffic_light",
+          "width_transition_at_same_junction": true,
+          "classification": "junction",
+          "action": "Inspect trajectory and connected-lane geometry; width flag is not causal proof"
+        },
+        {
+          "junction": "11337845996",
+          "lane": ":11337845996_7_0",
+          "edge": ":11337845996_7",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "cluster_1282881320_287912297",
+          "lane": ":cluster_1282881320_287912297_1_1",
+          "edge": ":cluster_1282881320_287912297_1",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "cluster_1282881320_287912297",
+          "lane": ":cluster_1282881320_287912297_1_0",
+          "edge": ":cluster_1282881320_287912297_1",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "11337845995",
+          "lane": ":11337845995_1_0",
+          "edge": ":11337845995_1",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "287912215",
+          "lane": ":287912215_2_0",
+          "edge": ":287912215_2",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        }
+      ]
+    },
+    {
+      "experiment": "domlur_width_drain",
+      "scenario": "domlur_width_experiment",
+      "result_sha256": "4c566c2c0d1b332802e7d170bd571f23d0b87c36cbf4e95dbe164216982c8b13",
+      "network_sha256": "803b232f08f81f7c4aaa98b221bd2e6108e259db083a17c67e48198439397cbb",
+      "locations": [
+        {
+          "junction": "cluster_1282881320_287912297",
+          "lane": ":cluster_1282881320_287912297_3_0",
+          "edge": ":cluster_1282881320_287912297_3",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "287912215",
+          "lane": ":287912215_3_0",
+          "edge": ":287912215_3",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "13392231547",
+          "lane": ":13392231547_0_1",
+          "edge": ":13392231547_0",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "325156509",
+          "lane": ":325156509_1_0",
+          "edge": ":325156509_1",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        }
+      ]
+    },
+    {
+      "experiment": "domlur_gap_drain",
+      "scenario": "domlur_gap_experiment",
+      "result_sha256": "31d84b612345c6b4b2c700dec661e4fe5e1367ae5d0f148df166971a54d11d5f",
+      "network_sha256": "803b232f08f81f7c4aaa98b221bd2e6108e259db083a17c67e48198439397cbb",
+      "locations": [
+        {
+          "junction": null,
+          "lane": "128510750#0_1",
+          "edge": "128510750#0",
+          "events": 1,
+          "junction_type": null,
+          "width_transition_at_same_junction": false,
+          "classification": "external_lane",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": null,
+          "lane": "1109947893#0_1",
+          "edge": "1109947893#0",
+          "events": 1,
+          "junction_type": null,
+          "width_transition_at_same_junction": false,
+          "classification": "external_lane",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        },
+        {
+          "junction": "287912215",
+          "lane": ":287912215_3_0",
+          "edge": ":287912215_3",
+          "events": 1,
+          "junction_type": "priority",
+          "width_transition_at_same_junction": false,
+          "classification": "junction",
+          "action": "Inspect trajectory, yielding and lane-changing interactions"
+        }
+      ]
+    }
+  ]
+}

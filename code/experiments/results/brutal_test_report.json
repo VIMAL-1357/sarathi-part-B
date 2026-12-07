@@ -1,0 +1,3069 @@
+{
+  "campaigns": [
+    {
+      "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26",
+      "summary": {
+        "expected_workers": 216,
+        "finished_workers": 214,
+        "software_failures": [
+          {
+            "id": "078_soak_trinity",
+            "error": "No worker result",
+            "log": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\078_soak_trinity\\run.log"
+          },
+          {
+            "id": "119_soak_domlur",
+            "error": "No worker result",
+            "log": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\119_soak_domlur\\run.log"
+          }
+        ],
+        "all_software_checks_passed": false,
+        "total_episodes": 328,
+        "expected_input_rejections": [
+          "214_negative_checkpoint_corridor4",
+          "215_negative_checkpoint_corridor4"
+        ],
+        "monitored_ticks": 187307,
+        "load_table": [
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.10353497782489265,
+            "peak_worker_rss_mb": 245.34375
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.09145001968136052,
+            "peak_worker_rss_mb": 245.484375
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.08783999219303944,
+            "peak_worker_rss_mb": 317.82421875
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8090909090909091,
+            "conditional_completed_delay_s": 43.32039603960396,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 7.0,
+            "worst_decision_p95_ms": 12.595499989402015,
+            "worst_base_step_p95_ms": 2.983480015245732,
+            "peak_worker_rss_mb": 247.16015625
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8090909090909091,
+            "conditional_completed_delay_s": 43.764455445544556,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 7.0,
+            "worst_decision_p95_ms": 13.093699992168695,
+            "worst_base_step_p95_ms": 2.998959987598937,
+            "peak_worker_rss_mb": 246.671875
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8162337662337662,
+            "conditional_completed_delay_s": 43.843823529411765,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 8.0,
+            "worst_decision_p95_ms": 12.197049989481457,
+            "worst_base_step_p95_ms": 2.8527100090286694,
+            "peak_worker_rss_mb": 320.015625
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8434546590642817,
+            "conditional_completed_delay_s": 52.77662303664921,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 18.5,
+            "worst_decision_p95_ms": 36.59297500416869,
+            "worst_base_step_p95_ms": 9.089439996751025,
+            "peak_worker_rss_mb": 248.3828125
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8482484573927986,
+            "conditional_completed_delay_s": 50.46760416666666,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 18.8,
+            "worst_decision_p95_ms": 35.07079999690177,
+            "worst_base_step_p95_ms": 9.574529991368761,
+            "peak_worker_rss_mb": 248.8515625
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8413360149964852,
+            "conditional_completed_delay_s": 52.05860892388452,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 18.8,
+            "worst_decision_p95_ms": 38.32097500708187,
+            "worst_base_step_p95_ms": 10.023864987306297,
+            "peak_worker_rss_mb": 320.62890625
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8102272727272728,
+            "conditional_completed_delay_s": 61.91438990182329,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 40.0,
+            "worst_decision_p95_ms": 76.7809999815654,
+            "worst_base_step_p95_ms": 20.483699992473703,
+            "peak_worker_rss_mb": 250.94140625
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8102272727272728,
+            "conditional_completed_delay_s": 61.94722300140252,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 36.6,
+            "worst_decision_p95_ms": 78.23875001486158,
+            "worst_base_step_p95_ms": 20.81568999565206,
+            "peak_worker_rss_mb": 250.5625
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8113636363636363,
+            "conditional_completed_delay_s": 61.067016806722684,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 35.1,
+            "worst_decision_p95_ms": 77.30405000620522,
+            "worst_base_step_p95_ms": 20.285385007446166,
+            "peak_worker_rss_mb": 324.234375
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.5948043463092527,
+            "conditional_completed_delay_s": 107.9784673604541,
+            "maximum_pending": 2,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 151.89999999999998,
+            "worst_decision_p95_ms": 176.89482499554288,
+            "worst_base_step_p95_ms": 42.825379996793345,
+            "peak_worker_rss_mb": 254.9609375
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.6199117036999449,
+            "conditional_completed_delay_s": 99.55895549500454,
+            "maximum_pending": 2,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 155.29999999999998,
+            "worst_decision_p95_ms": 176.48897499020677,
+            "worst_base_step_p95_ms": 42.94128998881206,
+            "peak_worker_rss_mb": 254.8828125
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.6210166760756355,
+            "conditional_completed_delay_s": 100.8530190389846,
+            "maximum_pending": 2,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 151.89999999999998,
+            "worst_decision_p95_ms": 175.54332500731107,
+            "worst_base_step_p95_ms": 43.15186999592697,
+            "peak_worker_rss_mb": 328.16015625
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.33251091300188884,
+            "conditional_completed_delay_s": 150.78488796680497,
+            "maximum_pending": 10,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 273.7,
+            "worst_decision_p95_ms": 481.0540750040673,
+            "worst_base_step_p95_ms": 106.34019500139402,
+            "peak_worker_rss_mb": 265.07421875
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.33251091300188884,
+            "conditional_completed_delay_s": 150.78488796680497,
+            "maximum_pending": 10,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 273.7,
+            "worst_decision_p95_ms": 474.8968499843613,
+            "worst_base_step_p95_ms": 106.90125999244627,
+            "peak_worker_rss_mb": 265.23828125
+          },
+          {
+            "category": "load",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.33251091300188884,
+            "conditional_completed_delay_s": 150.78488796680497,
+            "maximum_pending": 10,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 273.7,
+            "worst_decision_p95_ms": 476.1650000073132,
+            "worst_base_step_p95_ms": 104.82102500536712,
+            "peak_worker_rss_mb": 336.859375
+          },
+          {
+            "category": "burst",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.8852459016393442,
+            "conditional_completed_delay_s": 53.74407407407407,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 12.8,
+            "worst_decision_p95_ms": 30.63904999726219,
+            "worst_base_step_p95_ms": 8.533645012357738,
+            "peak_worker_rss_mb": 321.15234375
+          },
+          {
+            "category": "lifecycle",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 30,
+            "mean_completion_fraction": 0.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 30,
+            "peak_queue_pcu": 1.0,
+            "worst_decision_p95_ms": 7.530934984970374,
+            "worst_base_step_p95_ms": 1.2213550042361017,
+            "peak_worker_rss_mb": 275.7578125
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "old_airport_road",
+            "controller": "hold_phase",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.7831858407079646,
+            "conditional_completed_delay_s": 82.04350282485876,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 73.1,
+            "worst_decision_p95_ms": 10.746135005319955,
+            "worst_base_step_p95_ms": 10.03756501158932,
+            "peak_worker_rss_mb": 248.2421875
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.09764000715222182,
+            "peak_worker_rss_mb": 237.52734375
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "old_airport_road",
+            "controller": "switch_storm",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.827433628318584,
+            "conditional_completed_delay_s": 62.062673796791444,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 25.9,
+            "worst_decision_p95_ms": 9.887670024181716,
+            "worst_base_step_p95_ms": 9.250544999667909,
+            "peak_worker_rss_mb": 248.234375
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.07744499307591457,
+            "peak_worker_rss_mb": 238.0234375
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.10782497993204722,
+            "peak_worker_rss_mb": 312.62890625
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 37.10745762711865,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 12.5,
+            "worst_decision_p95_ms": 13.647519994992761,
+            "worst_base_step_p95_ms": 4.4848799938336015,
+            "peak_worker_rss_mb": 238.62890625
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 35.98055084745763,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 13.2,
+            "worst_decision_p95_ms": 14.714100000855968,
+            "worst_base_step_p95_ms": 4.058050004823599,
+            "peak_worker_rss_mb": 239.78515625
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 36.01385593220339,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 13.2,
+            "worst_decision_p95_ms": 15.643810012261365,
+            "worst_base_step_p95_ms": 4.066830000374466,
+            "peak_worker_rss_mb": 314.77734375
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9033784142137364,
+            "conditional_completed_delay_s": 127.45188535031849,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 111.8,
+            "worst_decision_p95_ms": 49.174470001889944,
+            "worst_base_step_p95_ms": 19.105959990702104,
+            "peak_worker_rss_mb": 242.046875
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9479050649695041,
+            "conditional_completed_delay_s": 141.37179393939394,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 169.70000000000002,
+            "worst_decision_p95_ms": 48.95512501243511,
+            "worst_base_step_p95_ms": 18.87238501367392,
+            "peak_worker_rss_mb": 242.328125
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.8035136568549457,
+            "conditional_completed_delay_s": 123.46112215909092,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 169.70000000000002,
+            "worst_decision_p95_ms": 49.13123001024365,
+            "worst_base_step_p95_ms": 18.875490024220195,
+            "peak_worker_rss_mb": 317.4609375
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.7218016552344101,
+            "conditional_completed_delay_s": 186.90710566615618,
+            "maximum_pending": 16,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 342.4,
+            "worst_decision_p95_ms": 133.17000499810092,
+            "worst_base_step_p95_ms": 42.93925498786848,
+            "peak_worker_rss_mb": 247.3203125
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.6495329385784917,
+            "conditional_completed_delay_s": 179.41735093696764,
+            "maximum_pending": 11,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 401.50000000000006,
+            "worst_decision_p95_ms": 149.73466498340713,
+            "worst_base_step_p95_ms": 180.23960999707913,
+            "peak_worker_rss_mb": 247.921875
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.5589689472552812,
+            "conditional_completed_delay_s": 152.2129195630586,
+            "maximum_pending": 11,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 372.40000000000003,
+            "worst_decision_p95_ms": 175.17940500110853,
+            "worst_base_step_p95_ms": 68.60436498391209,
+            "peak_worker_rss_mb": 322.22265625
+          },
+          {
+            "category": "soak",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 1,
+            "mean_completion_fraction": 0.8345057386153276,
+            "conditional_completed_delay_s": 567.3407009760426,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 231.89999999999998,
+            "worst_decision_p95_ms": 328.6401749937795,
+            "worst_base_step_p95_ms": 112.86300500069045,
+            "peak_worker_rss_mb": 336.05078125
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.4728295003140289,
+            "conditional_completed_delay_s": 263.9496642246642,
+            "maximum_pending": 109,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 701.2,
+            "worst_decision_p95_ms": 385.9717849933078,
+            "worst_base_step_p95_ms": 97.20853000035277,
+            "peak_worker_rss_mb": 253.05859375
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.47622381259075836,
+            "conditional_completed_delay_s": 249.57097575757575,
+            "maximum_pending": 100,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 774.7,
+            "worst_decision_p95_ms": 340.7795300023282,
+            "worst_base_step_p95_ms": 84.18931999767665,
+            "peak_worker_rss_mb": 252.9765625
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.48655676322221647,
+            "conditional_completed_delay_s": 238.38452550415187,
+            "maximum_pending": 111,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 735.3000000000001,
+            "worst_decision_p95_ms": 353.947915005847,
+            "worst_base_step_p95_ms": 83.34303499577798,
+            "peak_worker_rss_mb": 327.96875
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.20276844279408465,
+            "conditional_completed_delay_s": 277.145818431912,
+            "maximum_pending": 1110,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 1175.4000000000003,
+            "worst_decision_p95_ms": 634.1355999975349,
+            "worst_base_step_p95_ms": 146.44896998943295,
+            "peak_worker_rss_mb": 267.3828125
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.21696698798294833,
+            "conditional_completed_delay_s": 268.1154755784061,
+            "maximum_pending": 1189,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 1062.6000000000001,
+            "worst_decision_p95_ms": 611.6084000095725,
+            "worst_base_step_p95_ms": 135.7986900024116,
+            "peak_worker_rss_mb": 267.78515625
+          },
+          {
+            "category": "load",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.2210699874170174,
+            "conditional_completed_delay_s": 263.25272555205044,
+            "maximum_pending": 1189,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 1087.6000000000004,
+            "worst_decision_p95_ms": 607.3931199964136,
+            "worst_base_step_p95_ms": 134.64472498599207,
+            "peak_worker_rss_mb": 342.06640625
+          },
+          {
+            "category": "burst",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.8826291079812206,
+            "conditional_completed_delay_s": 144.7255585106383,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 142.79999999999998,
+            "worst_decision_p95_ms": 44.30291999015028,
+            "worst_base_step_p95_ms": 21.30544498650124,
+            "peak_worker_rss_mb": 317.81640625
+          },
+          {
+            "category": "lifecycle",
+            "area": "trinity",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 30,
+            "mean_completion_fraction": 0.07238095238095238,
+            "conditional_completed_delay_s": 15.156184210526318,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 30,
+            "peak_queue_pcu": 7.1,
+            "worst_decision_p95_ms": 11.985974975686986,
+            "worst_base_step_p95_ms": 2.594094992673489,
+            "peak_worker_rss_mb": 264.67578125
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "trinity",
+            "controller": "hold_phase",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.9665871121718377,
+            "conditional_completed_delay_s": 144.18081481481482,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 158.9,
+            "worst_decision_p95_ms": 17.44070501154055,
+            "worst_base_step_p95_ms": 16.36763500864617,
+            "peak_worker_rss_mb": 242.125
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "trinity",
+            "controller": "switch_storm",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.8926014319809069,
+            "conditional_completed_delay_s": 86.8975935828877,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 81.0,
+            "worst_decision_p95_ms": 16.15656500944169,
+            "worst_base_step_p95_ms": 15.335889998823403,
+            "peak_worker_rss_mb": 241.37109375
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.054214998090173994,
+            "peak_worker_rss_mb": 238.0
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.07925501995487137,
+            "peak_worker_rss_mb": 237.76953125
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.07286499749170613,
+            "peak_worker_rss_mb": 313.171875
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 23.38223880597015,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 7.5,
+            "worst_decision_p95_ms": 13.804975013772486,
+            "worst_base_step_p95_ms": 2.759379989583976,
+            "peak_worker_rss_mb": 239.53515625
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 23.38223880597015,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 7.5,
+            "worst_decision_p95_ms": 14.521115001116414,
+            "worst_base_step_p95_ms": 2.852940003504045,
+            "peak_worker_rss_mb": 238.9921875
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 23.38223880597015,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 7.5,
+            "worst_decision_p95_ms": 13.26079001155449,
+            "worst_base_step_p95_ms": 2.5290799938375126,
+            "peak_worker_rss_mb": 315.73046875
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9726654120984017,
+            "conditional_completed_delay_s": 75.06029530201342,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 27.2,
+            "worst_decision_p95_ms": 54.562825011089444,
+            "worst_base_step_p95_ms": 11.994470002537128,
+            "peak_worker_rss_mb": 241.90625
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9726654120984017,
+            "conditional_completed_delay_s": 75.06029530201342,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 27.2,
+            "worst_decision_p95_ms": 53.652449991204776,
+            "worst_base_step_p95_ms": 11.380264986655671,
+            "peak_worker_rss_mb": 241.41015625
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9726654120984017,
+            "conditional_completed_delay_s": 75.06029530201342,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 27.2,
+            "worst_decision_p95_ms": 51.85205000452697,
+            "worst_base_step_p95_ms": 11.031740004546009,
+            "peak_worker_rss_mb": 317.1953125
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9129126901712572,
+            "conditional_completed_delay_s": 74.6305994358251,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 81.1,
+            "worst_decision_p95_ms": 120.35522500082152,
+            "worst_base_step_p95_ms": 25.9015000105137,
+            "peak_worker_rss_mb": 245.96484375
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9042344525210568,
+            "conditional_completed_delay_s": 74.73900355871885,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 81.1,
+            "worst_decision_p95_ms": 176.32974998559803,
+            "worst_base_step_p95_ms": 41.96458500955487,
+            "peak_worker_rss_mb": 246.375
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 0.9042344525210568,
+            "conditional_completed_delay_s": 74.73900355871885,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 81.1,
+            "worst_decision_p95_ms": 226.30774999561254,
+            "worst_base_step_p95_ms": 48.108584979490836,
+            "peak_worker_rss_mb": 321.171875
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.7624808289314148,
+            "conditional_completed_delay_s": 129.8513446475196,
+            "maximum_pending": 2,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 122.2,
+            "worst_decision_p95_ms": 589.2291249838308,
+            "worst_base_step_p95_ms": 121.90960001898927,
+            "peak_worker_rss_mb": 251.90234375
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.7624808289314148,
+            "conditional_completed_delay_s": 129.8513446475196,
+            "maximum_pending": 2,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 122.2,
+            "worst_decision_p95_ms": 577.7839249858516,
+            "worst_base_step_p95_ms": 121.86390000570098,
+            "peak_worker_rss_mb": 250.9453125
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.7624808289314148,
+            "conditional_completed_delay_s": 129.8513446475196,
+            "maximum_pending": 2,
+            "collision_episodes": 2,
+            "teleport_episodes": 1,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 122.2,
+            "worst_decision_p95_ms": 573.7151500143227,
+            "worst_base_step_p95_ms": 118.93287998100277,
+            "peak_worker_rss_mb": 325.71484375
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.42479154375204453,
+            "conditional_completed_delay_s": 157.99852307692308,
+            "maximum_pending": 107,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 207.70000000000002,
+            "worst_decision_p95_ms": 1729.8576250104816,
+            "worst_base_step_p95_ms": 356.63846500974614,
+            "peak_worker_rss_mb": 265.11328125
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.42479154375204453,
+            "conditional_completed_delay_s": 157.99852307692308,
+            "maximum_pending": 107,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 207.70000000000002,
+            "worst_decision_p95_ms": 1705.2065999960178,
+            "worst_base_step_p95_ms": 356.75990499294124,
+            "peak_worker_rss_mb": 264.99609375
+          },
+          {
+            "category": "load",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.42479154375204453,
+            "conditional_completed_delay_s": 157.99852307692308,
+            "maximum_pending": 107,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 207.70000000000002,
+            "worst_decision_p95_ms": 1777.7577000088058,
+            "worst_base_step_p95_ms": 371.1134500001208,
+            "peak_worker_rss_mb": 339.9609375
+          },
+          {
+            "category": "burst",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.9873417721518988,
+            "conditional_completed_delay_s": 61.990153846153845,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 44.699999999999996,
+            "worst_decision_p95_ms": 165.70399999181973,
+            "worst_base_step_p95_ms": 34.160240000346676,
+            "peak_worker_rss_mb": 318.0859375
+          },
+          {
+            "category": "lifecycle",
+            "area": "domlur",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 30,
+            "mean_completion_fraction": 0.15982905982905984,
+            "conditional_completed_delay_s": 11.641657754010696,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 30,
+            "peak_queue_pcu": 3.0,
+            "worst_decision_p95_ms": 20.98621999466559,
+            "worst_base_step_p95_ms": 3.6302100197644904,
+            "peak_worker_rss_mb": 264.0
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "domlur",
+            "controller": "hold_phase",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 42.28695767195767,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 39.7,
+            "worst_decision_p95_ms": 23.355590004939586,
+            "worst_base_step_p95_ms": 22.358784996322353,
+            "peak_worker_rss_mb": 241.32421875
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "domlur",
+            "controller": "switch_storm",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 45.746931216931216,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 31.499999999999996,
+            "worst_decision_p95_ms": 22.161604999564588,
+            "worst_base_step_p95_ms": 21.286610006063704,
+            "peak_worker_rss_mb": 241.1015625
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.1952750142663716,
+            "peak_worker_rss_mb": 240.921875
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.10179501405218591,
+            "peak_worker_rss_mb": 240.6953125
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": null,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 0.0,
+            "worst_decision_p95_ms": 0.0,
+            "worst_base_step_p95_ms": 0.10342500027036293,
+            "peak_worker_rss_mb": 314.46484375
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 21.199945652173913,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 7.5,
+            "worst_decision_p95_ms": 25.281079999695066,
+            "worst_base_step_p95_ms": 4.44126002403209,
+            "peak_worker_rss_mb": 241.90234375
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 21.199945652173913,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 7.5,
+            "worst_decision_p95_ms": 30.21587000112049,
+            "worst_base_step_p95_ms": 5.346759989333804,
+            "peak_worker_rss_mb": 241.42578125
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 21.199945652173913,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 7.5,
+            "worst_decision_p95_ms": 26.052774989511814,
+            "worst_base_step_p95_ms": 4.446930007543414,
+            "peak_worker_rss_mb": 316.5703125
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 33.845083226632525,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 22.400000000000002,
+            "worst_decision_p95_ms": 97.41943000553874,
+            "worst_base_step_p95_ms": 19.290719983109735,
+            "peak_worker_rss_mb": 244.1015625
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 33.845083226632525,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 22.400000000000002,
+            "worst_decision_p95_ms": 100.70337000943255,
+            "worst_base_step_p95_ms": 19.611539994366467,
+            "peak_worker_rss_mb": 244.16015625
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 33.845083226632525,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 22.400000000000002,
+            "worst_decision_p95_ms": 105.48522499448154,
+            "worst_base_step_p95_ms": 19.80916000175057,
+            "peak_worker_rss_mb": 318.4765625
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 92.65937989556137,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 82.39999999999999,
+            "worst_decision_p95_ms": 229.61926999560086,
+            "worst_base_step_p95_ms": 44.60723999363836,
+            "peak_worker_rss_mb": 246.85546875
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 92.65937989556137,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 82.39999999999999,
+            "worst_decision_p95_ms": 233.38107999006752,
+            "worst_base_step_p95_ms": 45.866890010074705,
+            "peak_worker_rss_mb": 248.19921875
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 2,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 92.65937989556137,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 82.39999999999999,
+            "worst_decision_p95_ms": 228.67517000122461,
+            "worst_base_step_p95_ms": 45.46037999534746,
+            "peak_worker_rss_mb": 322.40234375
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.845206919802773,
+            "conditional_completed_delay_s": 176.17103686635946,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 145.79999999999998,
+            "worst_decision_p95_ms": 568.0695699964417,
+            "worst_base_step_p95_ms": 111.42744498356478,
+            "peak_worker_rss_mb": 254.2890625
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.845206919802773,
+            "conditional_completed_delay_s": 176.17103686635946,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 145.79999999999998,
+            "worst_decision_p95_ms": 574.1268400102854,
+            "worst_base_step_p95_ms": 113.26719499193132,
+            "peak_worker_rss_mb": 253.84375
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 2,
+            "mean_completion_fraction": 0.845206919802773,
+            "conditional_completed_delay_s": 176.17103686635946,
+            "maximum_pending": 0,
+            "collision_episodes": 2,
+            "teleport_episodes": 0,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 145.79999999999998,
+            "worst_decision_p95_ms": 573.0256299924804,
+            "worst_base_step_p95_ms": 112.82159499824047,
+            "peak_worker_rss_mb": 327.9609375
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.48892931866020906,
+            "conditional_completed_delay_s": 149.3908374875374,
+            "maximum_pending": 236,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 238.0,
+            "worst_decision_p95_ms": 576.7623699925025,
+            "worst_base_step_p95_ms": 114.55368501337941,
+            "peak_worker_rss_mb": 267.1875
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "message_maxp",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.48892931866020906,
+            "conditional_completed_delay_s": 149.3908374875374,
+            "maximum_pending": 236,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 238.0,
+            "worst_decision_p95_ms": 564.6120200006408,
+            "worst_base_step_p95_ms": 114.56799500592751,
+            "peak_worker_rss_mb": 267.28125
+          },
+          {
+            "category": "load",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 2,
+            "mean_completion_fraction": 0.48892931866020906,
+            "conditional_completed_delay_s": 149.3908374875374,
+            "maximum_pending": 236,
+            "collision_episodes": 2,
+            "teleport_episodes": 2,
+            "undrained_episodes": 2,
+            "peak_queue_pcu": 238.0,
+            "worst_decision_p95_ms": 548.7238699817681,
+            "worst_base_step_p95_ms": 109.68629001581576,
+            "peak_worker_rss_mb": 340.484375
+          },
+          {
+            "category": "burst",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 62.75335106382979,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 28.6,
+            "worst_decision_p95_ms": 67.969485015783,
+            "worst_base_step_p95_ms": 13.498375011840835,
+            "peak_worker_rss_mb": 319.5
+          },
+          {
+            "category": "lifecycle",
+            "area": "silk_board",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 0.25,
+            "episodes": 30,
+            "mean_completion_fraction": 0.09047619047619047,
+            "conditional_completed_delay_s": 14.659789473684212,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 30,
+            "peak_queue_pcu": 2.5,
+            "worst_decision_p95_ms": 10.757905000355095,
+            "worst_base_step_p95_ms": 1.7622899977141058,
+            "peak_worker_rss_mb": 266.36328125
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "silk_board",
+            "controller": "hold_phase",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 39.65422043010753,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 34.900000000000006,
+            "worst_decision_p95_ms": 8.431599999312311,
+            "worst_base_step_p95_ms": 8.006749994819984,
+            "peak_worker_rss_mb": 243.81640625
+          },
+          {
+            "category": "adversarial_controller",
+            "area": "silk_board",
+            "controller": "switch_storm",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 34.251989247311826,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 12.8,
+            "worst_decision_p95_ms": 7.788650007569231,
+            "worst_base_step_p95_ms": 7.492749995435588,
+            "peak_worker_rss_mb": 243.7734375
+          },
+          {
+            "category": "message_fallback_control",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 1,
+            "mean_completion_fraction": 0.792147806004619,
+            "conditional_completed_delay_s": 59.23591836734695,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 41.7,
+            "worst_decision_p95_ms": 65.98275000578724,
+            "worst_base_step_p95_ms": 19.912450006813742,
+            "peak_worker_rss_mb": 250.01171875
+          },
+          {
+            "category": "message",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": "drop",
+            "demand_multiplier": 2,
+            "episodes": 1,
+            "mean_completion_fraction": 0.792147806004619,
+            "conditional_completed_delay_s": 59.23591836734695,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 41.7,
+            "worst_decision_p95_ms": 65.2179500029888,
+            "worst_base_step_p95_ms": 17.516169986629393,
+            "peak_worker_rss_mb": 251.0625
+          },
+          {
+            "category": "message",
+            "area": "old_airport_road",
+            "controller": "message_maxp",
+            "message_fault": "stale",
+            "demand_multiplier": 2,
+            "episodes": 1,
+            "mean_completion_fraction": 0.792147806004619,
+            "conditional_completed_delay_s": 59.23591836734695,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 41.7,
+            "worst_decision_p95_ms": 65.04027500341181,
+            "worst_base_step_p95_ms": 19.29690997931175,
+            "peak_worker_rss_mb": 249.5703125
+          },
+          {
+            "category": "message",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": "duplicate",
+            "demand_multiplier": 2,
+            "episodes": 1,
+            "mean_completion_fraction": 0.8452655889145496,
+            "conditional_completed_delay_s": 59.03863387978142,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 41.7,
+            "worst_decision_p95_ms": 62.71989997912897,
+            "worst_base_step_p95_ms": 19.11784501571674,
+            "peak_worker_rss_mb": 324.26171875
+          },
+          {
+            "category": "ambulance",
+            "area": "corridor4",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 12,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 29.575625,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 3.0,
+            "worst_decision_p95_ms": 5.994034984905739,
+            "worst_base_step_p95_ms": 0.41609999316278834,
+            "peak_worker_rss_mb": 312.671875
+          },
+          {
+            "category": "message",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": "storm",
+            "demand_multiplier": 2,
+            "episodes": 1,
+            "mean_completion_fraction": 0.8406466512702079,
+            "conditional_completed_delay_s": 67.15032967032967,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 49.2,
+            "worst_decision_p95_ms": 92.54135000810493,
+            "worst_base_step_p95_ms": 19.53317998268176,
+            "peak_worker_rss_mb": 324.5625
+          },
+          {
+            "category": "ambulance",
+            "area": "corridor4",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 12,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 167.83472408026753,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 178.5,
+            "worst_decision_p95_ms": 44.11103501042817,
+            "worst_base_step_p95_ms": 7.883495000714902,
+            "peak_worker_rss_mb": 313.79296875
+          },
+          {
+            "category": "ambulance",
+            "area": "corridor4",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 3,
+            "episodes": 12,
+            "mean_completion_fraction": 0.8964501894664731,
+            "conditional_completed_delay_s": 372.69844224422445,
+            "maximum_pending": 17,
+            "collision_episodes": 5,
+            "teleport_episodes": 12,
+            "undrained_episodes": 12,
+            "peak_queue_pcu": 581.1,
+            "worst_decision_p95_ms": 126.73722500767329,
+            "worst_base_step_p95_ms": 28.246660000877455,
+            "peak_worker_rss_mb": 320.3203125
+          },
+          {
+            "category": "soak",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 2,
+            "episodes": 1,
+            "mean_completion_fraction": 0.953836289805514,
+            "conditional_completed_delay_s": 507.7610127716782,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 356.00000000000006,
+            "worst_decision_p95_ms": 402.8223999834154,
+            "worst_base_step_p95_ms": 79.23477998556335,
+            "peak_worker_rss_mb": 336.5234375
+          },
+          {
+            "category": "blocker",
+            "area": "corridor4",
+            "controller": "switch_storm",
+            "message_fault": null,
+            "demand_multiplier": 0,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 237.23,
+            "maximum_pending": 0,
+            "collision_episodes": 0,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 3.0,
+            "worst_decision_p95_ms": 0.3413000056752935,
+            "worst_base_step_p95_ms": 0.1219899975694716,
+            "peak_worker_rss_mb": 234.75
+          },
+          {
+            "category": "perf_sequential",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 4,
+            "mean_completion_fraction": 0.36681222707423583,
+            "conditional_completed_delay_s": 36.72345238095238,
+            "maximum_pending": 0,
+            "collision_episodes": 4,
+            "teleport_episodes": 0,
+            "undrained_episodes": 4,
+            "peak_queue_pcu": 23.2,
+            "worst_decision_p95_ms": 27.712549992429558,
+            "worst_base_step_p95_ms": 8.143205005035268,
+            "peak_worker_rss_mb": 248.78515625
+          },
+          {
+            "category": "perf_parallel",
+            "area": "old_airport_road",
+            "controller": "maxp",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 4,
+            "mean_completion_fraction": 0.36681222707423583,
+            "conditional_completed_delay_s": 36.72345238095238,
+            "maximum_pending": 0,
+            "collision_episodes": 4,
+            "teleport_episodes": 0,
+            "undrained_episodes": 4,
+            "peak_queue_pcu": 23.2,
+            "worst_decision_p95_ms": 41.53960000257939,
+            "worst_base_step_p95_ms": 9.563490000437014,
+            "peak_worker_rss_mb": 249.140625
+          }
+        ],
+        "coverage": {
+          "blocked_junction_exercised": true,
+          "fallback_checks": [
+            {
+              "fault": "drop",
+              "physical_outcome_matches_local": true
+            },
+            {
+              "fault": "stale",
+              "physical_outcome_matches_local": true
+            }
+          ],
+          "concurrency_preserves_outcomes": true,
+          "positive_load_cases_with_no_scheduled_traffic": [],
+          "expected_rejections_missing": []
+        },
+        "lifecycle": [
+          {
+            "id": "038_lifecycle_old_airport_road",
+            "cycles": 30,
+            "first_rss_mb": 245.6640625,
+            "last_rss_mb": 272.109375,
+            "range_mb": 29.46484375,
+            "note": "Observed working-set trend, not a proof of leak absence"
+          },
+          {
+            "id": "079_lifecycle_trinity",
+            "cycles": 30,
+            "first_rss_mb": 238.77734375,
+            "last_rss_mb": 264.3671875,
+            "range_mb": 25.59765625,
+            "note": "Observed working-set trend, not a proof of leak absence"
+          },
+          {
+            "id": "120_lifecycle_domlur",
+            "cycles": 30,
+            "first_rss_mb": 238.3125,
+            "last_rss_mb": 263.69921875,
+            "range_mb": 25.38671875,
+            "note": "Observed working-set trend, not a proof of leak absence"
+          },
+          {
+            "id": "161_lifecycle_silk_board",
+            "cycles": 30,
+            "first_rss_mb": 240.9453125,
+            "last_rss_mb": 261.26953125,
+            "range_mb": 24.2890625,
+            "note": "Observed working-set trend, not a proof of leak absence"
+          }
+        ],
+        "ambulance_pairs": [
+          {
+            "pattern": "opposing",
+            "load": 0,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E": [
+                146.0,
+                146.0
+              ],
+              "emergency_W": [
+                147.0,
+                147.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": 0,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "opposing",
+            "load": 0,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E": [
+                147.0,
+                147.0
+              ],
+              "emergency_W": [
+                147.0,
+                147.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": 0,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "opposing",
+            "load": 1,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E": [
+                303.0,
+                162.0
+              ],
+              "emergency_W": [
+                224.0,
+                126.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -7690.700000000001,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.7333333333333333,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "opposing",
+            "load": 1,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E": [
+                228.0,
+                117.0
+              ],
+              "emergency_W": [
+                196.0,
+                152.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -328.64999999999986,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "opposing",
+            "load": 3,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E": [
+                474.0,
+                255.0
+              ],
+              "emergency_W": [
+                352.0,
+                190.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -59285.69,
+            "ordinary_cost_censored": true,
+            "recovery_minutes": 1.4666666666666666,
+            "collisions_off_on": [
+              1,
+              2
+            ],
+            "teleports_off_on": [
+              8,
+              5
+            ]
+          },
+          {
+            "pattern": "opposing",
+            "load": 3,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E": [
+                437.0,
+                252.0
+              ],
+              "emergency_W": [
+                335.0,
+                167.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -43325.94,
+            "ordinary_cost_censored": true,
+            "recovery_minutes": 0.5333333333333333,
+            "collisions_off_on": [
+              2,
+              0
+            ],
+            "teleports_off_on": [
+              5,
+              3
+            ]
+          },
+          {
+            "pattern": "convoy",
+            "load": 0,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E0": [
+                147.0,
+                147.0
+              ],
+              "emergency_E1": [
+                137.0,
+                137.0
+              ],
+              "emergency_E2": [
+                129.0,
+                129.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": 0,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "convoy",
+            "load": 0,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E0": [
+                147.0,
+                147.0
+              ],
+              "emergency_E1": [
+                136.0,
+                136.0
+              ],
+              "emergency_E2": [
+                129.0,
+                129.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": 0,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "convoy",
+            "load": 1,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E0": [
+                292.0,
+                144.0
+              ],
+              "emergency_E1": [
+                240.0,
+                143.0
+              ],
+              "emergency_E2": [
+                328.0,
+                127.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -5102.900000000001,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 1.8833333333333333,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "convoy",
+            "load": 1,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E0": [
+                220.0,
+                123.0
+              ],
+              "emergency_E1": [
+                242.0,
+                122.0
+              ],
+              "emergency_E2": [
+                282.0,
+                136.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -2123.42,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 1.35,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "convoy",
+            "load": 3,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E0": [
+                487.0,
+                253.0
+              ],
+              "emergency_E1": [
+                535.0,
+                260.0
+              ],
+              "emergency_E2": [
+                525.0,
+                246.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -41708.59,
+            "ordinary_cost_censored": true,
+            "recovery_minutes": 0.23333333333333334,
+            "collisions_off_on": [
+              1,
+              0
+            ],
+            "teleports_off_on": [
+              2,
+              4
+            ]
+          },
+          {
+            "pattern": "convoy",
+            "load": 3,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E0": [
+                489.0,
+                257.0
+              ],
+              "emergency_E1": [
+                484.0,
+                253.0
+              ],
+              "emergency_E2": [
+                598.0,
+                253.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -45152.61,
+            "ordinary_cost_censored": true,
+            "recovery_minutes": 0.13333333333333333,
+            "collisions_off_on": [
+              1,
+              0
+            ],
+            "teleports_off_on": [
+              8,
+              1
+            ]
+          },
+          {
+            "pattern": "mixed",
+            "load": 0,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E": [
+                134.0,
+                134.0
+              ],
+              "emergency_W": [
+                147.0,
+                116.0
+              ],
+              "emergency_T": [
+                82.0,
+                43.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": 0,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "mixed",
+            "load": 0,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E": [
+                134.0,
+                134.0
+              ],
+              "emergency_W": [
+                147.0,
+                116.0
+              ],
+              "emergency_T": [
+                82.0,
+                42.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": 0,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "mixed",
+            "load": 1,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E": [
+                343.0,
+                184.0
+              ],
+              "emergency_W": [
+                224.0,
+                153.0
+              ],
+              "emergency_T": [
+                454.0,
+                85.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -7792.43,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.0,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "mixed",
+            "load": 1,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E": [
+                228.0,
+                119.0
+              ],
+              "emergency_W": [
+                196.0,
+                159.0
+              ],
+              "emergency_T": [
+                578.0,
+                85.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -10215.210000000001,
+            "ordinary_cost_censored": false,
+            "recovery_minutes": 0.8333333333333334,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              0,
+              0
+            ]
+          },
+          {
+            "pattern": "mixed",
+            "load": 3,
+            "seed": 4501,
+            "durations_off_on_s": {
+              "emergency_E": [
+                478.0,
+                389.0
+              ],
+              "emergency_W": [
+                354.0,
+                182.0
+              ],
+              "emergency_T": [
+                1351.0,
+                312.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": 39774.770000000004,
+            "ordinary_cost_censored": true,
+            "recovery_minutes": 0.38333333333333336,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              1,
+              6
+            ]
+          },
+          {
+            "pattern": "mixed",
+            "load": 3,
+            "seed": 4502,
+            "durations_off_on_s": {
+              "emergency_E": [
+                440.0,
+                356.0
+              ],
+              "emergency_W": [
+                326.0,
+                187.0
+              ],
+              "emergency_T": [
+                1331.0,
+                283.0
+              ]
+            },
+            "ordinary_extra_time_loss_s": -20991.94,
+            "ordinary_cost_censored": true,
+            "recovery_minutes": 1.9333333333333333,
+            "collisions_off_on": [
+              0,
+              0
+            ],
+            "teleports_off_on": [
+              7,
+              5
+            ]
+          }
+        ],
+        "execution": {
+          "batch_timings": {
+            "main": {
+              "new_jobs": 208,
+              "workers": 3,
+              "wall_seconds": 2839.801342599996
+            },
+            "perf_sequential": {
+              "new_jobs": 4,
+              "workers": 1,
+              "wall_seconds": 22.85268080001697
+            },
+            "perf_parallel": {
+              "new_jobs": 4,
+              "workers": 3,
+              "wall_seconds": 14.315535200003069
+            }
+          },
+          "changed_inputs": []
+        },
+        "runtime": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "logical_cpus": 12,
+          "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+          "packages": {
+            "libsumo": "1.29.0",
+            "traci": "1.29.0",
+            "eclipse-sumo": "1.29.0",
+            "stable_baselines3": "2.9.2",
+            "torch": "2.15.0",
+            "numpy": "2.5.5",
+            "gymnasium": "1.4.0"
+          }
+        },
+        "limitations": [
+          "Finite campaign, not every possible test or deployment certification",
+          "Demand multipliers refer to provisional scenario demand, not measured road capacity",
+          "Message storms inject in-memory messages, not real network traffic",
+          "Decision latency includes instrumentation; the scaling sample includes process startup and is not an inference-only benchmark",
+          "Conditional completed-trip delays and censored ambulance costs are not all-trip performance claims",
+          "Working-set observations and a four-job scaling sample do not prove leak absence or a production SLA"
+        ]
+      }
+    },
+    {
+      "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\9ab0e4fbce48",
+      "summary": {
+        "expected_workers": 12,
+        "finished_workers": 12,
+        "software_failures": [],
+        "all_software_checks_passed": true,
+        "total_episodes": 12,
+        "expected_input_rejections": [],
+        "monitored_ticks": 10415,
+        "load_table": [
+          {
+            "category": "random_rule_storm",
+            "area": "old_airport_road",
+            "controller": "random",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.801980198019802,
+            "conditional_completed_delay_s": 52.71185185185185,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 16.1,
+            "worst_decision_p95_ms": 30.176274995028507,
+            "worst_base_step_p95_ms": 7.546234996698329,
+            "peak_worker_rss_mb": 263.015625
+          },
+          {
+            "category": "third_model_overload",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 1,
+            "mean_completion_fraction": 0.7430875576036866,
+            "conditional_completed_delay_s": 99.34978294573644,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 163.8,
+            "worst_decision_p95_ms": 155.46977499616332,
+            "worst_base_step_p95_ms": 37.03466001024935,
+            "peak_worker_rss_mb": 340.91015625
+          },
+          {
+            "category": "third_model_overload",
+            "area": "old_airport_road",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 1,
+            "mean_completion_fraction": 0.38357705286839144,
+            "conditional_completed_delay_s": 158.01387096774192,
+            "maximum_pending": 4,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 289.4,
+            "worst_decision_p95_ms": 403.8515250067576,
+            "worst_base_step_p95_ms": 107.66721001418773,
+            "peak_worker_rss_mb": 350.4609375
+          },
+          {
+            "category": "third_model_overload",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 1,
+            "mean_completion_fraction": 0.4248440158820193,
+            "conditional_completed_delay_s": 241.15654205607476,
+            "maximum_pending": 144,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 732.2,
+            "worst_decision_p95_ms": 333.897689996229,
+            "worst_base_step_p95_ms": 93.90471499355044,
+            "peak_worker_rss_mb": 341.859375
+          },
+          {
+            "category": "random_rule_storm",
+            "area": "trinity",
+            "controller": "random",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 0.978021978021978,
+            "conditional_completed_delay_s": 136.65770786516853,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 135.5,
+            "worst_decision_p95_ms": 42.22929499228491,
+            "worst_base_step_p95_ms": 16.838480009755585,
+            "peak_worker_rss_mb": 255.765625
+          },
+          {
+            "category": "third_model_overload",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 1,
+            "mean_completion_fraction": 0.6904290429042904,
+            "conditional_completed_delay_s": 132.5155449330784,
+            "maximum_pending": 1,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 156.20000000000002,
+            "worst_decision_p95_ms": 273.5345750115812,
+            "worst_base_step_p95_ms": 56.72953999892343,
+            "peak_worker_rss_mb": 339.90625
+          },
+          {
+            "category": "random_rule_storm",
+            "area": "domlur",
+            "controller": "random",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 33.137952127659574,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 23.400000000000002,
+            "worst_decision_p95_ms": 99.30378999706569,
+            "worst_base_step_p95_ms": 22.83363999449646,
+            "peak_worker_rss_mb": 255.72265625
+          },
+          {
+            "category": "third_model_overload",
+            "area": "trinity",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 1,
+            "mean_completion_fraction": 0.1554945054945055,
+            "conditional_completed_delay_s": 250.68305653710246,
+            "maximum_pending": 1358,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 1134.1000000000001,
+            "worst_decision_p95_ms": 574.8020849816386,
+            "worst_base_step_p95_ms": 153.85323500522642,
+            "peak_worker_rss_mb": 356.15234375
+          },
+          {
+            "category": "third_model_overload",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 4,
+            "episodes": 1,
+            "mean_completion_fraction": 0.874830852503383,
+            "conditional_completed_delay_s": 157.23412219644237,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 128.4,
+            "worst_decision_p95_ms": 303.6558849911671,
+            "worst_base_step_p95_ms": 59.07571000570897,
+            "peak_worker_rss_mb": 341.6328125
+          },
+          {
+            "category": "random_rule_storm",
+            "area": "silk_board",
+            "controller": "random",
+            "message_fault": null,
+            "demand_multiplier": 1,
+            "episodes": 1,
+            "mean_completion_fraction": 1.0,
+            "conditional_completed_delay_s": 31.16271317829457,
+            "maximum_pending": 0,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 0,
+            "peak_queue_pcu": 24.6,
+            "worst_decision_p95_ms": 37.23691001359838,
+            "worst_base_step_p95_ms": 7.929750016774051,
+            "peak_worker_rss_mb": 258.14453125
+          },
+          {
+            "category": "third_model_overload",
+            "area": "domlur",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 1,
+            "mean_completion_fraction": 0.36175040518638574,
+            "conditional_completed_delay_s": 144.96569892473119,
+            "maximum_pending": 118,
+            "collision_episodes": 1,
+            "teleport_episodes": 1,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 261.2,
+            "worst_decision_p95_ms": 798.385625006631,
+            "worst_base_step_p95_ms": 188.01709500694412,
+            "peak_worker_rss_mb": 352.875
+          },
+          {
+            "category": "third_model_overload",
+            "area": "silk_board",
+            "controller": "ppo",
+            "message_fault": null,
+            "demand_multiplier": 8,
+            "episodes": 1,
+            "mean_completion_fraction": 0.5475357710651828,
+            "conditional_completed_delay_s": 184.09972706155637,
+            "maximum_pending": 172,
+            "collision_episodes": 1,
+            "teleport_episodes": 0,
+            "undrained_episodes": 1,
+            "peak_queue_pcu": 273.90000000000003,
+            "worst_decision_p95_ms": 470.6044050049968,
+            "worst_base_step_p95_ms": 95.06873001228085,
+            "peak_worker_rss_mb": 355.35546875
+          }
+        ],
+        "coverage": {
+          "blocked_junction_exercised": false,
+          "fallback_checks": [],
+          "concurrency_preserves_outcomes": null,
+          "positive_load_cases_with_no_scheduled_traffic": [],
+          "expected_rejections_missing": []
+        },
+        "lifecycle": [],
+        "ambulance_pairs": [],
+        "execution": {
+          "batch_timings": {
+            "main": {
+              "new_jobs": 12,
+              "workers": 3,
+              "wall_seconds": 200.49853700000676
+            },
+            "perf_sequential": {
+              "new_jobs": 0,
+              "workers": 1,
+              "wall_seconds": 6.089999806135893e-05
+            },
+            "perf_parallel": {
+              "new_jobs": 0,
+              "workers": 3,
+              "wall_seconds": 1.3300013961270452e-05
+            }
+          },
+          "changed_inputs": []
+        },
+        "runtime": null,
+        "limitations": [
+          "Finite campaign, not every possible test or deployment certification",
+          "Demand multipliers refer to provisional scenario demand, not measured road capacity",
+          "Message storms inject in-memory messages, not real network traffic",
+          "Decision latency includes instrumentation; the scaling sample includes process startup and is not an inference-only benchmark",
+          "Conditional completed-trip delays and censored ambulance costs are not all-trip performance claims",
+          "Working-set observations and a four-job scaling sample do not prove leak absence or a production SLA"
+        ]
+      }
+    }
+  ],
+  "original_worker_attempts": 228,
+  "original_worker_results": 226,
+  "completed_original_episodes": 340,
+  "original_software_failures": [
+    {
+      "campaign": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26",
+      "id": "078_soak_trinity",
+      "error": "No worker result",
+      "log": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\078_soak_trinity\\run.log"
+    },
+    {
+      "campaign": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26",
+      "id": "119_soak_domlur",
+      "error": "No worker result",
+      "log": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\119_soak_domlur\\run.log"
+    }
+  ],
+  "original_ticks": 197722,
+  "collision_episodes": 139,
+  "teleport_episodes": 76,
+  "undrained_episodes": 254,
+  "timeout_retests": [
+    {
+      "id": "078_soak_trinity",
+      "original_budget_s": 600,
+      "retry_budget_s": 1200,
+      "serial_retry": true,
+      "return_code": 1,
+      "wall_seconds": 20.95299910000176,
+      "software_passed": false,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\retests\\078_soak_trinity\\result.json",
+      "note": "An extended serial retry does not erase the original concurrent-budget timeout",
+      "error": {
+        "type": "PermissionError",
+        "message": "[WinError 5] Access is denied: 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json.tmp' -> 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json'",
+        "traceback": "Traceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py\", line 147, in main\n    obs, reward, terminated, truncated, _ = env.step(action)\n                                            ^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py\", line 69, in step\n    _, reward, terminated, truncated, info = self.corridor.step(self.choices)\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py\", line 181, in step\n    self._sim_step()\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_retest_worker.py\", line 23, in step\n    write_json(spec_path.parent/'live.json',dict(simulation_time_s=self.corridor.t,\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\run_final_part_b.py\", line 28, in write_json\n    temporary.replace(path)\n  File \"C:\\Users\\vimal\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py\", line 1376, in replace\n    os.replace(self, target)\nPermissionError: [WinError 5] Access is denied: 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json.tmp' -> 'E:\\\\final yr project\\\\zorvik-plume-7q\\\\code\\\\experiments\\\\results\\\\brutal_part_b\\\\7d5ab1606c26\\\\retests\\\\078_soak_trinity\\\\live.json'\n"
+      },
+      "completed_episodes": 0,
+      "process_budget_passed": false,
+      "attempt_passed": false
+    },
+    {
+      "id": "119_soak_domlur",
+      "original_budget_s": 600,
+      "retry_budget_s": 1200,
+      "serial_retry": true,
+      "return_code": 0,
+      "wall_seconds": 975.0057507000165,
+      "software_passed": true,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\retests\\119_soak_domlur\\result.json",
+      "note": "An extended serial retry does not erase the original concurrent-budget timeout",
+      "error": null,
+      "completed_episodes": 1,
+      "process_budget_passed": true,
+      "attempt_passed": true
+    },
+    {
+      "id": "078_soak_trinity",
+      "original_budget_s": 600,
+      "retry_budget_s": 1200,
+      "serial_retry": true,
+      "return_code": -1,
+      "wall_seconds": 2626.0818832000077,
+      "software_passed": true,
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\retests_observer_fixed\\078_soak_trinity\\result.json",
+      "note": "An extended serial retry does not erase the original concurrent-budget timeout",
+      "error": null,
+      "completed_episodes": 1,
+      "process_budget_passed": false,
+      "attempt_passed": false
+    }
+  ],
+  "restart_checks": [
+    {
+      "interruption_after_start_exercised": true,
+      "interrupted_return_code": 1,
+      "at_least_one_cycle_finished_before_interruption": true,
+      "restart_return_code": 0,
+      "restart_software_passed": true,
+      "recovered_cycles": 30,
+      "outcomes_match_clean_run": true,
+      "scope": "Clean restart from immutable inputs, not continuation of an interrupted simulation state"
+    }
+  ],
+  "performance": [
+    {
+      "campaign": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26",
+      "jobs_per_sample": 4,
+      "sequential_seconds": 22.85268080001697,
+      "parallel_seconds": 14.315535200003069,
+      "throughput_speedup": 1.5963553217355135,
+      "outcomes_match": true
+    }
+  ],
+  "latest_retry_verdicts": {
+    "078_soak_trinity": {
+      "software_passed": true,
+      "process_budget_passed": false,
+      "attempt_passed": false
+    },
+    "119_soak_domlur": {
+      "software_passed": true,
+      "process_budget_passed": true,
+      "attempt_passed": true
+    }
+  },
+  "completed_retry_episodes": 2,
+  "completed_restart_episodes": 30,
+  "campaign_inputs_changed_since_execution": {
+    "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26": [],
+    "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\9ab0e4fbce48": []
+  },
+  "engineering_validation": {
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\engineering_checks\\20261206T164155169521Z\\report.json",
+    "report": {
+      "started_utc": "20261206T164155169521Z",
+      "live": true,
+      "checks": [
+        {
+          "name": "unit_tests",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "area_preflight",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "width_transitions",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "short_junction_links",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "behavior_safety_audit",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "osm_sources",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "paths_old_airport_road",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "paths_trinity",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "paths_domlur",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "paths_silk_board",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "collision_triage",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "domlur_driving_models",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "domlur_rear_clearance",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "domlur_gap1",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "domlur_wait",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "domlur_local_wait",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "reduced_junction_probe",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "localized_wait_probe",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "localized_sham_control",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "junction_probes",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "ambulance_route_coverage",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "ambulance_traces",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "ppo_ambulance",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "calibration_packet",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "remaining_collision_cases",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "locked_scope_acceptance",
+          "exit_code": 0,
+          "passed": true
+        },
+        {
+          "name": "status",
+          "exit_code": 0,
+          "passed": true
+        }
+      ],
+      "requested_backend": "libsumo",
+      "interpretation": "Passing engineering checks does not establish collision-free operation or PPO benefit.",
+      "passed": true
+    },
+    "unit_tests": 50
+  },
+  "training_integration": [
+    {
+      "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_training\\f4d017e223fe\\report.json",
+      "report": {
+        "passed": true,
+        "timesteps": 256,
+        "optimizer_updates": 16,
+        "focus_junction_visits": {
+          "J1": 5,
+          "J2": 4,
+          "J3": 4,
+          "J4": 4
+        },
+        "finite_parameters": true,
+        "checkpoint_roundtrip": true,
+        "shared_evaluation_decisions": 64,
+        "gym_checks": [
+          "FocusLocalTrainingEnv",
+          "SharedLocalEnv"
+        ],
+        "limit": "Short integration check; does not establish convergence, model quality or collision-free traffic"
+      }
+    }
+  ],
+  "fixes": {
+    "scope": "Defects reproduced and fixed during the bounded Part B stress campaign",
+    "historical_results": "Earlier results remain tied to their original code hashes and are not rewritten as hardened-code evidence",
+    "findings": [
+      {
+        "id": "action-validation",
+        "before": "Fractional, string and wrongly shaped central PPO actions could be coerced into integer rule choices",
+        "fix": "Require a correctly shaped integer vector containing only rule 0 or 1",
+        "regression": "test_adversarial_inputs.AdversarialInputTests.test_malformed_actions_rejected_before_controller_access"
+      },
+      {
+        "id": "nonfinite-inputs",
+        "before": "Non-finite demand, drain, cutoff and message values could enter simulation or scoring",
+        "fix": "Reject non-finite values, reject invalid shell time steps and phase types, and produce truly empty zero-demand routes",
+        "regression": "tests/test_adversarial_inputs.py"
+      },
+      {
+        "id": "yellow-transition",
+        "before": "A stored yellow phase could retain a green movement before the shell forced all-red",
+        "fix": "Synthesize yellow for every currently served G/g movement before all-red",
+        "regression": "test_brutal_safety.BrutalSafetyTests.test_every_served_movement_gets_yellow_before_forced_allred"
+      },
+      {
+        "id": "single-green-maximum",
+        "before": "Signals with only one green phase could exceed maximum green; reproduced live in Old Airport Road and Trinity",
+        "fix": "Cycle through yellow and protected all-red before reopening the same green",
+        "regression": "test_brutal_safety.BrutalSafetyTests.test_single_green_program_still_has_a_hard_maximum"
+      },
+      {
+        "id": "recovery-nan",
+        "before": "NaN queue samples or infinite tolerances could be mistaken for successful queue recovery",
+        "fix": "Validate recovery parameters and queue samples before evaluating stability",
+        "regression": "tests/test_recovery.py"
+      }
+    ],
+    "before_evidence": [
+      "experiments/results/adversarial_before.log",
+      "experiments/results/brutal_part_b/ea1b4098a673/summary.json"
+    ],
+    "initial_repaired_smoke": "experiments/results/brutal_part_b/5cb997f1344c/summary.json",
+    "harness_findings": [
+      {
+        "id": "windows-live-observer-replacement",
+        "evidence": "experiments/results/brutal_part_b/7d5ab1606c26/retests/078_soak_trinity/result.json",
+        "before": "The added retry observer aborted a run when Windows denied replacement of live.json",
+        "fix": "Write immutable per-time progress snapshots and treat failure to replace the convenience live file as nonfatal",
+        "boundary": "This was an observer failure, not a reproduced controller invariant violation; original artifacts remain preserved"
+      }
+    ]
+  },
+  "verdict": "Finite software stress testing does not establish collision-free traffic or production readiness",
+  "limits": [
+    "Original timeouts remain failures of the original concurrent 600-second budget even when a serial extended retry passes",
+    "Retry and restart episodes are separate from original campaign counts",
+    "Demand scales are provisional, message storms are in-memory, latency is instrumented",
+    "Frozen-policy stress checks do not retrain or demonstrate PPO superiority"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "012_isro_s4108_d8",
+  "area": "old_airport_road",
+  "load": 8,
+  "seed": 4108,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\routes\\old_airport_road_s4108_d8.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s22.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\eb009b9988ab\\012_isro_s4108_d8\\spec.json",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\017_load_old_airport_road\\spec.json",
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\014_s4108_d8_current\\spec.json",
+  "phase_treatment": "selective_protected_turn",
+  "plan_treatment": "current",
+  "single_path_reference": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\b463888f1199\\005_single_turn_s4108_d8\\spec.json",
+  "isro_treatment": "isro",
+  "scenario_manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\eb009b9988ab\\scenarios\\isro\\corridor.yaml"
+}

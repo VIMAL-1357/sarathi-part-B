@@ -1,0 +1,7269 @@
+{
+  "seed": 205,
+  "demand": 0.3,
+  "departure": 120,
+  "ambulance_route_id": "r84",
+  "ambulance_route_edges": "N4_J4 J4_E5",
+  "routes_sha256": "de0b700ea3ae940dca6d2dbe28c3afdb2dd626f350135f4378752f1d93e75f86",
+  "run_id": "b5ec04026589",
+  "paired_regular_cost_complete": true,
+  "safety_clean": true,
+  "acceptance_passed": true,
+  "demand_cutoff_s": 300,
+  "max_seconds": 1800,
+  "off_fully_drained": true,
+  "on_fully_drained": true,
+  "ambulance_time_off_s": 422.0,
+  "ambulance_time_on_s": 105.0,
+  "ambulance_off_censored": false,
+  "ambulance_on_censored": false,
+  "regular_off_unfinished": 0,
+  "regular_on_unfinished": 0,
+  "regular_common_trips": 160,
+  "extra_time_loss_s": -1802.54,
+  "recovery_s": 0.0,
+  "recovery_censored": false,
+  "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+  "limitation": "Single-seed synthetic pilot; unfinished-trip loss is censored; travel-time benefit alone does not establish safe operation",
+  "runs": [
+    {
+      "priority": false,
+      "metrics": {
+        "delay_p95_s": 272.06,
+        "delay_by_class": {
+          "bike": 86.2965,
+          "auto": 73.04125,
+          "car": 75.32970588235294,
+          "bus": 88.17949999999999,
+          "truck": 141.0940909090909,
+          "ambulance_pilot": 381.93
+        },
+        "co2_kg": 70.59582424,
+        "fuel_l": 30.56525297986577,
+        "vehicles": 161,
+        "completed_trips": 161,
+        "depart_delay_s": 5.37527950310559,
+        "delay_incl_depart_s": 96.93788819875776,
+        "stops_per_veh": 2.5031055900621118,
+        "delay_s": 91.56260869565217,
+        "travel_time_s": 164.61490683229815,
+        "waiting_s": 65.83850931677019,
+        "bike_share": 0.37267080745341613,
+        "collisions": 0,
+        "teleports": 0,
+        "emergency_stops": 0,
+        "junction_collisions": 0,
+        "unfinished_vehicles": 0,
+        "seepage_events": 12,
+        "collision_details": [],
+        "seepage_per_bike": 0.2,
+        "seepage_rate": 0.0037629350893697085,
+        "insertion_backlog": 0,
+        "front_row_bike_share": 0.3794266441821248,
+        "queue_bike_share": 0.3635547576301616,
+        "seepage_index": 1.0436574854787333,
+        "queue_series": [
+          {
+            "time_s": 1.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 2.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 3.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 4.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 5.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 6.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 7.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 8.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 9.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 10.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 11.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 12.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 13.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 14.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 15.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 16.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 17.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 18.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 19.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 20.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 21.0,
+            "queue_pcu": 1.5
+          },
+          {
+            "time_s": 22.0,
+            "queue_pcu": 2.0
+          },
+          {
+            "time_s": 23.0,
+            "queue_pcu": 4.9
+          },
+          {
+            "time_s": 24.0,
+            "queue_pcu": 5.9
+          },
+          {
+            "time_s": 25.0,
+            "queue_pcu": 8.1
+          },
+          {
+            "time_s": 26.0,
+            "queue_pcu": 12.3
+          },
+          {
+            "time_s": 27.0,
+            "queue_pcu": 11.6
+          },
+          {
+            "time_s": 28.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 29.0,
+            "queue_pcu": 24.6
+          },
+          {
+            "time_s": 30.0,
+            "queue_pcu": 27.3
+          },
+          {
+            "time_s": 31.0,
+            "queue_pcu": 25.2
+          },
+          {
+            "time_s": 32.0,
+            "queue_pcu": 23.9
+          },
+          {
+            "time_s": 33.0,
+            "queue_pcu": 25.6
+          },
+          {
+            "time_s": 34.0,
+            "queue_pcu": 35.3
+          },
+          {
+            "time_s": 35.0,
+            "queue_pcu": 33.0
+          },
+          {
+            "time_s": 36.0,
+            "queue_pcu": 35.3
+          },
+          {
+            "time_s": 37.0,
+            "queue_pcu": 33.3
+          },
+          {
+            "time_s": 38.0,
+            "queue_pcu": 36.9
+          },
+          {
+            "time_s": 39.0,
+            "queue_pcu": 40.9
+          },
+          {
+            "time_s": 40.0,
+            "queue_pcu": 41.9
+          },
+          {
+            "time_s": 41.0,
+            "queue_pcu": 39.9
+          },
+          {
+            "time_s": 42.0,
+            "queue_pcu": 41.1
+          },
+          {
+            "time_s": 43.0,
+            "queue_pcu": 43.3
+          },
+          {
+            "time_s": 44.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 45.0,
+            "queue_pcu": 55.3
+          },
+          {
+            "time_s": 46.0,
+            "queue_pcu": 60.0
+          },
+          {
+            "time_s": 47.0,
+            "queue_pcu": 56.3
+          },
+          {
+            "time_s": 48.0,
+            "queue_pcu": 58.099999999999994
+          },
+          {
+            "time_s": 49.0,
+            "queue_pcu": 57.099999999999994
+          },
+          {
+            "time_s": 50.0,
+            "queue_pcu": 66.1
+          },
+          {
+            "time_s": 51.0,
+            "queue_pcu": 59.099999999999994
+          },
+          {
+            "time_s": 52.0,
+            "queue_pcu": 51.8
+          },
+          {
+            "time_s": 53.0,
+            "queue_pcu": 51.8
+          },
+          {
+            "time_s": 54.0,
+            "queue_pcu": 52.8
+          },
+          {
+            "time_s": 55.0,
+            "queue_pcu": 55.8
+          },
+          {
+            "time_s": 56.0,
+            "queue_pcu": 58.8
+          },
+          {
+            "time_s": 57.0,
+            "queue_pcu": 58.8
+          },
+          {
+            "time_s": 58.0,
+            "queue_pcu": 58.8
+          },
+          {
+            "time_s": 59.0,
+            "queue_pcu": 61.8
+          },
+          {
+            "time_s": 60.0,
+            "queue_pcu": 61.8
+          },
+          {
+            "time_s": 61.0,
+            "queue_pcu": 66.8
+          },
+          {
+            "time_s": 62.0,
+            "queue_pcu": 70.3
+          },
+          {
+            "time_s": 63.0,
+            "queue_pcu": 70.3
+          },
+          {
+            "time_s": 64.0,
+            "queue_pcu": 74.5
+          },
+          {
+            "time_s": 65.0,
+            "queue_pcu": 78.0
+          },
+          {
+            "time_s": 66.0,
+            "queue_pcu": 78.5
+          },
+          {
+            "time_s": 67.0,
+            "queue_pcu": 83.2
+          },
+          {
+            "time_s": 68.0,
+            "queue_pcu": 83.2
+          },
+          {
+            "time_s": 69.0,
+            "queue_pcu": 84.2
+          },
+          {
+            "time_s": 70.0,
+            "queue_pcu": 84.2
+          },
+          {
+            "time_s": 71.0,
+            "queue_pcu": 87.2
+          },
+          {
+            "time_s": 72.0,
+            "queue_pcu": 87.2
+          },
+          {
+            "time_s": 73.0,
+            "queue_pcu": 85.39999999999999
+          },
+          {
+            "time_s": 74.0,
+            "queue_pcu": 82.89999999999999
+          },
+          {
+            "time_s": 75.0,
+            "queue_pcu": 79.89999999999999
+          },
+          {
+            "time_s": 76.0,
+            "queue_pcu": 85.89999999999999
+          },
+          {
+            "time_s": 77.0,
+            "queue_pcu": 85.89999999999999
+          },
+          {
+            "time_s": 78.0,
+            "queue_pcu": 82.39999999999999
+          },
+          {
+            "time_s": 79.0,
+            "queue_pcu": 83.1
+          },
+          {
+            "time_s": 80.0,
+            "queue_pcu": 81.89999999999999
+          },
+          {
+            "time_s": 81.0,
+            "queue_pcu": 83.89999999999999
+          },
+          {
+            "time_s": 82.0,
+            "queue_pcu": 74.89999999999999
+          },
+          {
+            "time_s": 83.0,
+            "queue_pcu": 71.39999999999999
+          },
+          {
+            "time_s": 84.0,
+            "queue_pcu": 73.89999999999999
+          },
+          {
+            "time_s": 85.0,
+            "queue_pcu": 79.89999999999999
+          },
+          {
+            "time_s": 86.0,
+            "queue_pcu": 77.89999999999999
+          },
+          {
+            "time_s": 87.0,
+            "queue_pcu": 74.89999999999999
+          },
+          {
+            "time_s": 88.0,
+            "queue_pcu": 75.39999999999999
+          },
+          {
+            "time_s": 89.0,
+            "queue_pcu": 77.1
+          },
+          {
+            "time_s": 90.0,
+            "queue_pcu": 81.6
+          },
+          {
+            "time_s": 91.0,
+            "queue_pcu": 82.1
+          },
+          {
+            "time_s": 92.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 93.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 94.0,
+            "queue_pcu": 79.7
+          },
+          {
+            "time_s": 95.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 96.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 97.0,
+            "queue_pcu": 78.5
+          },
+          {
+            "time_s": 98.0,
+            "queue_pcu": 73.8
+          },
+          {
+            "time_s": 99.0,
+            "queue_pcu": 73.8
+          },
+          {
+            "time_s": 100.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 101.0,
+            "queue_pcu": 73.8
+          },
+          {
+            "time_s": 102.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 103.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 104.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 105.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 106.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 107.0,
+            "queue_pcu": 66.8
+          },
+          {
+            "time_s": 108.0,
+            "queue_pcu": 60.8
+          },
+          {
+            "time_s": 109.0,
+            "queue_pcu": 58.3
+          },
+          {
+            "time_s": 110.0,
+            "queue_pcu": 55.3
+          },
+          {
+            "time_s": 111.0,
+            "queue_pcu": 55.8
+          },
+          {
+            "time_s": 112.0,
+            "queue_pcu": 54.099999999999994
+          },
+          {
+            "time_s": 113.0,
+            "queue_pcu": 55.3
+          },
+          {
+            "time_s": 114.0,
+            "queue_pcu": 52.3
+          },
+          {
+            "time_s": 115.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 116.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 117.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 118.0,
+            "queue_pcu": 52.8
+          },
+          {
+            "time_s": 119.0,
+            "queue_pcu": 52.8
+          },
+          {
+            "time_s": 120.0,
+            "queue_pcu": 56.3
+          },
+          {
+            "time_s": 121.0,
+            "queue_pcu": 59.0
+          },
+          {
+            "time_s": 122.0,
+            "queue_pcu": 59.0
+          },
+          {
+            "time_s": 123.0,
+            "queue_pcu": 59.5
+          },
+          {
+            "time_s": 124.0,
+            "queue_pcu": 63.0
+          },
+          {
+            "time_s": 125.0,
+            "queue_pcu": 64.0
+          },
+          {
+            "time_s": 126.0,
+            "queue_pcu": 65.2
+          },
+          {
+            "time_s": 127.0,
+            "queue_pcu": 67.2
+          },
+          {
+            "time_s": 128.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 129.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 130.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 131.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 132.0,
+            "queue_pcu": 67.2
+          },
+          {
+            "time_s": 133.0,
+            "queue_pcu": 67.2
+          },
+          {
+            "time_s": 134.0,
+            "queue_pcu": 68.89999999999999
+          },
+          {
+            "time_s": 135.0,
+            "queue_pcu": 69.89999999999999
+          },
+          {
+            "time_s": 136.0,
+            "queue_pcu": 70.39999999999999
+          },
+          {
+            "time_s": 137.0,
+            "queue_pcu": 65.39999999999999
+          },
+          {
+            "time_s": 138.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 139.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 140.0,
+            "queue_pcu": 61.199999999999996
+          },
+          {
+            "time_s": 141.0,
+            "queue_pcu": 58.699999999999996
+          },
+          {
+            "time_s": 142.0,
+            "queue_pcu": 59.199999999999996
+          },
+          {
+            "time_s": 143.0,
+            "queue_pcu": 62.199999999999996
+          },
+          {
+            "time_s": 144.0,
+            "queue_pcu": 68.6
+          },
+          {
+            "time_s": 145.0,
+            "queue_pcu": 70.1
+          },
+          {
+            "time_s": 146.0,
+            "queue_pcu": 70.1
+          },
+          {
+            "time_s": 147.0,
+            "queue_pcu": 77.1
+          },
+          {
+            "time_s": 148.0,
+            "queue_pcu": 80.1
+          },
+          {
+            "time_s": 149.0,
+            "queue_pcu": 80.6
+          },
+          {
+            "time_s": 150.0,
+            "queue_pcu": 81.1
+          },
+          {
+            "time_s": 151.0,
+            "queue_pcu": 82.1
+          },
+          {
+            "time_s": 152.0,
+            "queue_pcu": 77.6
+          },
+          {
+            "time_s": 153.0,
+            "queue_pcu": 74.7
+          },
+          {
+            "time_s": 154.0,
+            "queue_pcu": 71.2
+          },
+          {
+            "time_s": 155.0,
+            "queue_pcu": 70.7
+          },
+          {
+            "time_s": 156.0,
+            "queue_pcu": 72.2
+          },
+          {
+            "time_s": 157.0,
+            "queue_pcu": 72.2
+          },
+          {
+            "time_s": 158.0,
+            "queue_pcu": 73.2
+          },
+          {
+            "time_s": 159.0,
+            "queue_pcu": 73.7
+          },
+          {
+            "time_s": 160.0,
+            "queue_pcu": 74.9
+          },
+          {
+            "time_s": 161.0,
+            "queue_pcu": 77.9
+          },
+          {
+            "time_s": 162.0,
+            "queue_pcu": 80.9
+          },
+          {
+            "time_s": 163.0,
+            "queue_pcu": 82.6
+          },
+          {
+            "time_s": 164.0,
+            "queue_pcu": 83.6
+          },
+          {
+            "time_s": 165.0,
+            "queue_pcu": 84.6
+          },
+          {
+            "time_s": 166.0,
+            "queue_pcu": 84.6
+          },
+          {
+            "time_s": 167.0,
+            "queue_pcu": 77.7
+          },
+          {
+            "time_s": 168.0,
+            "queue_pcu": 72.5
+          },
+          {
+            "time_s": 169.0,
+            "queue_pcu": 68.5
+          },
+          {
+            "time_s": 170.0,
+            "queue_pcu": 65.5
+          },
+          {
+            "time_s": 171.0,
+            "queue_pcu": 65.0
+          },
+          {
+            "time_s": 172.0,
+            "queue_pcu": 58.3
+          },
+          {
+            "time_s": 173.0,
+            "queue_pcu": 50.6
+          },
+          {
+            "time_s": 174.0,
+            "queue_pcu": 46.6
+          },
+          {
+            "time_s": 175.0,
+            "queue_pcu": 46.6
+          },
+          {
+            "time_s": 176.0,
+            "queue_pcu": 49.6
+          },
+          {
+            "time_s": 177.0,
+            "queue_pcu": 49.6
+          },
+          {
+            "time_s": 178.0,
+            "queue_pcu": 49.6
+          },
+          {
+            "time_s": 179.0,
+            "queue_pcu": 52.6
+          },
+          {
+            "time_s": 180.0,
+            "queue_pcu": 52.6
+          },
+          {
+            "time_s": 181.0,
+            "queue_pcu": 53.1
+          },
+          {
+            "time_s": 182.0,
+            "queue_pcu": 44.4
+          },
+          {
+            "time_s": 183.0,
+            "queue_pcu": 36.9
+          },
+          {
+            "time_s": 184.0,
+            "queue_pcu": 37.4
+          },
+          {
+            "time_s": 185.0,
+            "queue_pcu": 37.4
+          },
+          {
+            "time_s": 186.0,
+            "queue_pcu": 37.4
+          },
+          {
+            "time_s": 187.0,
+            "queue_pcu": 38.6
+          },
+          {
+            "time_s": 188.0,
+            "queue_pcu": 45.6
+          },
+          {
+            "time_s": 189.0,
+            "queue_pcu": 45.6
+          },
+          {
+            "time_s": 190.0,
+            "queue_pcu": 46.1
+          },
+          {
+            "time_s": 191.0,
+            "queue_pcu": 46.6
+          },
+          {
+            "time_s": 192.0,
+            "queue_pcu": 46.6
+          },
+          {
+            "time_s": 193.0,
+            "queue_pcu": 46.6
+          },
+          {
+            "time_s": 194.0,
+            "queue_pcu": 46.6
+          },
+          {
+            "time_s": 195.0,
+            "queue_pcu": 47.1
+          },
+          {
+            "time_s": 196.0,
+            "queue_pcu": 48.3
+          },
+          {
+            "time_s": 197.0,
+            "queue_pcu": 47.8
+          },
+          {
+            "time_s": 198.0,
+            "queue_pcu": 47.8
+          },
+          {
+            "time_s": 199.0,
+            "queue_pcu": 51.0
+          },
+          {
+            "time_s": 200.0,
+            "queue_pcu": 51.5
+          },
+          {
+            "time_s": 201.0,
+            "queue_pcu": 55.5
+          },
+          {
+            "time_s": 202.0,
+            "queue_pcu": 58.5
+          },
+          {
+            "time_s": 203.0,
+            "queue_pcu": 52.5
+          },
+          {
+            "time_s": 204.0,
+            "queue_pcu": 49.8
+          },
+          {
+            "time_s": 205.0,
+            "queue_pcu": 45.8
+          },
+          {
+            "time_s": 206.0,
+            "queue_pcu": 48.8
+          },
+          {
+            "time_s": 207.0,
+            "queue_pcu": 45.8
+          },
+          {
+            "time_s": 208.0,
+            "queue_pcu": 46.6
+          },
+          {
+            "time_s": 209.0,
+            "queue_pcu": 45.6
+          },
+          {
+            "time_s": 210.0,
+            "queue_pcu": 46.1
+          },
+          {
+            "time_s": 211.0,
+            "queue_pcu": 43.1
+          },
+          {
+            "time_s": 212.0,
+            "queue_pcu": 34.7
+          },
+          {
+            "time_s": 213.0,
+            "queue_pcu": 27.2
+          },
+          {
+            "time_s": 214.0,
+            "queue_pcu": 29.4
+          },
+          {
+            "time_s": 215.0,
+            "queue_pcu": 30.9
+          },
+          {
+            "time_s": 216.0,
+            "queue_pcu": 32.1
+          },
+          {
+            "time_s": 217.0,
+            "queue_pcu": 35.1
+          },
+          {
+            "time_s": 218.0,
+            "queue_pcu": 38.1
+          },
+          {
+            "time_s": 219.0,
+            "queue_pcu": 41.1
+          },
+          {
+            "time_s": 220.0,
+            "queue_pcu": 41.6
+          },
+          {
+            "time_s": 221.0,
+            "queue_pcu": 41.6
+          },
+          {
+            "time_s": 222.0,
+            "queue_pcu": 38.1
+          },
+          {
+            "time_s": 223.0,
+            "queue_pcu": 38.1
+          },
+          {
+            "time_s": 224.0,
+            "queue_pcu": 39.3
+          },
+          {
+            "time_s": 225.0,
+            "queue_pcu": 39.3
+          },
+          {
+            "time_s": 226.0,
+            "queue_pcu": 39.3
+          },
+          {
+            "time_s": 227.0,
+            "queue_pcu": 39.3
+          },
+          {
+            "time_s": 228.0,
+            "queue_pcu": 39.3
+          },
+          {
+            "time_s": 229.0,
+            "queue_pcu": 40.3
+          },
+          {
+            "time_s": 230.0,
+            "queue_pcu": 40.8
+          },
+          {
+            "time_s": 231.0,
+            "queue_pcu": 40.8
+          },
+          {
+            "time_s": 232.0,
+            "queue_pcu": 34.6
+          },
+          {
+            "time_s": 233.0,
+            "queue_pcu": 32.9
+          },
+          {
+            "time_s": 234.0,
+            "queue_pcu": 29.9
+          },
+          {
+            "time_s": 235.0,
+            "queue_pcu": 29.9
+          },
+          {
+            "time_s": 236.0,
+            "queue_pcu": 30.4
+          },
+          {
+            "time_s": 237.0,
+            "queue_pcu": 29.2
+          },
+          {
+            "time_s": 238.0,
+            "queue_pcu": 32.7
+          },
+          {
+            "time_s": 239.0,
+            "queue_pcu": 30.2
+          },
+          {
+            "time_s": 240.0,
+            "queue_pcu": 27.7
+          },
+          {
+            "time_s": 241.0,
+            "queue_pcu": 27.2
+          },
+          {
+            "time_s": 242.0,
+            "queue_pcu": 25.4
+          },
+          {
+            "time_s": 243.0,
+            "queue_pcu": 26.099999999999998
+          },
+          {
+            "time_s": 244.0,
+            "queue_pcu": 26.099999999999998
+          },
+          {
+            "time_s": 245.0,
+            "queue_pcu": 26.099999999999998
+          },
+          {
+            "time_s": 246.0,
+            "queue_pcu": 29.099999999999998
+          },
+          {
+            "time_s": 247.0,
+            "queue_pcu": 32.1
+          },
+          {
+            "time_s": 248.0,
+            "queue_pcu": 38.6
+          },
+          {
+            "time_s": 249.0,
+            "queue_pcu": 43.1
+          },
+          {
+            "time_s": 250.0,
+            "queue_pcu": 48.3
+          },
+          {
+            "time_s": 251.0,
+            "queue_pcu": 48.8
+          },
+          {
+            "time_s": 252.0,
+            "queue_pcu": 48.3
+          },
+          {
+            "time_s": 253.0,
+            "queue_pcu": 48.3
+          },
+          {
+            "time_s": 254.0,
+            "queue_pcu": 48.8
+          },
+          {
+            "time_s": 255.0,
+            "queue_pcu": 51.8
+          },
+          {
+            "time_s": 256.0,
+            "queue_pcu": 51.8
+          },
+          {
+            "time_s": 257.0,
+            "queue_pcu": 48.8
+          },
+          {
+            "time_s": 258.0,
+            "queue_pcu": 45.1
+          },
+          {
+            "time_s": 259.0,
+            "queue_pcu": 42.1
+          },
+          {
+            "time_s": 260.0,
+            "queue_pcu": 40.1
+          },
+          {
+            "time_s": 261.0,
+            "queue_pcu": 41.1
+          },
+          {
+            "time_s": 262.0,
+            "queue_pcu": 42.1
+          },
+          {
+            "time_s": 263.0,
+            "queue_pcu": 43.1
+          },
+          {
+            "time_s": 264.0,
+            "queue_pcu": 45.6
+          },
+          {
+            "time_s": 265.0,
+            "queue_pcu": 47.6
+          },
+          {
+            "time_s": 266.0,
+            "queue_pcu": 49.1
+          },
+          {
+            "time_s": 267.0,
+            "queue_pcu": 36.7
+          },
+          {
+            "time_s": 268.0,
+            "queue_pcu": 31.0
+          },
+          {
+            "time_s": 269.0,
+            "queue_pcu": 28.5
+          },
+          {
+            "time_s": 270.0,
+            "queue_pcu": 28.5
+          },
+          {
+            "time_s": 271.0,
+            "queue_pcu": 25.5
+          },
+          {
+            "time_s": 272.0,
+            "queue_pcu": 22.5
+          },
+          {
+            "time_s": 273.0,
+            "queue_pcu": 23.0
+          },
+          {
+            "time_s": 274.0,
+            "queue_pcu": 24.2
+          },
+          {
+            "time_s": 275.0,
+            "queue_pcu": 28.2
+          },
+          {
+            "time_s": 276.0,
+            "queue_pcu": 27.7
+          },
+          {
+            "time_s": 277.0,
+            "queue_pcu": 26.7
+          },
+          {
+            "time_s": 278.0,
+            "queue_pcu": 32.7
+          },
+          {
+            "time_s": 279.0,
+            "queue_pcu": 32.2
+          },
+          {
+            "time_s": 280.0,
+            "queue_pcu": 32.7
+          },
+          {
+            "time_s": 281.0,
+            "queue_pcu": 33.7
+          },
+          {
+            "time_s": 282.0,
+            "queue_pcu": 27.7
+          },
+          {
+            "time_s": 283.0,
+            "queue_pcu": 23.7
+          },
+          {
+            "time_s": 284.0,
+            "queue_pcu": 23.2
+          },
+          {
+            "time_s": 285.0,
+            "queue_pcu": 25.7
+          },
+          {
+            "time_s": 286.0,
+            "queue_pcu": 26.4
+          },
+          {
+            "time_s": 287.0,
+            "queue_pcu": 24.4
+          },
+          {
+            "time_s": 288.0,
+            "queue_pcu": 23.4
+          },
+          {
+            "time_s": 289.0,
+            "queue_pcu": 23.4
+          },
+          {
+            "time_s": 290.0,
+            "queue_pcu": 24.4
+          },
+          {
+            "time_s": 291.0,
+            "queue_pcu": 24.4
+          },
+          {
+            "time_s": 292.0,
+            "queue_pcu": 27.4
+          },
+          {
+            "time_s": 293.0,
+            "queue_pcu": 27.9
+          },
+          {
+            "time_s": 294.0,
+            "queue_pcu": 30.4
+          },
+          {
+            "time_s": 295.0,
+            "queue_pcu": 33.4
+          },
+          {
+            "time_s": 296.0,
+            "queue_pcu": 34.4
+          },
+          {
+            "time_s": 297.0,
+            "queue_pcu": 27.5
+          },
+          {
+            "time_s": 298.0,
+            "queue_pcu": 27.4
+          },
+          {
+            "time_s": 299.0,
+            "queue_pcu": 23.9
+          },
+          {
+            "time_s": 300.0,
+            "queue_pcu": 24.1
+          },
+          {
+            "time_s": 301.0,
+            "queue_pcu": 26.6
+          },
+          {
+            "time_s": 302.0,
+            "queue_pcu": 25.6
+          },
+          {
+            "time_s": 303.0,
+            "queue_pcu": 25.6
+          },
+          {
+            "time_s": 304.0,
+            "queue_pcu": 26.6
+          },
+          {
+            "time_s": 305.0,
+            "queue_pcu": 25.6
+          },
+          {
+            "time_s": 306.0,
+            "queue_pcu": 28.1
+          },
+          {
+            "time_s": 307.0,
+            "queue_pcu": 31.1
+          },
+          {
+            "time_s": 308.0,
+            "queue_pcu": 31.6
+          },
+          {
+            "time_s": 309.0,
+            "queue_pcu": 34.6
+          },
+          {
+            "time_s": 310.0,
+            "queue_pcu": 35.6
+          },
+          {
+            "time_s": 311.0,
+            "queue_pcu": 35.6
+          },
+          {
+            "time_s": 312.0,
+            "queue_pcu": 23.4
+          },
+          {
+            "time_s": 313.0,
+            "queue_pcu": 21.4
+          },
+          {
+            "time_s": 314.0,
+            "queue_pcu": 22.4
+          },
+          {
+            "time_s": 315.0,
+            "queue_pcu": 22.4
+          },
+          {
+            "time_s": 316.0,
+            "queue_pcu": 22.9
+          },
+          {
+            "time_s": 317.0,
+            "queue_pcu": 18.7
+          },
+          {
+            "time_s": 318.0,
+            "queue_pcu": 14.5
+          },
+          {
+            "time_s": 319.0,
+            "queue_pcu": 13.0
+          },
+          {
+            "time_s": 320.0,
+            "queue_pcu": 12.5
+          },
+          {
+            "time_s": 321.0,
+            "queue_pcu": 12.5
+          },
+          {
+            "time_s": 322.0,
+            "queue_pcu": 9.5
+          },
+          {
+            "time_s": 323.0,
+            "queue_pcu": 9.5
+          },
+          {
+            "time_s": 324.0,
+            "queue_pcu": 9.5
+          },
+          {
+            "time_s": 325.0,
+            "queue_pcu": 9.5
+          },
+          {
+            "time_s": 326.0,
+            "queue_pcu": 10.0
+          },
+          {
+            "time_s": 327.0,
+            "queue_pcu": 10.9
+          },
+          {
+            "time_s": 328.0,
+            "queue_pcu": 9.4
+          },
+          {
+            "time_s": 329.0,
+            "queue_pcu": 8.9
+          },
+          {
+            "time_s": 330.0,
+            "queue_pcu": 11.4
+          },
+          {
+            "time_s": 331.0,
+            "queue_pcu": 11.4
+          },
+          {
+            "time_s": 332.0,
+            "queue_pcu": 13.4
+          },
+          {
+            "time_s": 333.0,
+            "queue_pcu": 13.4
+          },
+          {
+            "time_s": 334.0,
+            "queue_pcu": 13.9
+          },
+          {
+            "time_s": 335.0,
+            "queue_pcu": 14.4
+          },
+          {
+            "time_s": 336.0,
+            "queue_pcu": 15.4
+          },
+          {
+            "time_s": 337.0,
+            "queue_pcu": 15.9
+          },
+          {
+            "time_s": 338.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 339.0,
+            "queue_pcu": 18.4
+          },
+          {
+            "time_s": 340.0,
+            "queue_pcu": 20.9
+          },
+          {
+            "time_s": 341.0,
+            "queue_pcu": 21.9
+          },
+          {
+            "time_s": 342.0,
+            "queue_pcu": 13.0
+          },
+          {
+            "time_s": 343.0,
+            "queue_pcu": 13.0
+          },
+          {
+            "time_s": 344.0,
+            "queue_pcu": 13.5
+          },
+          {
+            "time_s": 345.0,
+            "queue_pcu": 14.7
+          },
+          {
+            "time_s": 346.0,
+            "queue_pcu": 15.9
+          },
+          {
+            "time_s": 347.0,
+            "queue_pcu": 16.4
+          },
+          {
+            "time_s": 348.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 349.0,
+            "queue_pcu": 20.4
+          },
+          {
+            "time_s": 350.0,
+            "queue_pcu": 21.6
+          },
+          {
+            "time_s": 351.0,
+            "queue_pcu": 21.6
+          },
+          {
+            "time_s": 352.0,
+            "queue_pcu": 24.6
+          },
+          {
+            "time_s": 353.0,
+            "queue_pcu": 26.1
+          },
+          {
+            "time_s": 354.0,
+            "queue_pcu": 27.1
+          },
+          {
+            "time_s": 355.0,
+            "queue_pcu": 27.1
+          },
+          {
+            "time_s": 356.0,
+            "queue_pcu": 27.1
+          },
+          {
+            "time_s": 357.0,
+            "queue_pcu": 16.4
+          },
+          {
+            "time_s": 358.0,
+            "queue_pcu": 17.4
+          },
+          {
+            "time_s": 359.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 360.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 361.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 362.0,
+            "queue_pcu": 13.7
+          },
+          {
+            "time_s": 363.0,
+            "queue_pcu": 9.5
+          },
+          {
+            "time_s": 364.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 365.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 366.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 367.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 368.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 369.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 370.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 371.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 372.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 373.0,
+            "queue_pcu": 6.5
+          },
+          {
+            "time_s": 374.0,
+            "queue_pcu": 6.5
+          },
+          {
+            "time_s": 375.0,
+            "queue_pcu": 6.5
+          },
+          {
+            "time_s": 376.0,
+            "queue_pcu": 6.5
+          },
+          {
+            "time_s": 377.0,
+            "queue_pcu": 6.0
+          },
+          {
+            "time_s": 378.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 379.0,
+            "queue_pcu": 4.5
+          },
+          {
+            "time_s": 380.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 381.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 382.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 383.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 384.0,
+            "queue_pcu": 8.5
+          },
+          {
+            "time_s": 385.0,
+            "queue_pcu": 8.5
+          },
+          {
+            "time_s": 386.0,
+            "queue_pcu": 9.0
+          },
+          {
+            "time_s": 387.0,
+            "queue_pcu": 9.0
+          },
+          {
+            "time_s": 388.0,
+            "queue_pcu": 9.0
+          },
+          {
+            "time_s": 389.0,
+            "queue_pcu": 9.0
+          },
+          {
+            "time_s": 390.0,
+            "queue_pcu": 9.0
+          },
+          {
+            "time_s": 391.0,
+            "queue_pcu": 15.0
+          },
+          {
+            "time_s": 392.0,
+            "queue_pcu": 11.0
+          },
+          {
+            "time_s": 393.0,
+            "queue_pcu": 8.0
+          },
+          {
+            "time_s": 394.0,
+            "queue_pcu": 8.5
+          },
+          {
+            "time_s": 395.0,
+            "queue_pcu": 9.0
+          },
+          {
+            "time_s": 396.0,
+            "queue_pcu": 11.5
+          },
+          {
+            "time_s": 397.0,
+            "queue_pcu": 11.5
+          },
+          {
+            "time_s": 398.0,
+            "queue_pcu": 12.0
+          },
+          {
+            "time_s": 399.0,
+            "queue_pcu": 12.5
+          },
+          {
+            "time_s": 400.0,
+            "queue_pcu": 15.5
+          },
+          {
+            "time_s": 401.0,
+            "queue_pcu": 16.7
+          },
+          {
+            "time_s": 402.0,
+            "queue_pcu": 14.2
+          },
+          {
+            "time_s": 403.0,
+            "queue_pcu": 10.7
+          },
+          {
+            "time_s": 404.0,
+            "queue_pcu": 7.7
+          },
+          {
+            "time_s": 405.0,
+            "queue_pcu": 8.2
+          },
+          {
+            "time_s": 406.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 407.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 408.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 409.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 410.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 411.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 412.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 413.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 414.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 415.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 416.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 417.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 418.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 419.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 420.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 421.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 422.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 423.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 424.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 425.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 426.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 427.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 428.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 429.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 430.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 431.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 432.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 433.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 434.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 435.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 436.0,
+            "queue_pcu": 5.5
+          },
+          {
+            "time_s": 437.0,
+            "queue_pcu": 6.5
+          },
+          {
+            "time_s": 438.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 439.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 440.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 441.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 442.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 443.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 444.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 445.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 446.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 447.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 448.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 449.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 450.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 451.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 452.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 453.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 454.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 455.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 456.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 457.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 458.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 459.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 460.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 461.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 462.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 463.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 464.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 465.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 466.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 467.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 468.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 469.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 470.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 471.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 472.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 473.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 474.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 475.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 476.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 477.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 478.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 479.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 480.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 481.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 482.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 483.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 484.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 485.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 486.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 487.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 488.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 489.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 490.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 491.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 492.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 493.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 494.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 495.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 496.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 497.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 498.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 499.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 500.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 501.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 502.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 503.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 504.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 505.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 506.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 507.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 508.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 509.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 510.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 511.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 512.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 513.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 514.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 515.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 516.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 517.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 518.0,
+            "queue_pcu": 2.0
+          },
+          {
+            "time_s": 519.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 520.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 521.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 522.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 523.0,
+            "queue_pcu": 2.0
+          },
+          {
+            "time_s": 524.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 525.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 526.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 527.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 528.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 529.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 530.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 531.0,
+            "queue_pcu": 2.5
+          },
+          {
+            "time_s": 532.0,
+            "queue_pcu": 2.0
+          },
+          {
+            "time_s": 533.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 534.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 535.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 536.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 537.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 538.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 539.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 540.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 541.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 542.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 543.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 544.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 545.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 546.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 547.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 548.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 549.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 550.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 551.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 552.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 553.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 554.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 555.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 556.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 557.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 558.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 559.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 560.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 561.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 562.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 563.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 564.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 565.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 566.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 567.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 568.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 569.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 570.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 571.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 572.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 573.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 574.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 575.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 576.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 577.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 578.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 579.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 580.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 581.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 582.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 583.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 584.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 585.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 586.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 587.0,
+            "queue_pcu": 0.0
+          }
+        ],
+        "priority_requests": []
+      },
+      "ambulance": {
+        "id": "ambulance_probe",
+        "depart": "120.00",
+        "departLane": "N4_J4_0",
+        "departPos": "5.10",
+        "departPosLat": "0.00",
+        "departSpeed": "1.65",
+        "departDelay": "0.00",
+        "arrival": "542.00",
+        "arrivalLane": "J4_E5_1",
+        "arrivalPos": "292.80",
+        "arrivalPosLat": "0.00",
+        "arrivalSpeed": "13.05",
+        "duration": "422.00",
+        "routeLength": "494.15",
+        "waitingTime": "347.00",
+        "waitingCount": "5",
+        "stopTime": "0.00",
+        "timeLoss": "381.93",
+        "rerouteNo": "0",
+        "devices": "tripinfo_ambulance_probe emissions_ambulance_probe",
+        "vType": "ambulance_pilot",
+        "speedFactor": "1.00",
+        "vaporized": ""
+      },
+      "regular_loss": {
+        "f25_side_sn_2_bike_h8.0": 14.31,
+        "f55_turn_out_1_bike_h8.0": 4.07,
+        "f20_side_ns_2_bike_h8.0": 12.61,
+        "f30_side_ns_3_bike_h8.0": 12.22,
+        "f21_side_ns_2_auto_h8.0": 12.33,
+        "f36_side_sn_3_auto_h8.0": 10.88,
+        "f10_side_ns_1_bike_h8.0": 16.48,
+        "f22_side_ns_2_car_h8.0": 12.83,
+        "f37_side_sn_3_car_h8.0": 18.24,
+        "f26_side_sn_2_auto_h8.0": 7.83,
+        "f31_side_ns_3_auto_h8.0": 8.66,
+        "f15_side_sn_1_bike_h8.0": 14.17,
+        "f27_side_sn_2_car_h8.0": 12.06,
+        "f32_side_ns_3_car_h8.0": 15.14,
+        "f16_side_sn_1_auto_h8.0": 14.14,
+        "f28_side_sn_2_bus_h8.0": 9.93,
+        "f33_side_ns_3_bus_h8.0": 16.41,
+        "f17_side_sn_1_car_h8.0": 22.49,
+        "f23_side_ns_2_bus_h8.0": 12.04,
+        "f35_side_sn_3_bike_h8.0": 11.11,
+        "f11_side_ns_1_auto_h8.0": 9.99,
+        "f18_side_sn_1_bus_h8.0": 15.73,
+        "f12_side_ns_1_car_h8.0": 23.95,
+        "f38_side_sn_3_bus_h8.0": 19.29,
+        "f40_side_ns_4_bike_h8.0": 17.48,
+        "f41_side_ns_4_auto_h8.0": 19.57,
+        "f45_side_sn_4_bike_h8.0": 17.14,
+        "f13_side_ns_1_bus_h8.0": 18.28,
+        "f42_side_ns_4_car_h8.0": 28.74,
+        "f46_side_sn_4_auto_h8.0": 25.75,
+        "f43_side_ns_4_bus_h8.0": 22.99,
+        "f47_side_sn_4_car_h8.0": 27.29,
+        "f48_side_sn_4_bus_h8.0": 20.69,
+        "f56_turn_out_1_auto_h8.0": 26.49,
+        "f57_turn_out_1_car_h8.0": 29.88,
+        "f58_turn_out_1_bus_h8.0": 49.35,
+        "f24_side_ns_2_truck_h8.0": 63.07,
+        "f29_side_sn_2_truck_h8.0": 62.35,
+        "f65_turn_out_2_bike_h8.0": 45.71,
+        "f66_turn_out_2_auto_h8.0": 43.13,
+        "f69_turn_out_2_truck_h8.0": 39.24,
+        "f67_turn_out_2_car_h8.0": 52.48,
+        "f59_turn_out_1_truck_h8.0": 80.37,
+        "f39_side_sn_3_truck_h8.0": 118.73,
+        "f34_side_ns_3_truck_h8.0": 114.62,
+        "f35_side_sn_3_bike_h8.1": 4.76,
+        "f75_turn_out_3_bike_h8.0": 83.45,
+        "f76_turn_out_3_auto_h8.0": 64.09,
+        "f0_main_we_bike_h8.0": 90.71,
+        "f1_main_we_auto_h8.0": 82.01,
+        "f2_main_we_car_h8.0": 78.81,
+        "f5_main_ew_bike_h8.0": 96.49,
+        "f60_turn_in_2_bike_h8.0": 111.25,
+        "f62_turn_in_2_car_h8.0": 108.26,
+        "f5_main_ew_bike_h8.1": 46.76,
+        "f4_main_we_truck_h8.0": 81.79,
+        "f7_main_ew_car_h8.0": 67.66,
+        "f8_main_ew_bus_h8.0": 91.72,
+        "f77_turn_out_3_car_h8.0": 78.26,
+        "f6_main_ew_auto_h8.0": 61.77,
+        "f9_main_ew_truck_h8.0": 81.79,
+        "f68_turn_out_2_bus_h8.0": 120.97,
+        "f25_side_sn_2_bike_h8.1": 63.85,
+        "f20_side_ns_2_bike_h8.1": 60.83,
+        "f85_turn_out_4_bike_h8.0": 76.35,
+        "f87_turn_out_4_car_h8.0": 92.46,
+        "f14_side_ns_1_truck_h8.0": 187.0,
+        "f61_turn_in_2_auto_h8.0": 121.41,
+        "f19_side_sn_1_truck_h8.0": 185.96,
+        "f63_turn_in_2_bus_h8.0": 128.23,
+        "f78_turn_out_3_bus_h8.0": 111.69,
+        "f15_side_sn_1_bike_h8.1": 82.65,
+        "f3_main_we_bus_h8.0": 102.96,
+        "f70_turn_in_3_bike_h8.0": 158.35,
+        "f71_turn_in_3_auto_h8.0": 165.31,
+        "f72_turn_in_3_car_h8.0": 186.31,
+        "f86_turn_out_4_auto_h8.0": 109.15,
+        "f0_main_we_bike_h8.1": 106.87,
+        "f73_turn_in_3_bus_h8.0": 182.32,
+        "f0_main_we_bike_h8.2": 96.9,
+        "f64_turn_in_2_truck_h8.0": 157.59,
+        "f5_main_ew_bike_h8.3": 83.59,
+        "f7_main_ew_car_h8.2": 43.44,
+        "f5_main_ew_bike_h8.2": 106.92,
+        "f5_main_ew_bike_h8.4": 38.82,
+        "f79_turn_out_3_truck_h8.0": 156.03,
+        "f44_side_ns_4_truck_h8.0": 245.34,
+        "f49_side_sn_4_truck_h8.0": 245.95,
+        "f45_side_sn_4_bike_h8.2": 24.65,
+        "f45_side_sn_4_bike_h8.1": 136.5,
+        "f47_side_sn_4_car_h8.1": 23.58,
+        "f20_side_ns_2_bike_h8.2": 31.62,
+        "f25_side_sn_2_bike_h8.2": 30.88,
+        "f27_side_sn_2_car_h8.1": 23.93,
+        "f17_side_sn_1_car_h8.1": 23.63,
+        "f22_side_ns_2_car_h8.1": 21.49,
+        "f30_side_ns_3_bike_h8.2": 35.76,
+        "f88_turn_out_4_bus_h8.0": 143.56,
+        "f37_side_sn_3_car_h8.1": 29.89,
+        "f2_main_we_car_h8.2": 82.23,
+        "f15_side_sn_1_bike_h8.2": 24.25,
+        "f30_side_ns_3_bike_h8.1": 149.99,
+        "f2_main_we_car_h8.1": 107.29,
+        "f0_main_we_bike_h8.3": 119.73,
+        "f0_main_we_bike_h8.4": 80.05,
+        "f35_side_sn_3_bike_h8.2": 31.44,
+        "f32_side_ns_3_car_h8.1": 25.54,
+        "f74_turn_in_3_truck_h8.0": 230.04,
+        "f1_main_we_auto_h8.1": 103.79,
+        "f80_turn_in_4_bike_h8.0": 268.14,
+        "f81_turn_in_4_auto_h8.0": 269.63,
+        "f82_turn_in_4_car_h8.0": 271.32,
+        "f83_turn_in_4_bus_h8.0": 271.59,
+        "f55_turn_out_1_bike_h8.1": 50.23,
+        "f89_turn_out_4_truck_h8.0": 173.15,
+        "f6_main_ew_auto_h8.1": 116.47,
+        "f4_main_we_truck_h8.1": 67.44,
+        "f9_main_ew_truck_h8.1": 78.01,
+        "f10_side_ns_1_bike_h8.1": 195.43,
+        "f7_main_ew_car_h8.1": 132.34,
+        "f12_side_ns_1_car_h8.1": 70.99,
+        "f10_side_ns_1_bike_h8.2": 70.89,
+        "f84_turn_in_4_truck_h8.0": 296.37,
+        "f5_main_ew_bike_h8.5": 89.55,
+        "f6_main_ew_auto_h8.2": 56.63,
+        "f7_main_ew_car_h8.3": 54.1,
+        "f8_main_ew_bus_h8.1": 65.28,
+        "f65_turn_out_2_bike_h8.1": 74.26,
+        "f0_main_we_bike_h8.5": 115.58,
+        "f2_main_we_car_h8.3": 82.66,
+        "f1_main_we_auto_h8.2": 74.8,
+        "f70_turn_in_3_bike_h8.1": 70.37,
+        "f51_turn_in_1_auto_h8.0": 259.7,
+        "f3_main_we_bus_h8.1": 88.5,
+        "f52_turn_in_1_car_h8.0": 277.01,
+        "f40_side_ns_4_bike_h8.1": 243.72,
+        "f50_turn_in_1_bike_h8.0": 294.11,
+        "f0_main_we_bike_h8.7": 58.88,
+        "f0_main_we_bike_h8.6": 65.48,
+        "f5_main_ew_bike_h8.7": 83.76,
+        "f5_main_ew_bike_h8.8": 46.06,
+        "f60_turn_in_2_bike_h8.1": 73.95,
+        "f75_turn_out_3_bike_h8.1": 92.5,
+        "f53_turn_in_1_bus_h8.0": 272.06,
+        "f5_main_ew_bike_h8.9": 35.46,
+        "f6_main_ew_auto_h8.3": 44.13,
+        "f7_main_ew_car_h8.4": 67.47,
+        "f0_main_we_bike_h8.9": 64.99,
+        "f0_main_we_bike_h8.8": 91.84,
+        "f2_main_we_car_h8.4": 89.67,
+        "f5_main_ew_bike_h8.6": 75.68,
+        "f85_turn_out_4_bike_h8.1": 76.46,
+        "f9_main_ew_truck_h8.2": 54.61,
+        "f4_main_we_truck_h8.2": 51.12,
+        "f54_turn_in_1_truck_h8.0": 333.5,
+        "f1_main_we_auto_h8.3": 45.33,
+        "f40_side_ns_4_bike_h8.2": 274.67,
+        "f42_side_ns_4_car_h8.1": 279.77,
+        "f50_turn_in_1_bike_h8.1": 226.53,
+        "f80_turn_in_4_bike_h8.1": 300.53
+      },
+      "regular_unfinished": 0
+    },
+    {
+      "priority": true,
+      "metrics": {
+        "delay_p95_s": 186.96,
+        "delay_by_class": {
+          "bike": 69.4285,
+          "auto": 68.94458333333334,
+          "car": 68.30764705882353,
+          "bus": 84.8575,
+          "truck": 123.50545454545454,
+          "ambulance_pilot": 65.28
+        },
+        "co2_kg": 67.13348564,
+        "fuel_l": 29.063630402684563,
+        "vehicles": 161,
+        "completed_trips": 161,
+        "depart_delay_s": 5.37527950310559,
+        "delay_incl_depart_s": 83.77521739130434,
+        "stops_per_veh": 2.186335403726708,
+        "delay_s": 78.39993788819875,
+        "travel_time_s": 151.472049689441,
+        "waiting_s": 54.5527950310559,
+        "bike_share": 0.37267080745341613,
+        "collisions": 0,
+        "teleports": 0,
+        "emergency_stops": 0,
+        "junction_collisions": 0,
+        "unfinished_vehicles": 0,
+        "seepage_events": 12,
+        "collision_details": [],
+        "seepage_per_bike": 0.2,
+        "seepage_rate": 0.005139186295503212,
+        "insertion_backlog": 0,
+        "front_row_bike_share": 0.39779005524861877,
+        "queue_bike_share": 0.346448087431694,
+        "seepage_index": 1.14819526988166,
+        "queue_series": [
+          {
+            "time_s": 1.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 2.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 3.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 4.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 5.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 6.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 7.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 8.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 9.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 10.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 11.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 12.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 13.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 14.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 15.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 16.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 17.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 18.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 19.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 20.0,
+            "queue_pcu": 1.0
+          },
+          {
+            "time_s": 21.0,
+            "queue_pcu": 1.5
+          },
+          {
+            "time_s": 22.0,
+            "queue_pcu": 2.0
+          },
+          {
+            "time_s": 23.0,
+            "queue_pcu": 4.9
+          },
+          {
+            "time_s": 24.0,
+            "queue_pcu": 5.9
+          },
+          {
+            "time_s": 25.0,
+            "queue_pcu": 8.1
+          },
+          {
+            "time_s": 26.0,
+            "queue_pcu": 12.3
+          },
+          {
+            "time_s": 27.0,
+            "queue_pcu": 11.6
+          },
+          {
+            "time_s": 28.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 29.0,
+            "queue_pcu": 24.6
+          },
+          {
+            "time_s": 30.0,
+            "queue_pcu": 27.3
+          },
+          {
+            "time_s": 31.0,
+            "queue_pcu": 25.2
+          },
+          {
+            "time_s": 32.0,
+            "queue_pcu": 23.9
+          },
+          {
+            "time_s": 33.0,
+            "queue_pcu": 25.6
+          },
+          {
+            "time_s": 34.0,
+            "queue_pcu": 35.3
+          },
+          {
+            "time_s": 35.0,
+            "queue_pcu": 33.0
+          },
+          {
+            "time_s": 36.0,
+            "queue_pcu": 35.3
+          },
+          {
+            "time_s": 37.0,
+            "queue_pcu": 33.3
+          },
+          {
+            "time_s": 38.0,
+            "queue_pcu": 36.9
+          },
+          {
+            "time_s": 39.0,
+            "queue_pcu": 40.9
+          },
+          {
+            "time_s": 40.0,
+            "queue_pcu": 41.9
+          },
+          {
+            "time_s": 41.0,
+            "queue_pcu": 39.9
+          },
+          {
+            "time_s": 42.0,
+            "queue_pcu": 41.1
+          },
+          {
+            "time_s": 43.0,
+            "queue_pcu": 43.3
+          },
+          {
+            "time_s": 44.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 45.0,
+            "queue_pcu": 55.3
+          },
+          {
+            "time_s": 46.0,
+            "queue_pcu": 60.0
+          },
+          {
+            "time_s": 47.0,
+            "queue_pcu": 56.3
+          },
+          {
+            "time_s": 48.0,
+            "queue_pcu": 58.099999999999994
+          },
+          {
+            "time_s": 49.0,
+            "queue_pcu": 57.099999999999994
+          },
+          {
+            "time_s": 50.0,
+            "queue_pcu": 66.1
+          },
+          {
+            "time_s": 51.0,
+            "queue_pcu": 59.099999999999994
+          },
+          {
+            "time_s": 52.0,
+            "queue_pcu": 51.8
+          },
+          {
+            "time_s": 53.0,
+            "queue_pcu": 51.8
+          },
+          {
+            "time_s": 54.0,
+            "queue_pcu": 52.8
+          },
+          {
+            "time_s": 55.0,
+            "queue_pcu": 55.8
+          },
+          {
+            "time_s": 56.0,
+            "queue_pcu": 58.8
+          },
+          {
+            "time_s": 57.0,
+            "queue_pcu": 58.8
+          },
+          {
+            "time_s": 58.0,
+            "queue_pcu": 58.8
+          },
+          {
+            "time_s": 59.0,
+            "queue_pcu": 61.8
+          },
+          {
+            "time_s": 60.0,
+            "queue_pcu": 61.8
+          },
+          {
+            "time_s": 61.0,
+            "queue_pcu": 66.8
+          },
+          {
+            "time_s": 62.0,
+            "queue_pcu": 70.3
+          },
+          {
+            "time_s": 63.0,
+            "queue_pcu": 70.3
+          },
+          {
+            "time_s": 64.0,
+            "queue_pcu": 74.5
+          },
+          {
+            "time_s": 65.0,
+            "queue_pcu": 78.0
+          },
+          {
+            "time_s": 66.0,
+            "queue_pcu": 78.5
+          },
+          {
+            "time_s": 67.0,
+            "queue_pcu": 83.2
+          },
+          {
+            "time_s": 68.0,
+            "queue_pcu": 83.2
+          },
+          {
+            "time_s": 69.0,
+            "queue_pcu": 84.2
+          },
+          {
+            "time_s": 70.0,
+            "queue_pcu": 84.2
+          },
+          {
+            "time_s": 71.0,
+            "queue_pcu": 87.2
+          },
+          {
+            "time_s": 72.0,
+            "queue_pcu": 87.2
+          },
+          {
+            "time_s": 73.0,
+            "queue_pcu": 85.39999999999999
+          },
+          {
+            "time_s": 74.0,
+            "queue_pcu": 82.89999999999999
+          },
+          {
+            "time_s": 75.0,
+            "queue_pcu": 79.89999999999999
+          },
+          {
+            "time_s": 76.0,
+            "queue_pcu": 85.89999999999999
+          },
+          {
+            "time_s": 77.0,
+            "queue_pcu": 85.89999999999999
+          },
+          {
+            "time_s": 78.0,
+            "queue_pcu": 82.39999999999999
+          },
+          {
+            "time_s": 79.0,
+            "queue_pcu": 83.1
+          },
+          {
+            "time_s": 80.0,
+            "queue_pcu": 81.89999999999999
+          },
+          {
+            "time_s": 81.0,
+            "queue_pcu": 83.89999999999999
+          },
+          {
+            "time_s": 82.0,
+            "queue_pcu": 74.89999999999999
+          },
+          {
+            "time_s": 83.0,
+            "queue_pcu": 71.39999999999999
+          },
+          {
+            "time_s": 84.0,
+            "queue_pcu": 73.89999999999999
+          },
+          {
+            "time_s": 85.0,
+            "queue_pcu": 79.89999999999999
+          },
+          {
+            "time_s": 86.0,
+            "queue_pcu": 77.89999999999999
+          },
+          {
+            "time_s": 87.0,
+            "queue_pcu": 74.89999999999999
+          },
+          {
+            "time_s": 88.0,
+            "queue_pcu": 75.39999999999999
+          },
+          {
+            "time_s": 89.0,
+            "queue_pcu": 77.1
+          },
+          {
+            "time_s": 90.0,
+            "queue_pcu": 81.6
+          },
+          {
+            "time_s": 91.0,
+            "queue_pcu": 82.1
+          },
+          {
+            "time_s": 92.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 93.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 94.0,
+            "queue_pcu": 79.7
+          },
+          {
+            "time_s": 95.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 96.0,
+            "queue_pcu": 82.7
+          },
+          {
+            "time_s": 97.0,
+            "queue_pcu": 78.5
+          },
+          {
+            "time_s": 98.0,
+            "queue_pcu": 73.8
+          },
+          {
+            "time_s": 99.0,
+            "queue_pcu": 73.8
+          },
+          {
+            "time_s": 100.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 101.0,
+            "queue_pcu": 73.8
+          },
+          {
+            "time_s": 102.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 103.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 104.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 105.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 106.0,
+            "queue_pcu": 72.8
+          },
+          {
+            "time_s": 107.0,
+            "queue_pcu": 66.8
+          },
+          {
+            "time_s": 108.0,
+            "queue_pcu": 60.8
+          },
+          {
+            "time_s": 109.0,
+            "queue_pcu": 58.3
+          },
+          {
+            "time_s": 110.0,
+            "queue_pcu": 55.3
+          },
+          {
+            "time_s": 111.0,
+            "queue_pcu": 55.8
+          },
+          {
+            "time_s": 112.0,
+            "queue_pcu": 54.099999999999994
+          },
+          {
+            "time_s": 113.0,
+            "queue_pcu": 55.3
+          },
+          {
+            "time_s": 114.0,
+            "queue_pcu": 52.3
+          },
+          {
+            "time_s": 115.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 116.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 117.0,
+            "queue_pcu": 49.3
+          },
+          {
+            "time_s": 118.0,
+            "queue_pcu": 52.8
+          },
+          {
+            "time_s": 119.0,
+            "queue_pcu": 52.8
+          },
+          {
+            "time_s": 120.0,
+            "queue_pcu": 56.3
+          },
+          {
+            "time_s": 121.0,
+            "queue_pcu": 59.0
+          },
+          {
+            "time_s": 122.0,
+            "queue_pcu": 59.0
+          },
+          {
+            "time_s": 123.0,
+            "queue_pcu": 59.5
+          },
+          {
+            "time_s": 124.0,
+            "queue_pcu": 63.0
+          },
+          {
+            "time_s": 125.0,
+            "queue_pcu": 64.0
+          },
+          {
+            "time_s": 126.0,
+            "queue_pcu": 65.2
+          },
+          {
+            "time_s": 127.0,
+            "queue_pcu": 67.2
+          },
+          {
+            "time_s": 128.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 129.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 130.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 131.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 132.0,
+            "queue_pcu": 67.2
+          },
+          {
+            "time_s": 133.0,
+            "queue_pcu": 67.2
+          },
+          {
+            "time_s": 134.0,
+            "queue_pcu": 68.89999999999999
+          },
+          {
+            "time_s": 135.0,
+            "queue_pcu": 69.89999999999999
+          },
+          {
+            "time_s": 136.0,
+            "queue_pcu": 70.39999999999999
+          },
+          {
+            "time_s": 137.0,
+            "queue_pcu": 65.39999999999999
+          },
+          {
+            "time_s": 138.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 139.0,
+            "queue_pcu": 64.2
+          },
+          {
+            "time_s": 140.0,
+            "queue_pcu": 61.199999999999996
+          },
+          {
+            "time_s": 141.0,
+            "queue_pcu": 58.699999999999996
+          },
+          {
+            "time_s": 142.0,
+            "queue_pcu": 59.199999999999996
+          },
+          {
+            "time_s": 143.0,
+            "queue_pcu": 62.199999999999996
+          },
+          {
+            "time_s": 144.0,
+            "queue_pcu": 68.6
+          },
+          {
+            "time_s": 145.0,
+            "queue_pcu": 70.1
+          },
+          {
+            "time_s": 146.0,
+            "queue_pcu": 70.1
+          },
+          {
+            "time_s": 147.0,
+            "queue_pcu": 71.1
+          },
+          {
+            "time_s": 148.0,
+            "queue_pcu": 71.9
+          },
+          {
+            "time_s": 149.0,
+            "queue_pcu": 71.4
+          },
+          {
+            "time_s": 150.0,
+            "queue_pcu": 68.9
+          },
+          {
+            "time_s": 151.0,
+            "queue_pcu": 69.9
+          },
+          {
+            "time_s": 152.0,
+            "queue_pcu": 62.4
+          },
+          {
+            "time_s": 153.0,
+            "queue_pcu": 60.199999999999996
+          },
+          {
+            "time_s": 154.0,
+            "queue_pcu": 56.199999999999996
+          },
+          {
+            "time_s": 155.0,
+            "queue_pcu": 56.699999999999996
+          },
+          {
+            "time_s": 156.0,
+            "queue_pcu": 58.2
+          },
+          {
+            "time_s": 157.0,
+            "queue_pcu": 61.2
+          },
+          {
+            "time_s": 158.0,
+            "queue_pcu": 65.2
+          },
+          {
+            "time_s": 159.0,
+            "queue_pcu": 66.2
+          },
+          {
+            "time_s": 160.0,
+            "queue_pcu": 67.4
+          },
+          {
+            "time_s": 161.0,
+            "queue_pcu": 70.4
+          },
+          {
+            "time_s": 162.0,
+            "queue_pcu": 72.7
+          },
+          {
+            "time_s": 163.0,
+            "queue_pcu": 73.4
+          },
+          {
+            "time_s": 164.0,
+            "queue_pcu": 71.4
+          },
+          {
+            "time_s": 165.0,
+            "queue_pcu": 69.4
+          },
+          {
+            "time_s": 166.0,
+            "queue_pcu": 68.9
+          },
+          {
+            "time_s": 167.0,
+            "queue_pcu": 67.2
+          },
+          {
+            "time_s": 168.0,
+            "queue_pcu": 65.2
+          },
+          {
+            "time_s": 169.0,
+            "queue_pcu": 62.2
+          },
+          {
+            "time_s": 170.0,
+            "queue_pcu": 59.2
+          },
+          {
+            "time_s": 171.0,
+            "queue_pcu": 58.7
+          },
+          {
+            "time_s": 172.0,
+            "queue_pcu": 52.0
+          },
+          {
+            "time_s": 173.0,
+            "queue_pcu": 44.3
+          },
+          {
+            "time_s": 174.0,
+            "queue_pcu": 40.3
+          },
+          {
+            "time_s": 175.0,
+            "queue_pcu": 43.3
+          },
+          {
+            "time_s": 176.0,
+            "queue_pcu": 46.8
+          },
+          {
+            "time_s": 177.0,
+            "queue_pcu": 47.8
+          },
+          {
+            "time_s": 178.0,
+            "queue_pcu": 48.8
+          },
+          {
+            "time_s": 179.0,
+            "queue_pcu": 52.3
+          },
+          {
+            "time_s": 180.0,
+            "queue_pcu": 52.3
+          },
+          {
+            "time_s": 181.0,
+            "queue_pcu": 52.8
+          },
+          {
+            "time_s": 182.0,
+            "queue_pcu": 44.6
+          },
+          {
+            "time_s": 183.0,
+            "queue_pcu": 37.1
+          },
+          {
+            "time_s": 184.0,
+            "queue_pcu": 37.1
+          },
+          {
+            "time_s": 185.0,
+            "queue_pcu": 37.8
+          },
+          {
+            "time_s": 186.0,
+            "queue_pcu": 42.8
+          },
+          {
+            "time_s": 187.0,
+            "queue_pcu": 42.8
+          },
+          {
+            "time_s": 188.0,
+            "queue_pcu": 42.8
+          },
+          {
+            "time_s": 189.0,
+            "queue_pcu": 44.8
+          },
+          {
+            "time_s": 190.0,
+            "queue_pcu": 45.3
+          },
+          {
+            "time_s": 191.0,
+            "queue_pcu": 45.8
+          },
+          {
+            "time_s": 192.0,
+            "queue_pcu": 45.8
+          },
+          {
+            "time_s": 193.0,
+            "queue_pcu": 45.8
+          },
+          {
+            "time_s": 194.0,
+            "queue_pcu": 45.8
+          },
+          {
+            "time_s": 195.0,
+            "queue_pcu": 47.5
+          },
+          {
+            "time_s": 196.0,
+            "queue_pcu": 49.0
+          },
+          {
+            "time_s": 197.0,
+            "queue_pcu": 48.0
+          },
+          {
+            "time_s": 198.0,
+            "queue_pcu": 48.0
+          },
+          {
+            "time_s": 199.0,
+            "queue_pcu": 48.5
+          },
+          {
+            "time_s": 200.0,
+            "queue_pcu": 50.5
+          },
+          {
+            "time_s": 201.0,
+            "queue_pcu": 51.5
+          },
+          {
+            "time_s": 202.0,
+            "queue_pcu": 51.5
+          },
+          {
+            "time_s": 203.0,
+            "queue_pcu": 52.699999999999996
+          },
+          {
+            "time_s": 204.0,
+            "queue_pcu": 52.699999999999996
+          },
+          {
+            "time_s": 205.0,
+            "queue_pcu": 52.699999999999996
+          },
+          {
+            "time_s": 206.0,
+            "queue_pcu": 55.699999999999996
+          },
+          {
+            "time_s": 207.0,
+            "queue_pcu": 52.699999999999996
+          },
+          {
+            "time_s": 208.0,
+            "queue_pcu": 53.5
+          },
+          {
+            "time_s": 209.0,
+            "queue_pcu": 53.0
+          },
+          {
+            "time_s": 210.0,
+            "queue_pcu": 54.199999999999996
+          },
+          {
+            "time_s": 211.0,
+            "queue_pcu": 51.199999999999996
+          },
+          {
+            "time_s": 212.0,
+            "queue_pcu": 49.0
+          },
+          {
+            "time_s": 213.0,
+            "queue_pcu": 47.5
+          },
+          {
+            "time_s": 214.0,
+            "queue_pcu": 43.199999999999996
+          },
+          {
+            "time_s": 215.0,
+            "queue_pcu": 47.199999999999996
+          },
+          {
+            "time_s": 216.0,
+            "queue_pcu": 45.5
+          },
+          {
+            "time_s": 217.0,
+            "queue_pcu": 39.8
+          },
+          {
+            "time_s": 218.0,
+            "queue_pcu": 34.1
+          },
+          {
+            "time_s": 219.0,
+            "queue_pcu": 32.6
+          },
+          {
+            "time_s": 220.0,
+            "queue_pcu": 30.2
+          },
+          {
+            "time_s": 221.0,
+            "queue_pcu": 29.7
+          },
+          {
+            "time_s": 222.0,
+            "queue_pcu": 23.2
+          },
+          {
+            "time_s": 223.0,
+            "queue_pcu": 20.2
+          },
+          {
+            "time_s": 224.0,
+            "queue_pcu": 17.2
+          },
+          {
+            "time_s": 225.0,
+            "queue_pcu": 17.2
+          },
+          {
+            "time_s": 226.0,
+            "queue_pcu": 17.2
+          },
+          {
+            "time_s": 227.0,
+            "queue_pcu": 17.2
+          },
+          {
+            "time_s": 228.0,
+            "queue_pcu": 17.2
+          },
+          {
+            "time_s": 229.0,
+            "queue_pcu": 17.2
+          },
+          {
+            "time_s": 230.0,
+            "queue_pcu": 20.2
+          },
+          {
+            "time_s": 231.0,
+            "queue_pcu": 20.2
+          },
+          {
+            "time_s": 232.0,
+            "queue_pcu": 15.7
+          },
+          {
+            "time_s": 233.0,
+            "queue_pcu": 12.7
+          },
+          {
+            "time_s": 234.0,
+            "queue_pcu": 12.7
+          },
+          {
+            "time_s": 235.0,
+            "queue_pcu": 12.7
+          },
+          {
+            "time_s": 236.0,
+            "queue_pcu": 12.7
+          },
+          {
+            "time_s": 237.0,
+            "queue_pcu": 11.0
+          },
+          {
+            "time_s": 238.0,
+            "queue_pcu": 10.0
+          },
+          {
+            "time_s": 239.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 240.0,
+            "queue_pcu": 4.0
+          },
+          {
+            "time_s": 241.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 242.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 243.0,
+            "queue_pcu": 3.5
+          },
+          {
+            "time_s": 244.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 245.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 246.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 247.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 248.0,
+            "queue_pcu": 5.4
+          },
+          {
+            "time_s": 249.0,
+            "queue_pcu": 9.6
+          },
+          {
+            "time_s": 250.0,
+            "queue_pcu": 13.1
+          },
+          {
+            "time_s": 251.0,
+            "queue_pcu": 14.6
+          },
+          {
+            "time_s": 252.0,
+            "queue_pcu": 18.6
+          },
+          {
+            "time_s": 253.0,
+            "queue_pcu": 22.1
+          },
+          {
+            "time_s": 254.0,
+            "queue_pcu": 24.1
+          },
+          {
+            "time_s": 255.0,
+            "queue_pcu": 21.1
+          },
+          {
+            "time_s": 256.0,
+            "queue_pcu": 22.1
+          },
+          {
+            "time_s": 257.0,
+            "queue_pcu": 29.6
+          },
+          {
+            "time_s": 258.0,
+            "queue_pcu": 27.6
+          },
+          {
+            "time_s": 259.0,
+            "queue_pcu": 31.1
+          },
+          {
+            "time_s": 260.0,
+            "queue_pcu": 31.6
+          },
+          {
+            "time_s": 261.0,
+            "queue_pcu": 31.6
+          },
+          {
+            "time_s": 262.0,
+            "queue_pcu": 26.5
+          },
+          {
+            "time_s": 263.0,
+            "queue_pcu": 20.5
+          },
+          {
+            "time_s": 264.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 265.0,
+            "queue_pcu": 24.0
+          },
+          {
+            "time_s": 266.0,
+            "queue_pcu": 21.5
+          },
+          {
+            "time_s": 267.0,
+            "queue_pcu": 22.5
+          },
+          {
+            "time_s": 268.0,
+            "queue_pcu": 25.5
+          },
+          {
+            "time_s": 269.0,
+            "queue_pcu": 27.2
+          },
+          {
+            "time_s": 270.0,
+            "queue_pcu": 26.2
+          },
+          {
+            "time_s": 271.0,
+            "queue_pcu": 26.2
+          },
+          {
+            "time_s": 272.0,
+            "queue_pcu": 17.7
+          },
+          {
+            "time_s": 273.0,
+            "queue_pcu": 18.2
+          },
+          {
+            "time_s": 274.0,
+            "queue_pcu": 21.0
+          },
+          {
+            "time_s": 275.0,
+            "queue_pcu": 21.0
+          },
+          {
+            "time_s": 276.0,
+            "queue_pcu": 22.5
+          },
+          {
+            "time_s": 277.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 278.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 279.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 280.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 281.0,
+            "queue_pcu": 27.0
+          },
+          {
+            "time_s": 282.0,
+            "queue_pcu": 24.5
+          },
+          {
+            "time_s": 283.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 284.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 285.0,
+            "queue_pcu": 23.5
+          },
+          {
+            "time_s": 286.0,
+            "queue_pcu": 21.0
+          },
+          {
+            "time_s": 287.0,
+            "queue_pcu": 14.0
+          },
+          {
+            "time_s": 288.0,
+            "queue_pcu": 11.0
+          },
+          {
+            "time_s": 289.0,
+            "queue_pcu": 11.5
+          },
+          {
+            "time_s": 290.0,
+            "queue_pcu": 12.5
+          },
+          {
+            "time_s": 291.0,
+            "queue_pcu": 12.5
+          },
+          {
+            "time_s": 292.0,
+            "queue_pcu": 13.7
+          },
+          {
+            "time_s": 293.0,
+            "queue_pcu": 14.9
+          },
+          {
+            "time_s": 294.0,
+            "queue_pcu": 15.9
+          },
+          {
+            "time_s": 295.0,
+            "queue_pcu": 16.9
+          },
+          {
+            "time_s": 296.0,
+            "queue_pcu": 17.4
+          },
+          {
+            "time_s": 297.0,
+            "queue_pcu": 13.9
+          },
+          {
+            "time_s": 298.0,
+            "queue_pcu": 15.4
+          },
+          {
+            "time_s": 299.0,
+            "queue_pcu": 17.6
+          },
+          {
+            "time_s": 300.0,
+            "queue_pcu": 21.6
+          },
+          {
+            "time_s": 301.0,
+            "queue_pcu": 24.1
+          },
+          {
+            "time_s": 302.0,
+            "queue_pcu": 18.2
+          },
+          {
+            "time_s": 303.0,
+            "queue_pcu": 16.2
+          },
+          {
+            "time_s": 304.0,
+            "queue_pcu": 13.2
+          },
+          {
+            "time_s": 305.0,
+            "queue_pcu": 13.2
+          },
+          {
+            "time_s": 306.0,
+            "queue_pcu": 13.2
+          },
+          {
+            "time_s": 307.0,
+            "queue_pcu": 13.2
+          },
+          {
+            "time_s": 308.0,
+            "queue_pcu": 13.2
+          },
+          {
+            "time_s": 309.0,
+            "queue_pcu": 13.2
+          },
+          {
+            "time_s": 310.0,
+            "queue_pcu": 13.2
+          },
+          {
+            "time_s": 311.0,
+            "queue_pcu": 16.2
+          },
+          {
+            "time_s": 312.0,
+            "queue_pcu": 15.7
+          },
+          {
+            "time_s": 313.0,
+            "queue_pcu": 15.7
+          },
+          {
+            "time_s": 314.0,
+            "queue_pcu": 15.7
+          },
+          {
+            "time_s": 315.0,
+            "queue_pcu": 15.7
+          },
+          {
+            "time_s": 316.0,
+            "queue_pcu": 9.7
+          },
+          {
+            "time_s": 317.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 318.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 319.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 320.0,
+            "queue_pcu": 7.0
+          },
+          {
+            "time_s": 321.0,
+            "queue_pcu": 8.5
+          },
+          {
+            "time_s": 322.0,
+            "queue_pcu": 8.5
+          },
+          {
+            "time_s": 323.0,
+            "queue_pcu": 9.0
+          },
+          {
+            "time_s": 324.0,
+            "queue_pcu": 10.5
+          },
+          {
+            "time_s": 325.0,
+            "queue_pcu": 14.5
+          },
+          {
+            "time_s": 326.0,
+            "queue_pcu": 14.5
+          },
+          {
+            "time_s": 327.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 328.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 329.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 330.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 331.0,
+            "queue_pcu": 11.0
+          },
+          {
+            "time_s": 332.0,
+            "queue_pcu": 8.0
+          },
+          {
+            "time_s": 333.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 334.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 335.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 336.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 337.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 338.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 339.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 340.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 341.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 342.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 343.0,
+            "queue_pcu": 10.4
+          },
+          {
+            "time_s": 344.0,
+            "queue_pcu": 10.4
+          },
+          {
+            "time_s": 345.0,
+            "queue_pcu": 10.4
+          },
+          {
+            "time_s": 346.0,
+            "queue_pcu": 9.4
+          },
+          {
+            "time_s": 347.0,
+            "queue_pcu": 8.2
+          },
+          {
+            "time_s": 348.0,
+            "queue_pcu": 8.7
+          },
+          {
+            "time_s": 349.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 350.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 351.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 352.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 353.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 354.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 355.0,
+            "queue_pcu": 9.2
+          },
+          {
+            "time_s": 356.0,
+            "queue_pcu": 10.2
+          },
+          {
+            "time_s": 357.0,
+            "queue_pcu": 8.0
+          },
+          {
+            "time_s": 358.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 359.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 360.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 361.0,
+            "queue_pcu": 12.2
+          },
+          {
+            "time_s": 362.0,
+            "queue_pcu": 12.2
+          },
+          {
+            "time_s": 363.0,
+            "queue_pcu": 12.2
+          },
+          {
+            "time_s": 364.0,
+            "queue_pcu": 15.2
+          },
+          {
+            "time_s": 365.0,
+            "queue_pcu": 15.2
+          },
+          {
+            "time_s": 366.0,
+            "queue_pcu": 15.2
+          },
+          {
+            "time_s": 367.0,
+            "queue_pcu": 18.2
+          },
+          {
+            "time_s": 368.0,
+            "queue_pcu": 18.2
+          },
+          {
+            "time_s": 369.0,
+            "queue_pcu": 18.2
+          },
+          {
+            "time_s": 370.0,
+            "queue_pcu": 18.2
+          },
+          {
+            "time_s": 371.0,
+            "queue_pcu": 18.2
+          },
+          {
+            "time_s": 372.0,
+            "queue_pcu": 13.0
+          },
+          {
+            "time_s": 373.0,
+            "queue_pcu": 13.5
+          },
+          {
+            "time_s": 374.0,
+            "queue_pcu": 13.5
+          },
+          {
+            "time_s": 375.0,
+            "queue_pcu": 13.5
+          },
+          {
+            "time_s": 376.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 377.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 378.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 379.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 380.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 381.0,
+            "queue_pcu": 7.5
+          },
+          {
+            "time_s": 382.0,
+            "queue_pcu": 4.5
+          },
+          {
+            "time_s": 383.0,
+            "queue_pcu": 4.5
+          },
+          {
+            "time_s": 384.0,
+            "queue_pcu": 4.5
+          },
+          {
+            "time_s": 385.0,
+            "queue_pcu": 5.0
+          },
+          {
+            "time_s": 386.0,
+            "queue_pcu": 6.2
+          },
+          {
+            "time_s": 387.0,
+            "queue_pcu": 3.7
+          },
+          {
+            "time_s": 388.0,
+            "queue_pcu": 2.7
+          },
+          {
+            "time_s": 389.0,
+            "queue_pcu": 2.2
+          },
+          {
+            "time_s": 390.0,
+            "queue_pcu": 2.2
+          },
+          {
+            "time_s": 391.0,
+            "queue_pcu": 5.2
+          },
+          {
+            "time_s": 392.0,
+            "queue_pcu": 5.2
+          },
+          {
+            "time_s": 393.0,
+            "queue_pcu": 5.2
+          },
+          {
+            "time_s": 394.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 395.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 396.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 397.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 398.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 399.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 400.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 401.0,
+            "queue_pcu": 5.7
+          },
+          {
+            "time_s": 402.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 403.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 404.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 405.0,
+            "queue_pcu": 1.7
+          },
+          {
+            "time_s": 406.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 407.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 408.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 409.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 410.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 411.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 412.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 413.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 414.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 415.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 416.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 417.0,
+            "queue_pcu": 3.0
+          },
+          {
+            "time_s": 418.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 419.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 420.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 421.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 422.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 423.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 424.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 425.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 426.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 427.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 428.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 429.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 430.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 431.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 432.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 433.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 434.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 435.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 436.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 437.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 438.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 439.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 440.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 441.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 442.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 443.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 444.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 445.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 446.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 447.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 448.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 449.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 450.0,
+            "queue_pcu": 0.5
+          },
+          {
+            "time_s": 451.0,
+            "queue_pcu": 1.7
+          },
+          {
+            "time_s": 452.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 453.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 454.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 455.0,
+            "queue_pcu": 4.7
+          },
+          {
+            "time_s": 456.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 457.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 458.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 459.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 460.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 461.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 462.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 463.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 464.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 465.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 466.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 467.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 468.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 469.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 470.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 471.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 472.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 473.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 474.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 475.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 476.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 477.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 478.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 479.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 480.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 481.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 482.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 483.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 484.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 485.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 486.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 487.0,
+            "queue_pcu": 0.0
+          },
+          {
+            "time_s": 488.0,
+            "queue_pcu": 0.0
+          }
+        ],
+        "priority_requests": [
+          {
+            "time_s": 121.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 4.06951905299306,
+              "speed_mps": 11.56951905299306,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 175.93048094700694
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 184.5,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 1.6527884361418657,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 55.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 122.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 12.203747122216008,
+              "speed_mps": 12.216557323246748,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 163.7139236237602
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 180.41767074597618,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 4.0823292540238,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 56.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 123.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 17.58560508854912,
+              "speed_mps": 11.151045384945833,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 152.56287823881436
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 174.64848332736346,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 5.769187418612721,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 57.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 124.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 21.990475705733388,
+              "speed_mps": 12.265585066297577,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 140.2972931725168
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 166.78776887825018,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 7.8607144491133045,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 58.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 125.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 23.37686000108374,
+              "speed_mps": 11.086740447104463,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 129.21055272541233
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 157.08741272649607,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 9.700356151754105,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 59.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 126.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 24.27026000215656,
+              "speed_mps": 11.850352210820207,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 117.36020051459211
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 146.13046051674866,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 10.956952209747396,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "yellow",
+            "pending_green": 15,
+            "time_in_green_s": 60.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 127.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 25.66109478784106,
+              "speed_mps": 12.304558540823423,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 105.05564197376869
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 135.21673676160975,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 10.913723755138927,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "yellow",
+            "pending_green": 15,
+            "time_in_green_s": 60.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 128.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 25.866804489211063,
+              "speed_mps": 10.88555424824685,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 94.17008772552184
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 124.5368922147329,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 10.679844546876847,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "yellow",
+            "pending_green": 15,
+            "time_in_green_s": 60.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 129.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 26.378315772335412,
+              "speed_mps": 10.978545207193607,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 83.19154251832823
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 114.06985829066365,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 10.467033924069256,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "allred",
+            "pending_green": 15,
+            "time_in_green_s": 60.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 130.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 27.8088230821061,
+              "speed_mps": 11.66576380772844,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 71.5257787105998
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 103.8346017927059,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 10.235256497957744,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "allred",
+            "pending_green": 15,
+            "time_in_green_s": 60.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 131.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 28.996519623103026,
+              "speed_mps": 11.778583140008637,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 59.747195570591145
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 93.24371519369417,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 10.59088659901172,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 0.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 132.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 26.953274114125165,
+              "speed_mps": 7.846542939693027,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 51.90065263089812
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 83.35392674502329,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 9.88978844867088,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 1.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 133.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 21.15315443035486,
+              "speed_mps": 4.389433659222123,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 47.51121897167599
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 73.16437340203085,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 10.18955334299244,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 2.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 134.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 10.468098508501527,
+              "speed_mps": 0.31974700079506085,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 47.19147197088094
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 62.15957047938247,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 11.004802922648377,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 3.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 135.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 3.7419274153367326,
+              "speed_mps": 0.1913635217512017,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 47.000108449129726
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 55.24203586446646,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 6.91753461491601,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 4.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 136.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.33322120076266515,
+              "speed_mps": 0.06739604806374308,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.93271240106597
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 51.765933601828635,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 3.4761022626378284,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 5.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 137.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.07430252629833944,
+              "speed_mps": 0.01625734579641272,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.91645505526955
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 51.49075758156789,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.275176020260735,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 6.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 138.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.007701410559207034,
+              "speed_mps": 0.005293376641304744,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.91116167862825
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.418863089187454,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.07189449238042421,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 7.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 139.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.004929656552292272,
+              "speed_mps": 0.0036048208932514185,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90755685773499
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.41248651428728,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.006376574900165126,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 8.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 140.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0037301062771746274,
+              "speed_mps": 0.0013479101756035678,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40993905383655,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0025474604507274316,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 9.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 141.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0016652510273047483,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40787419858668,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.002064855249873698,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": "yellow",
+            "pending_green": 9,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 142.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0011495639973588823,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40735851155674,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0005156870299379946,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": "yellow",
+            "pending_green": 9,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 143.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.00012965279113582353,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": "yellow",
+            "pending_green": 9,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 144.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": "allred",
+            "pending_green": 9,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 145.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 15,
+            "transition_stage": "allred",
+            "pending_green": 9,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 146.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 0.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": true
+          },
+          {
+            "time_s": 147.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f44_side_ns_4_truck_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 1.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": true
+          },
+          {
+            "time_s": 148.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f81_turn_in_4_auto_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f49_side_sn_4_truck_h8.0"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 2.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 149.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f81_turn_in_4_auto_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f49_side_sn_4_truck_h8.0"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 3.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 150.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f81_turn_in_4_auto_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f49_side_sn_4_truck_h8.0"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 4.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 151.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010199112062139193,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.90620894755938
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f81_turn_in_4_auto_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f49_side_sn_4_truck_h8.0"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 5.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 152.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.1450440932782726,
+              "speed_mps": 0.14402418207204695,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.76218476548732
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f81_turn_in_4_auto_h8.0",
+            "distance_m": 51.40722885876559,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f49_side_sn_4_truck_h8.0"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 6.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 153.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.66211599124955,
+              "speed_mps": 0.6009273284967451,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 46.16125743699058
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f81_turn_in_4_auto_h8.0",
+            "distance_m": 51.32337342824013,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.08385543052546574,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f45_side_sn_4_bike_h8.1",
+              "f49_side_sn_4_truck_h8.0"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 7.0,
+            "clearing_vehicles": 3,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 154.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 1.7000879567415552,
+              "speed_mps": 1.4674556076404164,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 44.69380182935018
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 50.893889786091734,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.4294836421483993,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f45_side_sn_4_bike_h8.1",
+              "f49_side_sn_4_truck_h8.0"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 8.0,
+            "clearing_vehicles": 3,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 155.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 2.9421400694248234,
+              "speed_mps": 2.0955111415330223,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 42.598290687817155
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 50.04043075724198,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.8534590288497476,
+            "clearing_vehicle_ids": [
+              "f44_side_ns_4_truck_h8.0",
+              "f45_side_sn_4_bike_h8.1"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 9.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 156.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 2.4640453782723455,
+              "speed_mps": 1.9922429381738644,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 40.606047749643295
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 47.57009312791564,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 2.4703376293263366,
+            "clearing_vehicle_ids": [
+              "f45_side_sn_4_bike_h8.1"
+            ],
+            "current_green": 9,
+            "transition_stage": "yellow",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 157.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 3.4102353721188763,
+              "speed_mps": 2.637831261336293,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 37.96821648830701
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 45.87845186042588,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 1.691641267489763,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "yellow",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 158.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 2.1154539147819946,
+              "speed_mps": 1.0955479643279167,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.87266852397909
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 43.48812243876108,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 2.3903294216648128,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "yellow",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 159.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.8513574956524792,
+              "speed_mps": 0.26341642533966847,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.609252098639416
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 41.960609594291896,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 1.5275128444691732,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "allred",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 160.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.36358409419622717,
+              "speed_mps": 0.08194308233656994,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.52730901630284
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 41.390893110499064,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.5697164837928397,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "allred",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 161.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.1375311125958376,
+              "speed_mps": 0.0780316643691585,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.44927735193369
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 41.086808464529526,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.3040846459695277,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 0.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 162.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.07302594382451844,
+              "speed_mps": 0.021171444231124024,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.42810590770256
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f82_turn_in_4_car_h8.0",
+            "distance_m": 41.00113185152708,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.08567661300244184,
+            "clearing_vehicle_ids": [
+              "f80_turn_in_4_bike_h8.0",
+              "f81_turn_in_4_auto_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 1.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 163.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0408517963023769,
+              "speed_mps": 0.01692427811479237,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.41118162958776
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f82_turn_in_4_car_h8.0",
+            "distance_m": 40.952033425890136,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.049098425636953255,
+            "clearing_vehicle_ids": [
+              "f80_turn_in_4_bike_h8.0",
+              "f81_turn_in_4_auto_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 2.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 164.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.013950446126841598,
+              "speed_mps": 0.0029816968680984597,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.40819993271967
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f82_turn_in_4_car_h8.0",
+            "distance_m": 40.92215037884651,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.029883047043623514,
+            "clearing_vehicle_ids": [
+              "f80_turn_in_4_bike_h8.0",
+              "f81_turn_in_4_auto_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 3.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 165.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.005572556004267426,
+              "speed_mps": 0.0017541871836668098,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 36.40644574553599
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f83_turn_in_4_bus_h8.0",
+            "distance_m": 40.91201830154026,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.010132077306241157,
+            "clearing_vehicle_ids": [
+              "f80_turn_in_4_bike_h8.0",
+              "f81_turn_in_4_auto_h8.0",
+              "f82_turn_in_4_car_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 4.0,
+            "clearing_vehicles": 3,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 166.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.4437136411872018,
+              "speed_mps": 0.44260282517736527,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 35.963842920358616
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": "f83_turn_in_4_bus_h8.0",
+            "distance_m": 40.90755656154582,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.004461739994437136,
+            "clearing_vehicle_ids": [
+              "f81_turn_in_4_auto_h8.0",
+              "f82_turn_in_4_car_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 5.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 167.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 1.5531259388659464,
+              "speed_mps": 1.3395962066305402,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 34.62424671372807
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 40.677372652594016,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.23018390895180355,
+            "clearing_vehicle_ids": [
+              "f82_turn_in_4_car_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 6.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 168.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 1.5220526803782377,
+              "speed_mps": 1.3446993723630696,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 33.279547341365
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 39.30160002174324,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 1.3757726308507712,
+            "clearing_vehicle_ids": [
+              "f82_turn_in_4_car_h8.0",
+              "f83_turn_in_4_bus_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 7.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 169.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 3.751112189771419,
+              "speed_mps": 3.1986136258778166,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 30.08093371548719
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 38.33204590525861,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.9695541164846242,
+            "clearing_vehicle_ids": [
+              "f83_turn_in_4_bus_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 8.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 170.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 5.139930887648575,
+              "speed_mps": 3.9920318978976796,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 26.088901817589516
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 35.72883270523809,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 2.603213200020519,
+            "clearing_vehicle_ids": [
+              "f83_turn_in_4_bus_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 9.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 171.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 5.441038284393272,
+              "speed_mps": 4.338611317106912,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 21.750290500482606
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 31.69132878487588,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 4.0375039203622,
+            "clearing_vehicle_ids": [
+              "f83_turn_in_4_bus_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 172.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 6.57745264922238,
+              "speed_mps": 5.044843315164126,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 16.70544718531849
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 27.78289983454087,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 3.908428950335021,
+            "clearing_vehicle_ids": [
+              "f83_turn_in_4_bus_h8.0",
+              "f84_turn_in_4_truck_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 11.0,
+            "clearing_vehicles": 2,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 173.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 6.533962301520404,
+              "speed_mps": 5.502878216867512,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 11.202568968450976
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 22.23653126997138,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 5.5463685645694865,
+            "clearing_vehicle_ids": [
+              "f84_turn_in_4_truck_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 12.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 174.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 7.105378958616853,
+              "speed_mps": 6.535757295250124,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 4.66681167320084
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 16.272190631817693,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 5.964340638153696,
+            "clearing_vehicle_ids": [
+              "f84_turn_in_4_truck_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 13.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 175.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 3.9364747954689108,
+              "speed_mps": 3.2439949969278294,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.4228166762730154
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 9.859291471741926,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 6.412899160075773,
+            "clearing_vehicle_ids": [
+              "f84_turn_in_4_truck_h8.0"
+            ],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 14.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 176.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.7750009540341125,
+              "speed_mps": 0.26374257818083524,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.1590740980921908
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 6.434075052126303,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 3.4252164196156105,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 15.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 177.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.14812410616988814,
+              "speed_mps": 0.11449175959732412,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0445823384948767
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 5.692706444664765,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.7413686074615301,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 16.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 178.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.05159347497064459,
+              "speed_mps": 0.03151170992278892,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0130706285720805
+                }
+              ]
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 5.564664103542725,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.1280423411220485,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 17.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          },
+          {
+            "time_s": 179.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.01966883459030555,
+              "speed_mps": 0.010973133638972449,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0020974949331105
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f40_side_ns_4_bike_h8.1",
+            "distance_m": 5.521766329523416,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.042897774019300526,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "yellow",
+            "pending_green": 9,
+            "time_in_green_s": 18.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 180.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.007042217815268259,
+              "speed_mps": 0.0010452300499940391,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0010522648831284
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f40_side_ns_4_bike_h8.1",
+            "distance_m": 5.508094482698397,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.013671846825032098,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "yellow",
+            "pending_green": 9,
+            "time_in_green_s": 18.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 181.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.001434413962584813,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0010522648831284
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f40_side_ns_4_bike_h8.1",
+            "distance_m": 5.502486678845713,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0056078038526863275,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "yellow",
+            "pending_green": 9,
+            "time_in_green_s": 18.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 182.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010898932899578995,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0010522648831284
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f40_side_ns_4_bike_h8.1",
+            "distance_m": 5.502142158173086,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0003445206726148758,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "allred",
+            "pending_green": 9,
+            "time_in_green_s": 18.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 183.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010898932899578995,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0010522648831284
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f40_side_ns_4_bike_h8.1",
+            "distance_m": 5.502142158173086,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": "allred",
+            "pending_green": 9,
+            "time_in_green_s": 18.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 184.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 9,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 0.0010898932899578995,
+              "speed_mps": 0.0,
+              "next_signals": [
+                {
+                  "tls": "J4",
+                  "link_index": 1,
+                  "distance_m": 1.0010522648831284
+                }
+              ]
+            },
+            "service_link_index": 1,
+            "queue_head": "f40_side_ns_4_bike_h8.1",
+            "distance_m": 5.502142158173086,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 0.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": true
+          },
+          {
+            "time_s": 185.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f40_side_ns_4_bike_h8.1",
+              "gap_m": 1.782286118142423,
+              "speed_mps": 1.781196224852465,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 5.502142158173086,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [
+              "f40_side_ns_4_bike_h8.1"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 1.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 186.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f84_turn_in_4_truck_h8.0",
+              "gap_m": 138.4525642934217,
+              "speed_mps": 12.093527376352997,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 4.595485011119365,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.9066571470537218,
+            "clearing_vehicle_ids": [
+              "f40_side_ns_4_bike_h8.1"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 2.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 187.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f84_turn_in_4_truck_h8.0",
+              "gap_m": 147.63898966573643,
+              "speed_mps": 12.050012676910685,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.7318977065234265,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 2.8635873045959506,
+            "clearing_vehicle_ids": [
+              "f40_side_ns_4_bike_h8.1"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 3.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 188.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f84_turn_in_4_truck_h8.0",
+              "gap_m": 159.2900508088639,
+              "speed_mps": 12.25546180624906,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.1274970434018314,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.6044006631215968,
+            "clearing_vehicle_ids": [
+              "f40_side_ns_4_bike_h8.1"
+            ],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 4.0,
+            "clearing_vehicles": 1,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 189.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f84_turn_in_4_truck_h8.0",
+              "gap_m": 171.31786682302572,
+              "speed_mps": 12.106456936271117,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0488561212925447,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.07864092210927272,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 5.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 190.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f84_turn_in_4_truck_h8.0",
+              "gap_m": 183.69960680625127,
+              "speed_mps": 12.422477761566826,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0081183429512635,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.040737778341281,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 6.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 191.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f84_turn_in_4_truck_h8.0",
+              "gap_m": 196.05522740603726,
+              "speed_mps": 12.3603465457486,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0033923969886587,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.00472594596261801,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 7.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 192.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f84_turn_in_4_truck_h8.0",
+              "gap_m": 208.0851001734482,
+              "speed_mps": 12.031380234569498,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.001884929830112,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.001507467158549801,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 8.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 193.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": {
+              "vehicle": "f82_turn_in_4_car_h8.0",
+              "gap_m": 302.4584140948063,
+              "speed_mps": 12.511613437086046,
+              "next_signals": []
+            },
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0012877229083301,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0005972069217773357,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 9.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 194.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": null,
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0010172983097618,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0002704245985609495,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "yellow",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 195.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": null,
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0010172983097618,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "yellow",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 196.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": null,
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0010172983097618,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "yellow",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 197.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": null,
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0010172983097618,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "allred",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 198.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": null,
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0010172983097618,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 9,
+            "transition_stage": "allred",
+            "pending_green": 12,
+            "time_in_green_s": 10.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": false,
+            "target_active": false
+          },
+          {
+            "time_s": 199.0,
+            "vehicle": "ambulance_probe",
+            "tls": "J4",
+            "target": 12,
+            "leader": null,
+            "service_link_index": 2,
+            "queue_head": null,
+            "distance_m": 1.0010172983097618,
+            "link_index": 2,
+            "vehicle_road": "N4_J4",
+            "vehicle_speed_mps": 0.0,
+            "clearing_vehicle_ids": [],
+            "current_green": 12,
+            "transition_stage": null,
+            "pending_green": null,
+            "time_in_green_s": 0.0,
+            "clearing_vehicles": 0,
+            "ambulance_movement_active": true,
+            "target_active": true
+          }
+        ]
+      },
+      "ambulance": {
+        "id": "ambulance_probe",
+        "depart": "120.00",
+        "departLane": "N4_J4_0",
+        "departPos": "5.10",
+        "departPosLat": "0.00",
+        "departSpeed": "1.65",
+        "departDelay": "0.00",
+        "arrival": "225.00",
+        "arrivalLane": "J4_E5_1",
+        "arrivalPos": "292.80",
+        "arrivalPosLat": "0.00",
+        "arrivalSpeed": "13.20",
+        "duration": "105.00",
+        "routeLength": "494.15",
+        "waitingTime": "39.00",
+        "waitingCount": "4",
+        "stopTime": "0.00",
+        "timeLoss": "65.28",
+        "rerouteNo": "0",
+        "devices": "tripinfo_ambulance_probe emissions_ambulance_probe",
+        "vType": "ambulance_pilot",
+        "speedFactor": "1.00",
+        "vaporized": ""
+      },
+      "regular_loss": {
+        "f25_side_sn_2_bike_h8.0": 14.31,
+        "f55_turn_out_1_bike_h8.0": 4.07,
+        "f20_side_ns_2_bike_h8.0": 12.61,
+        "f30_side_ns_3_bike_h8.0": 12.22,
+        "f21_side_ns_2_auto_h8.0": 12.33,
+        "f36_side_sn_3_auto_h8.0": 10.88,
+        "f10_side_ns_1_bike_h8.0": 16.48,
+        "f22_side_ns_2_car_h8.0": 12.83,
+        "f37_side_sn_3_car_h8.0": 18.24,
+        "f26_side_sn_2_auto_h8.0": 7.83,
+        "f31_side_ns_3_auto_h8.0": 8.66,
+        "f15_side_sn_1_bike_h8.0": 14.17,
+        "f27_side_sn_2_car_h8.0": 12.06,
+        "f32_side_ns_3_car_h8.0": 15.14,
+        "f16_side_sn_1_auto_h8.0": 14.14,
+        "f28_side_sn_2_bus_h8.0": 9.93,
+        "f33_side_ns_3_bus_h8.0": 16.41,
+        "f17_side_sn_1_car_h8.0": 22.49,
+        "f23_side_ns_2_bus_h8.0": 12.04,
+        "f35_side_sn_3_bike_h8.0": 11.11,
+        "f11_side_ns_1_auto_h8.0": 9.99,
+        "f18_side_sn_1_bus_h8.0": 15.73,
+        "f12_side_ns_1_car_h8.0": 23.95,
+        "f38_side_sn_3_bus_h8.0": 19.29,
+        "f40_side_ns_4_bike_h8.0": 17.48,
+        "f41_side_ns_4_auto_h8.0": 19.57,
+        "f45_side_sn_4_bike_h8.0": 17.14,
+        "f13_side_ns_1_bus_h8.0": 18.28,
+        "f42_side_ns_4_car_h8.0": 28.74,
+        "f46_side_sn_4_auto_h8.0": 25.75,
+        "f43_side_ns_4_bus_h8.0": 22.99,
+        "f47_side_sn_4_car_h8.0": 27.29,
+        "f48_side_sn_4_bus_h8.0": 20.69,
+        "f56_turn_out_1_auto_h8.0": 26.49,
+        "f57_turn_out_1_car_h8.0": 29.88,
+        "f58_turn_out_1_bus_h8.0": 49.35,
+        "f24_side_ns_2_truck_h8.0": 63.07,
+        "f29_side_sn_2_truck_h8.0": 62.35,
+        "f65_turn_out_2_bike_h8.0": 45.71,
+        "f66_turn_out_2_auto_h8.0": 43.13,
+        "f69_turn_out_2_truck_h8.0": 39.24,
+        "f67_turn_out_2_car_h8.0": 52.48,
+        "f59_turn_out_1_truck_h8.0": 80.37,
+        "f39_side_sn_3_truck_h8.0": 118.73,
+        "f34_side_ns_3_truck_h8.0": 114.62,
+        "f35_side_sn_3_bike_h8.1": 4.76,
+        "f44_side_ns_4_truck_h8.0": 125.14,
+        "f49_side_sn_4_truck_h8.0": 125.61,
+        "f75_turn_out_3_bike_h8.0": 83.45,
+        "f45_side_sn_4_bike_h8.1": 16.2,
+        "f76_turn_out_3_auto_h8.0": 64.09,
+        "f81_turn_in_4_auto_h8.0": 134.16,
+        "f80_turn_in_4_bike_h8.0": 133.03,
+        "f82_turn_in_4_car_h8.0": 135.92,
+        "f5_main_ew_bike_h8.0": 96.57,
+        "f83_turn_in_4_bus_h8.0": 135.55,
+        "f84_turn_in_4_truck_h8.0": 136.63,
+        "f5_main_ew_bike_h8.1": 47.19,
+        "f7_main_ew_car_h8.0": 67.67,
+        "f8_main_ew_bus_h8.0": 91.76,
+        "f40_side_ns_4_bike_h8.1": 52.23,
+        "f77_turn_out_3_car_h8.0": 78.26,
+        "f6_main_ew_auto_h8.0": 61.15,
+        "f9_main_ew_truck_h8.0": 81.5,
+        "f68_turn_out_2_bus_h8.0": 121.03,
+        "f25_side_sn_2_bike_h8.1": 63.58,
+        "f20_side_ns_2_bike_h8.1": 60.83,
+        "f14_side_ns_1_truck_h8.0": 187.0,
+        "f19_side_sn_1_truck_h8.0": 185.58,
+        "f15_side_sn_1_bike_h8.1": 82.32,
+        "f0_main_we_bike_h8.0": 139.87,
+        "f2_main_we_car_h8.0": 127.59,
+        "f85_turn_out_4_bike_h8.0": 95.1,
+        "f1_main_we_auto_h8.0": 131.94,
+        "f60_turn_in_2_bike_h8.0": 158.0,
+        "f62_turn_in_2_car_h8.0": 155.45,
+        "f87_turn_out_4_car_h8.0": 108.93,
+        "f4_main_we_truck_h8.0": 130.25,
+        "f86_turn_out_4_auto_h8.0": 99.57,
+        "f3_main_we_bus_h8.0": 118.66,
+        "f61_turn_in_2_auto_h8.0": 141.7,
+        "f63_turn_in_2_bus_h8.0": 147.79,
+        "f70_turn_in_3_bike_h8.0": 175.21,
+        "f71_turn_in_3_auto_h8.0": 183.11,
+        "f78_turn_out_3_bus_h8.0": 133.15,
+        "f0_main_we_bike_h8.1": 100.49,
+        "f64_turn_in_2_truck_h8.0": 148.17,
+        "f72_turn_in_3_car_h8.0": 186.96,
+        "f73_turn_in_3_bus_h8.0": 178.98,
+        "f79_turn_out_3_truck_h8.0": 160.89,
+        "f45_side_sn_4_bike_h8.2": 19.79,
+        "f47_side_sn_4_car_h8.1": 16.45,
+        "f40_side_ns_4_bike_h8.2": 13.36,
+        "f42_side_ns_4_car_h8.1": 18.09,
+        "f10_side_ns_1_bike_h8.1": 150.59,
+        "f17_side_sn_1_car_h8.1": 23.44,
+        "f20_side_ns_2_bike_h8.2": 36.73,
+        "f12_side_ns_1_car_h8.1": 25.68,
+        "f25_side_sn_2_bike_h8.2": 35.53,
+        "f0_main_we_bike_h8.3": 114.38,
+        "f10_side_ns_1_bike_h8.2": 26.53,
+        "f27_side_sn_2_car_h8.1": 29.04,
+        "f0_main_we_bike_h8.2": 143.18,
+        "f0_main_we_bike_h8.4": 75.86,
+        "f15_side_sn_1_bike_h8.2": 24.07,
+        "f2_main_we_car_h8.2": 83.77,
+        "f22_side_ns_2_car_h8.1": 26.63,
+        "f88_turn_out_4_bus_h8.0": 150.94,
+        "f2_main_we_car_h8.1": 111.19,
+        "f55_turn_out_1_bike_h8.1": 34.45,
+        "f74_turn_in_3_truck_h8.0": 233.62,
+        "f5_main_ew_bike_h8.3": 128.61,
+        "f7_main_ew_car_h8.2": 86.39,
+        "f5_main_ew_bike_h8.2": 150.24,
+        "f5_main_ew_bike_h8.4": 81.27,
+        "f1_main_we_auto_h8.1": 107.66,
+        "f0_main_we_bike_h8.5": 49.28,
+        "f80_turn_in_4_bike_h8.1": 39.21,
+        "f89_turn_out_4_truck_h8.0": 176.37,
+        "f50_turn_in_1_bike_h8.0": 240.08,
+        "f1_main_we_auto_h8.2": 33.18,
+        "f4_main_we_truck_h8.1": 71.09,
+        "f52_turn_in_1_car_h8.0": 231.43,
+        "f2_main_we_car_h8.3": 46.66,
+        "f5_main_ew_bike_h8.5": 73.86,
+        "f65_turn_out_2_bike_h8.1": 43.72,
+        "f6_main_ew_auto_h8.2": 39.58,
+        "f7_main_ew_car_h8.3": 37.41,
+        "f6_main_ew_auto_h8.1": 132.92,
+        "f9_main_ew_truck_h8.1": 93.46,
+        "f7_main_ew_car_h8.1": 153.38,
+        "f0_main_we_bike_h8.7": 32.88,
+        "f5_main_ew_bike_h8.7": 48.38,
+        "f0_main_we_bike_h8.6": 44.64,
+        "f5_main_ew_bike_h8.8": 11.68,
+        "f51_turn_in_1_auto_h8.0": 243.28,
+        "f75_turn_out_3_bike_h8.1": 45.05,
+        "f3_main_we_bus_h8.1": 72.78,
+        "f30_side_ns_3_bike_h8.2": 135.68,
+        "f37_side_sn_3_car_h8.1": 129.56,
+        "f54_turn_in_1_truck_h8.0": 270.4,
+        "f2_main_we_car_h8.4": 36.31,
+        "f53_turn_in_1_bus_h8.0": 256.21,
+        "f30_side_ns_3_bike_h8.1": 250.35,
+        "f0_main_we_bike_h8.8": 41.54,
+        "f50_turn_in_1_bike_h8.1": 69.1,
+        "f35_side_sn_3_bike_h8.2": 130.92,
+        "f8_main_ew_bus_h8.1": 105.59,
+        "f32_side_ns_3_car_h8.1": 125.65,
+        "f60_turn_in_2_bike_h8.1": 66.73,
+        "f7_main_ew_car_h8.4": 37.5,
+        "f5_main_ew_bike_h8.6": 35.16,
+        "f85_turn_out_4_bike_h8.1": 35.51,
+        "f6_main_ew_auto_h8.3": 45.92,
+        "f5_main_ew_bike_h8.9": 40.5,
+        "f9_main_ew_truck_h8.2": 43.85,
+        "f70_turn_in_3_bike_h8.1": 138.87,
+        "f0_main_we_bike_h8.9": 83.85,
+        "f1_main_we_auto_h8.3": 57.64,
+        "f4_main_we_truck_h8.2": 69.18
+      },
+      "regular_unfinished": 0
+    }
+  ]
+}

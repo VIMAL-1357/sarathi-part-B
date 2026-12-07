@@ -1,0 +1,745 @@
+{
+  "old_airport_road": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\old_airport_road\\corridor.net.xml",
+    "network_sha256": "c129325543cc8b8a6a1417758c7ff64606810a6001cb04dff7c4655cf03d9af7",
+    "screening_vehicle_length_m": 12.0,
+    "links": [
+      {
+        "edge": "1279028555#0",
+        "from_junction": "3505728547",
+        "to_junction": "247989291",
+        "lane_lengths_m": [
+          0.16,
+          0.16
+        ],
+        "shortest_lane_m": 0.16
+      },
+      {
+        "edge": "-1087942874",
+        "from_junction": "343322993",
+        "to_junction": "9109685179",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "-1294930051#1",
+        "from_junction": "cluster_12000439030_1259504152",
+        "to_junction": "12000439027",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "-377248114",
+        "from_junction": "11337845995",
+        "to_junction": "11337845996",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "-460225733#1",
+        "from_junction": "cluster_253180008_298830842",
+        "to_junction": "4558992269",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1087942874",
+        "from_junction": "9109685179",
+        "to_junction": "343322993",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1135874175#4",
+        "from_junction": "10588574300",
+        "to_junction": "10588579709",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1194673415",
+        "from_junction": "cluster_253180008_298830842",
+        "to_junction": "9773097053",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1194673417",
+        "from_junction": "11740112695",
+        "to_junction": "cluster_253180008_298830842",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1294930051#0",
+        "from_junction": "12000439027",
+        "to_junction": "cluster_12000439030_1259504152",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1303738156#0",
+        "from_junction": "1368801717",
+        "to_junction": "cluster_12000439030_1259504152",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1424719318",
+        "from_junction": "11337846018",
+        "to_junction": "11337845996",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1474400869",
+        "from_junction": "cluster_13392488509_347261831",
+        "to_junction": "13392488511",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "232342996",
+        "from_junction": "343326429",
+        "to_junction": "442065760",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "377248114",
+        "from_junction": "11337845996",
+        "to_junction": "11337845995",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "399000523#0",
+        "from_junction": "4017395228",
+        "to_junction": "cluster_2130361900_343334152",
+        "lane_lengths_m": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "464465168",
+        "from_junction": "13392488511",
+        "to_junction": "cluster_13392488509_347261831",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "460225733#0",
+        "from_junction": "4558992269",
+        "to_junction": "cluster_253180008_298830842",
+        "lane_lengths_m": [
+          0.29
+        ],
+        "shortest_lane_m": 0.29
+      },
+      {
+        "edge": "431532857#4",
+        "from_junction": "6182972886",
+        "to_junction": "9773097102",
+        "lane_lengths_m": [
+          0.59,
+          0.59
+        ],
+        "shortest_lane_m": 0.59
+      },
+      {
+        "edge": "1223671108",
+        "from_junction": "11350180411",
+        "to_junction": "442065737",
+        "lane_lengths_m": [
+          1.43
+        ],
+        "shortest_lane_m": 1.43
+      },
+      {
+        "edge": "1302988907",
+        "from_junction": "12067366803",
+        "to_junction": "325156509",
+        "lane_lengths_m": [
+          1.73,
+          1.73
+        ],
+        "shortest_lane_m": 1.73
+      },
+      {
+        "edge": "1279028556#0",
+        "from_junction": "442065750",
+        "to_junction": "442065739",
+        "lane_lengths_m": [
+          2.69,
+          2.69
+        ],
+        "shortest_lane_m": 2.69
+      },
+      {
+        "edge": "1279028557#0",
+        "from_junction": "2412141879",
+        "to_junction": "cluster_2130361900_343334152",
+        "lane_lengths_m": [
+          2.8,
+          2.8
+        ],
+        "shortest_lane_m": 2.8
+      },
+      {
+        "edge": "460225732#0",
+        "from_junction": "11740112695",
+        "to_junction": "4558992269",
+        "lane_lengths_m": [
+          2.84
+        ],
+        "shortest_lane_m": 2.84
+      },
+      {
+        "edge": "1314297629",
+        "from_junction": "325156509",
+        "to_junction": "12067366800",
+        "lane_lengths_m": [
+          3.16,
+          3.16,
+          3.16
+        ],
+        "shortest_lane_m": 3.16
+      },
+      {
+        "edge": "735037028#4",
+        "from_junction": "11399572672",
+        "to_junction": "256093166",
+        "lane_lengths_m": [
+          3.49
+        ],
+        "shortest_lane_m": 3.49
+      },
+      {
+        "edge": "-1136907782",
+        "from_junction": "10088970616",
+        "to_junction": "11400117615",
+        "lane_lengths_m": [
+          3.85
+        ],
+        "shortest_lane_m": 3.85
+      },
+      {
+        "edge": "1136907782",
+        "from_junction": "11400117615",
+        "to_junction": "10088970616",
+        "lane_lengths_m": [
+          3.98
+        ],
+        "shortest_lane_m": 3.98
+      },
+      {
+        "edge": "464465172#1",
+        "from_junction": "464465172#1-AddedOnRampNode",
+        "to_junction": "347260618",
+        "lane_lengths_m": [
+          4.17,
+          4.17,
+          4.17
+        ],
+        "shortest_lane_m": 4.17
+      },
+      {
+        "edge": "1460212279#0",
+        "from_junction": "11337845996",
+        "to_junction": "cluster_13392488509_347261831",
+        "lane_lengths_m": [
+          5.11,
+          5.11
+        ],
+        "shortest_lane_m": 5.11
+      },
+      {
+        "edge": "150583275",
+        "from_junction": "1634813366",
+        "to_junction": "1634813325",
+        "lane_lengths_m": [
+          6.72
+        ],
+        "shortest_lane_m": 6.72
+      },
+      {
+        "edge": "-1294930052#1",
+        "from_junction": "cluster_12000439030_1259504152",
+        "to_junction": "12000439027",
+        "lane_lengths_m": [
+          7.19
+        ],
+        "shortest_lane_m": 7.19
+      },
+      {
+        "edge": "1474400871#0",
+        "from_junction": "cluster_13392488509_347261831",
+        "to_junction": "11337846018",
+        "lane_lengths_m": [
+          7.48,
+          7.48
+        ],
+        "shortest_lane_m": 7.48
+      },
+      {
+        "edge": "1303738155",
+        "from_junction": "11400117615",
+        "to_junction": "1368801654",
+        "lane_lengths_m": [
+          9.34,
+          9.34
+        ],
+        "shortest_lane_m": 9.34
+      },
+      {
+        "edge": "1120481231#1",
+        "from_junction": "12000439027",
+        "to_junction": "cluster_12000439030_1259504152",
+        "lane_lengths_m": [
+          10.09
+        ],
+        "shortest_lane_m": 10.09
+      },
+      {
+        "edge": "1324103072",
+        "from_junction": "10092015836",
+        "to_junction": "11405479407",
+        "lane_lengths_m": [
+          10.95,
+          10.95
+        ],
+        "shortest_lane_m": 10.95
+      }
+    ],
+    "interpretation": "Potential simultaneous occupation of adjacent junctions; not proof of collision causation or a justification to merge nodes"
+  },
+  "trinity": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\trinity\\corridor.net.xml",
+    "network_sha256": "df2d0e1b3a8a2dc05c4a9b5c6898d5a6ff9a79329d272a38198f4f726ffa9ea8",
+    "screening_vehicle_length_m": 12.0,
+    "links": [
+      {
+        "edge": "157571651#0",
+        "from_junction": "12452723320",
+        "to_junction": "13459544127",
+        "lane_lengths_m": [
+          7.21,
+          7.21
+        ],
+        "shortest_lane_m": 7.21
+      },
+      {
+        "edge": "157571651#1",
+        "from_junction": "13459544127",
+        "to_junction": "cluster_10560858054_11707460716_1698055324_2694706126",
+        "lane_lengths_m": [
+          11.22,
+          11.22
+        ],
+        "shortest_lane_m": 11.22
+      }
+    ],
+    "interpretation": "Potential simultaneous occupation of adjacent junctions; not proof of collision causation or a justification to merge nodes"
+  },
+  "domlur": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\domlur\\corridor.net.xml",
+    "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+    "screening_vehicle_length_m": 12.0,
+    "links": [
+      {
+        "edge": "-377248114",
+        "from_junction": "11337845995",
+        "to_junction": "11337845996",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1424719318",
+        "from_junction": "11337846018",
+        "to_junction": "11337845996",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1474400869",
+        "from_junction": "cluster_13392488509_347261831",
+        "to_junction": "13392488511",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "28451813#1",
+        "from_junction": "13392231547",
+        "to_junction": "286681951",
+        "lane_lengths_m": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "377248114",
+        "from_junction": "11337845996",
+        "to_junction": "11337845995",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "464465168",
+        "from_junction": "13392488511",
+        "to_junction": "cluster_13392488509_347261831",
+        "lane_lengths_m": [
+          0.2,
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1302988907",
+        "from_junction": "12067366803",
+        "to_junction": "325156509",
+        "lane_lengths_m": [
+          1.73,
+          1.73
+        ],
+        "shortest_lane_m": 1.73
+      },
+      {
+        "edge": "1314297629",
+        "from_junction": "325156509",
+        "to_junction": "12067366800",
+        "lane_lengths_m": [
+          3.17,
+          3.17,
+          3.17
+        ],
+        "shortest_lane_m": 3.17
+      },
+      {
+        "edge": "464465172#1",
+        "from_junction": "464465172#1-AddedOnRampNode",
+        "to_junction": "347260618",
+        "lane_lengths_m": [
+          4.18,
+          4.18,
+          4.18
+        ],
+        "shortest_lane_m": 4.18
+      },
+      {
+        "edge": "1460212279",
+        "from_junction": "11337845996",
+        "to_junction": "cluster_13392488509_347261831",
+        "lane_lengths_m": [
+          5.09,
+          5.09
+        ],
+        "shortest_lane_m": 5.09
+      },
+      {
+        "edge": "1474400871#0",
+        "from_junction": "cluster_13392488509_347261831",
+        "to_junction": "11337846018",
+        "lane_lengths_m": [
+          7.48,
+          7.48
+        ],
+        "shortest_lane_m": 7.48
+      },
+      {
+        "edge": "28477133#0",
+        "from_junction": "13392231547",
+        "to_junction": "347261019",
+        "lane_lengths_m": [
+          9.75,
+          9.75
+        ],
+        "shortest_lane_m": 9.75
+      }
+    ],
+    "interpretation": "Potential simultaneous occupation of adjacent junctions; not proof of collision causation or a justification to merge nodes"
+  },
+  "silk_board": {
+    "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\silk_board\\corridor.net.xml",
+    "network_sha256": "b3a07cba7c69ee3569a61d9e5fd6962c184375618119b69f5b7b4330e339c9ab",
+    "screening_vehicle_length_m": 12.0,
+    "links": [
+      {
+        "edge": "-1042112410",
+        "from_junction": "9593357279",
+        "to_junction": "6196977039",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "-1393438377",
+        "from_junction": "10282769905",
+        "to_junction": "1472878464",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "-239333571",
+        "from_junction": "2471287780",
+        "to_junction": "2471287779",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1042112410",
+        "from_junction": "6196977039",
+        "to_junction": "9593357279",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "1393438377",
+        "from_junction": "1472878464",
+        "to_junction": "10282769905",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "239333571",
+        "from_junction": "2471287779",
+        "to_junction": "2471287780",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "491889864#1",
+        "from_junction": "13075406637",
+        "to_junction": "10095107480",
+        "lane_lengths_m": [
+          0.2
+        ],
+        "shortest_lane_m": 0.2
+      },
+      {
+        "edge": "-229976708#1",
+        "from_junction": "8243174052",
+        "to_junction": "6521888739",
+        "lane_lengths_m": [
+          1.13
+        ],
+        "shortest_lane_m": 1.13
+      },
+      {
+        "edge": "229976708#1",
+        "from_junction": "6521888739",
+        "to_junction": "8243174052",
+        "lane_lengths_m": [
+          1.13
+        ],
+        "shortest_lane_m": 1.13
+      },
+      {
+        "edge": "-1501709575",
+        "from_junction": "13748051109",
+        "to_junction": "13748051108",
+        "lane_lengths_m": [
+          1.35
+        ],
+        "shortest_lane_m": 1.35
+      },
+      {
+        "edge": "1501709575",
+        "from_junction": "13748051108",
+        "to_junction": "13748051109",
+        "lane_lengths_m": [
+          1.35
+        ],
+        "shortest_lane_m": 1.35
+      },
+      {
+        "edge": "-1537156440",
+        "from_junction": "12683580001",
+        "to_junction": "12683580002",
+        "lane_lengths_m": [
+          1.5
+        ],
+        "shortest_lane_m": 1.5
+      },
+      {
+        "edge": "1537156440",
+        "from_junction": "12683580002",
+        "to_junction": "12683580001",
+        "lane_lengths_m": [
+          1.5
+        ],
+        "shortest_lane_m": 1.5
+      },
+      {
+        "edge": "-290639911",
+        "from_junction": "307409018",
+        "to_junction": "2406851448",
+        "lane_lengths_m": [
+          1.81
+        ],
+        "shortest_lane_m": 1.81
+      },
+      {
+        "edge": "290639911",
+        "from_junction": "2406851448",
+        "to_junction": "307409018",
+        "lane_lengths_m": [
+          1.81
+        ],
+        "shortest_lane_m": 1.81
+      },
+      {
+        "edge": "1073384217#0",
+        "from_junction": "cluster_10282796509_10855370147_3805003790_4105324822",
+        "to_junction": "13748051109",
+        "lane_lengths_m": [
+          3.9,
+          3.9,
+          3.9
+        ],
+        "shortest_lane_m": 3.9
+      },
+      {
+        "edge": "886153775",
+        "from_junction": "2509423118",
+        "to_junction": "494271091",
+        "lane_lengths_m": [
+          4.07
+        ],
+        "shortest_lane_m": 4.07
+      },
+      {
+        "edge": "-886153775",
+        "from_junction": "494271091",
+        "to_junction": "2509423118",
+        "lane_lengths_m": [
+          4.24
+        ],
+        "shortest_lane_m": 4.24
+      },
+      {
+        "edge": "1454345481",
+        "from_junction": "13337723223",
+        "to_junction": "1617747730",
+        "lane_lengths_m": [
+          7.86,
+          7.86,
+          7.86,
+          7.86
+        ],
+        "shortest_lane_m": 7.86
+      },
+      {
+        "edge": "133763765",
+        "from_junction": "1472248429",
+        "to_junction": "1472248431",
+        "lane_lengths_m": [
+          10.09,
+          10.09,
+          10.09
+        ],
+        "shortest_lane_m": 10.09
+      },
+      {
+        "edge": "1310034044",
+        "from_junction": "2385133858",
+        "to_junction": "12129307874",
+        "lane_lengths_m": [
+          10.44
+        ],
+        "shortest_lane_m": 10.44
+      },
+      {
+        "edge": "1317811589#0",
+        "from_junction": "2385133857",
+        "to_junction": "12196449734",
+        "lane_lengths_m": [
+          10.83
+        ],
+        "shortest_lane_m": 10.83
+      },
+      {
+        "edge": "1109948700#1",
+        "from_junction": "12196449734",
+        "to_junction": "3740373535",
+        "lane_lengths_m": [
+          11.75,
+          11.75
+        ],
+        "shortest_lane_m": 11.75
+      },
+      {
+        "edge": "380707240",
+        "from_junction": "13337723222",
+        "to_junction": "13337723223",
+        "lane_lengths_m": [
+          11.87,
+          11.87
+        ],
+        "shortest_lane_m": 11.87
+      }
+    ],
+    "interpretation": "Potential simultaneous occupation of adjacent junctions; not proof of collision causation or a justification to merge nodes"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "180_ambulance_corridor4",
+  "area": "corridor4",
+  "load": 3,
+  "seed": 4502,
+  "controller": "ppo",
+  "category": "ambulance",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "opposing",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\corridor4_d3_s4502_c300_opposing.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s33.zip",
+  "priority": true
+}

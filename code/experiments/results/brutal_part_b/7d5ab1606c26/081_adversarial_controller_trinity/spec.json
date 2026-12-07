@@ -1,0 +1,13 @@
+{
+  "id": "081_adversarial_controller_trinity",
+  "area": "trinity",
+  "load": 1,
+  "seed": 4301,
+  "controller": "switch_storm",
+  "category": "adversarial_controller",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\trinity_d1_s4301_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s33.zip"
+}

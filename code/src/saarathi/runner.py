@@ -3,11 +3,14 @@ import shutil
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from collections import deque
 
 import traci
 
-from .config import SCENARIO_DIR, RESULTS_DIR, STEP_LENGTH_S, HALT_SPEED
-from .controllers import load_controller
+from .config import SCENARIO, SCENARIO_DIR, RESULTS_DIR, STEP_LENGTH_S, HALT_SPEED
+from .controllers import MessageAwareMaxPressure, NeighborMessage, load_controller
+from .pcu import vehicle_pcu
+from .messages import ReleaseMessages
 
 FRONT_ROW_M = 8.0        # stop-line zone for the filtering check
 SAMPLE_EVERY_S = 10
@@ -95,7 +98,8 @@ class Replay:
 
 def run(controller: str, sim_seconds: int, seed: int = 0, gui: bool = False,
         label: str | None = None, profile: str | None = None, routes=None,
-        replay: Path | None = None) -> dict:
+        replay: Path | None = None, collision_trace_nodes=(), ambulance_priority=False,
+        collect_emergency=False, classic_lanes=False) -> dict:
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     label = label or f'{controller}_s{seed}'
     tripinfo = RESULTS_DIR / f'tripinfo_{label}.xml'
@@ -111,7 +115,7 @@ def run(controller: str, sim_seconds: int, seed: int = 0, gui: bool = False,
         if not vtypes.exists():
             raise FileNotFoundError(f'{vtypes} missing: rebuild the scenario')
         extra += ['--additional-files', str(vtypes)]
-    if profile == 'lane_disciplined':
+    if profile == 'lane_disciplined' or classic_lanes:
         # Classic lane model: under the sublane model queued vehicles stall mid-lane-change
         # (+-0.7 m off centre) and leave a gap bikes filter through, even with lcSublane 0 (F1).
         extra += ['--lateral-resolution', '-1']   # -1 = off; 0 crashes SUMO 1.27
@@ -124,29 +128,84 @@ def run(controller: str, sim_seconds: int, seed: int = 0, gui: bool = False,
                  '--quit-on-end'])
     safety = {'collisions': 0, 'teleports': 0, 'emergency_stops': 0}
     crashed = set()   # with collision.action=warn an overlap is re-reported every step
+    collision_details = []
     unfinished = 0
     front = {'bike': 0, 'all': 0, 'q_bike': 0, 'q_all': 0}
     try:
         tls_ids = list(traci.trafficlight.getIDList())
         cls = load_controller(controller)
-        ctrls = [cls(tls) for tls in tls_ids]
+        import sumolib
+        net = sumolib.net.readNet(str(SCENARIO_DIR / 'corridor.net.xml'))
+        messages = ReleaseMessages(SCENARIO.corridor_links, net,
+                                   paths=SCENARIO.network.get('communication_paths', []))
+        trace_edges = set()
+        for node_id in collision_trace_nodes:
+            node = net.getNode(node_id)
+            trace_edges.update(e.getID() for e in node.getIncoming() + node.getOutgoing())
+            trace_edges.update(e for e in traci.edge.getIDList() if e.startswith(':' + node_id + '_'))
+        trace_history = deque(maxlen=15)
+
+        def provider_for(tls):
+            def get_message(t):
+                return messages.for_signal(tls, t)
+            return get_message
+
+        ctrls = [cls(tls, message_provider=provider_for(tls))
+                 if issubclass(cls, MessageAwareMaxPressure) else cls(tls)
+                 for tls in tls_ids]
+        from .emergency import EmergencyPriority
+        priority = EmergencyPriority()
+        emergency_series = []
+        emergency_lanes = {l[0][0] for tls in tls_ids for l in traci.trafficlight.getControlledLinks(tls) if l}
         rec = Replay(replay, tls_ids) if replay else None
         seep = Seepage(tls_ids)
         t = 0.0
         while traci.simulation.getMinExpectedNumber() > 0 and t < sim_seconds:
             traci.simulationStep()
             t += STEP_LENGTH_S
+            messages.step(t)
+            if trace_edges:
+                ids = {v for edge in trace_edges for v in traci.edge.getLastStepVehicleIDs(edge)}
+                snapshots = {v: dict(road=traci.vehicle.getRoadID(v),
+                    lane=traci.vehicle.getLaneID(v), position=traci.vehicle.getLanePosition(v),
+                    lateral_position=traci.vehicle.getLateralLanePosition(v),
+                    xy=traci.vehicle.getPosition(v), angle=traci.vehicle.getAngle(v),
+                    speed=traci.vehicle.getSpeed(v), length=traci.vehicle.getLength(v),
+                    width=traci.vehicle.getWidth(v), type=traci.vehicle.getTypeID(v)) for v in ids}
+                trace_history.append((t, snapshots))
             # Teleport/emergency counters are per-step events; collisions are
             # counted once per (collider, victim) pair. On-junction ones are
             # SUMO's optional shape-overlap check, reported separately.
-            crashed.update((c.collider, c.victim, c.lane.startswith(':'))
-                           for c in traci.simulation.getCollisions())
+            for c in traci.simulation.getCollisions():
+                key = (c.collider, c.victim, c.lane.startswith(':'))
+                if key not in crashed:
+                    crashed.add(key)
+                    collision_details.append({
+                        'time_s': t, 'collider': c.collider, 'victim': c.victim,
+                        'lane': c.lane, 'position_m': c.pos,
+                        'history': [dict(time_s=at, vehicles={v: data.get(v)
+                            for v in (c.collider, c.victim)}) for at, data in trace_history],
+                        'signals': {tls: traci.trafficlight.getRedYellowGreenState(tls)
+                                    for tls in tls_ids},
+                        'vehicle_edges': {
+                            vid: {'road': traci.vehicle.getRoadID(vid),
+                                  'route': traci.vehicle.getRoute(vid)}
+                            for vid in (c.collider, c.victim)
+                            if vid in traci.vehicle.getIDList()
+                        },
+                    })
             safety['teleports'] += traci.simulation.getStartingTeleportNumber()
             if hasattr(traci.simulation, 'getEmergencyStoppingVehiclesNumber'):
                 safety['emergency_stops'] += (
                     traci.simulation.getEmergencyStoppingVehiclesNumber())
+            if ambulance_priority:
+                priority.update(t)
             for c in ctrls:
-                c.step(t, STEP_LENGTH_S)
+                if not ambulance_priority or not priority.step(c, t, STEP_LENGTH_S):
+                    c.step(t, STEP_LENGTH_S)
+            if collect_emergency:
+                from .pcu import lane_queue_pcu
+                emergency_series.append(dict(time_s=t, queue_pcu=sum(lane_queue_pcu(l) for l in emergency_lanes)))
             seep.step()
             if int(t) % SAMPLE_EVERY_S == 0:
                 _sample_front_row(tls_ids, front)
@@ -160,7 +219,8 @@ def run(controller: str, sim_seconds: int, seed: int = 0, gui: bool = False,
     finally:
         traci.close()
     m = parse_tripinfo(tripinfo) | safety | {'unfinished_vehicles': unfinished,
-                                               'seepage_events': seep.events}
+                                               'seepage_events': seep.events,
+                                               'collision_details': collision_details}
     bikes = m['bike_share'] * m['vehicles']
     m['seepage_per_bike'] = seep.events / bikes if bikes else 0.0
     # exposure-normalised: congestion alone raises events/bike (longer queues to pass)
@@ -171,6 +231,12 @@ def run(controller: str, sim_seconds: int, seed: int = 0, gui: bool = False,
     m['queue_bike_share'] = front['q_bike'] / front['q_all'] if front['q_all'] else 0.0
     # seepage index: >1 means bikes are over-represented at the stop line vs their own queue
     m['seepage_index'] = m['front_row_bike_share'] / m['queue_bike_share'] if m['queue_bike_share'] else 0.0
+    if messages.path_messages:
+        m['path_released_vehicles'] = messages.path_messages.released_vehicles
+        m['path_released_pcu'] = messages.path_messages.released_pcu
+    if collect_emergency:
+        m['queue_series'] = emergency_series
+        m['priority_requests'] = priority.requests
     return m
 
 

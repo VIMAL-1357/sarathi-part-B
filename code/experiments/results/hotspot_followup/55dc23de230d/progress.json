@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "capture",
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\nominal_doddanekundi\\capture\\spec.json",
+    "return_code": 0
+  },
+  {
+    "mode": "continue",
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\nominal_doddanekundi\\control_376\\spec.json",
+    "return_code": 0,
+    "initial_matches": true,
+    "trajectory_matches": true,
+    "target_collision_ticks": 3
+  },
+  {
+    "mode": "continue",
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\nominal_doddanekundi\\control_380\\spec.json",
+    "return_code": 0,
+    "initial_matches": true,
+    "trajectory_matches": true,
+    "target_collision_ticks": 3
+  },
+  {
+    "mode": "capture",
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\stress_yamlur\\capture\\spec.json",
+    "return_code": 0
+  },
+  {
+    "mode": "continue",
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\stress_yamlur\\control_283\\spec.json",
+    "return_code": 0,
+    "initial_matches": true,
+    "trajectory_matches": true,
+    "target_collision_ticks": 2
+  },
+  {
+    "mode": "continue",
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_followup\\55dc23de230d\\stress_yamlur\\control_287\\spec.json",
+    "return_code": 0,
+    "initial_matches": true,
+    "trajectory_matches": true,
+    "target_collision_ticks": 2
+  }
+]

@@ -1,0 +1,1422 @@
+{
+  "diagnostic_directory": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\isro_correction\\3dedc976f1cf",
+  "campaign_directory": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\eb009b9988ab",
+  "production_changed": false,
+  "controls": [
+    {
+      "time": 674,
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    },
+    {
+      "time": 682,
+      "return_code": 0,
+      "initial_matches": true,
+      "trajectory_matches": true,
+      "target_collision_ticks": 2
+    }
+  ],
+  "integrity": {
+    "changed_inputs": []
+  },
+  "diagnostic_input_changes": [],
+  "rows": [
+    {
+      "id": "000_isro_s4107_d1",
+      "seed": 4107,
+      "load": 1,
+      "treatment": "isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 1
+        },
+        "completed": {
+          "candidate": 208,
+          "production_reference": 208,
+          "single_path_reference": 208
+        },
+        "fully_drained": {
+          "candidate": true,
+          "production_reference": true,
+          "single_path_reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 58.47129807692308,
+          "production_reference": 57.35019230769231,
+          "single_path_reference": 58.38850961538461
+        },
+        "peak_queue_pcu": {
+          "candidate": 22.0,
+          "production_reference": 32.5,
+          "single_path_reference": 19.6
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "001_single_isro_s4107_d1",
+      "seed": 4107,
+      "load": 1,
+      "treatment": "single_isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 1
+        },
+        "completed": {
+          "candidate": 208,
+          "production_reference": 208,
+          "single_path_reference": 208
+        },
+        "fully_drained": {
+          "candidate": true,
+          "production_reference": true,
+          "single_path_reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 58.792740384615385,
+          "production_reference": 57.35019230769231,
+          "single_path_reference": 58.38850961538461
+        },
+        "peak_queue_pcu": {
+          "candidate": 19.6,
+          "production_reference": 32.5,
+          "single_path_reference": 19.6
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "002_isro_s4107_d4",
+      "seed": 4107,
+      "load": 4,
+      "treatment": "isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 18,
+          "production_reference": 10,
+          "single_path_reference": null
+        },
+        "completed": {
+          "candidate": 436,
+          "production_reference": 481,
+          "single_path_reference": null
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": null
+        },
+        "teleports": {
+          "candidate": 4,
+          "production_reference": 4,
+          "single_path_reference": null
+        },
+        "completed_delay_s": {
+          "candidate": 101.19233944954128,
+          "production_reference": 107.6954261954262,
+          "single_path_reference": null
+        },
+        "peak_queue_pcu": {
+          "candidate": 179.9,
+          "production_reference": 141.3,
+          "single_path_reference": null
+        }
+      },
+      "isro_collision_records": 3,
+      "control_matches": null
+    },
+    {
+      "id": "003_single_isro_s4107_d4",
+      "seed": 4107,
+      "load": 4,
+      "treatment": "single_isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 13,
+          "production_reference": 10,
+          "single_path_reference": null
+        },
+        "completed": {
+          "candidate": 438,
+          "production_reference": 481,
+          "single_path_reference": null
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": null
+        },
+        "teleports": {
+          "candidate": 4,
+          "production_reference": 4,
+          "single_path_reference": null
+        },
+        "completed_delay_s": {
+          "candidate": 98.21054794520548,
+          "production_reference": 107.6954261954262,
+          "single_path_reference": null
+        },
+        "peak_queue_pcu": {
+          "candidate": 167.0,
+          "production_reference": 141.3,
+          "single_path_reference": null
+        }
+      },
+      "isro_collision_records": 1,
+      "control_matches": null
+    },
+    {
+      "id": "004_isro_s4107_d8",
+      "seed": 4107,
+      "load": 8,
+      "treatment": "isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 24,
+          "production_reference": 30,
+          "single_path_reference": null
+        },
+        "completed": {
+          "candidate": 596,
+          "production_reference": 607,
+          "single_path_reference": null
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": null
+        },
+        "teleports": {
+          "candidate": 10,
+          "production_reference": 7,
+          "single_path_reference": null
+        },
+        "completed_delay_s": {
+          "candidate": 162.23276845637585,
+          "production_reference": 168.55125205930807,
+          "single_path_reference": null
+        },
+        "peak_queue_pcu": {
+          "candidate": 334.7,
+          "production_reference": 297.29999999999995,
+          "single_path_reference": null
+        }
+      },
+      "isro_collision_records": 4,
+      "control_matches": null
+    },
+    {
+      "id": "005_single_isro_s4107_d8",
+      "seed": 4107,
+      "load": 8,
+      "treatment": "single_isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 17,
+          "production_reference": 30,
+          "single_path_reference": null
+        },
+        "completed": {
+          "candidate": 564,
+          "production_reference": 607,
+          "single_path_reference": null
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": null
+        },
+        "teleports": {
+          "candidate": 15,
+          "production_reference": 7,
+          "single_path_reference": null
+        },
+        "completed_delay_s": {
+          "candidate": 146.51388297872342,
+          "production_reference": 168.55125205930807,
+          "single_path_reference": null
+        },
+        "peak_queue_pcu": {
+          "candidate": 302.59999999999997,
+          "production_reference": 297.29999999999995,
+          "single_path_reference": null
+        }
+      },
+      "isro_collision_records": 1,
+      "control_matches": null
+    },
+    {
+      "id": "006_isro_s4108_d1",
+      "seed": 4108,
+      "load": 1,
+      "treatment": "isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 1,
+          "production_reference": 2,
+          "single_path_reference": 1
+        },
+        "completed": {
+          "candidate": 237,
+          "production_reference": 237,
+          "single_path_reference": 237
+        },
+        "fully_drained": {
+          "candidate": true,
+          "production_reference": true,
+          "single_path_reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 58.09324894514768,
+          "production_reference": 57.05848101265823,
+          "single_path_reference": 56.662911392405064
+        },
+        "peak_queue_pcu": {
+          "candidate": 19.6,
+          "production_reference": 20.4,
+          "single_path_reference": 19.9
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "007_single_isro_s4108_d1",
+      "seed": 4108,
+      "load": 1,
+      "treatment": "single_isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 1,
+          "production_reference": 2,
+          "single_path_reference": 1
+        },
+        "completed": {
+          "candidate": 237,
+          "production_reference": 237,
+          "single_path_reference": 237
+        },
+        "fully_drained": {
+          "candidate": true,
+          "production_reference": true,
+          "single_path_reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 61.32308016877637,
+          "production_reference": 57.05848101265823,
+          "single_path_reference": 56.662911392405064
+        },
+        "peak_queue_pcu": {
+          "candidate": 21.3,
+          "production_reference": 20.4,
+          "single_path_reference": 19.9
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "008_control_s4108_d1",
+      "seed": 4108,
+      "load": 1,
+      "treatment": "control",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 2,
+          "production_reference": 2,
+          "single_path_reference": 1
+        },
+        "completed": {
+          "candidate": 237,
+          "production_reference": 237,
+          "single_path_reference": 237
+        },
+        "fully_drained": {
+          "candidate": true,
+          "production_reference": true,
+          "single_path_reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 57.05848101265823,
+          "production_reference": 57.05848101265823,
+          "single_path_reference": 56.662911392405064
+        },
+        "peak_queue_pcu": {
+          "candidate": 20.4,
+          "production_reference": 20.4,
+          "single_path_reference": 19.9
+        }
+      },
+      "isro_collision_records": null,
+      "control_matches": true
+    },
+    {
+      "id": "009_isro_s4108_d4",
+      "seed": 4108,
+      "load": 4,
+      "treatment": "isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 15,
+          "production_reference": 17,
+          "single_path_reference": 13
+        },
+        "completed": {
+          "candidate": 518,
+          "production_reference": 553,
+          "single_path_reference": 586
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": false
+        },
+        "teleports": {
+          "candidate": 1,
+          "production_reference": 4,
+          "single_path_reference": 2
+        },
+        "completed_delay_s": {
+          "candidate": 106.24953667953667,
+          "production_reference": 116.90998191681736,
+          "single_path_reference": 119.3851023890785
+        },
+        "peak_queue_pcu": {
+          "candidate": 137.5,
+          "production_reference": 149.29999999999998,
+          "single_path_reference": 143.7
+        }
+      },
+      "isro_collision_records": 1,
+      "control_matches": null
+    },
+    {
+      "id": "010_single_isro_s4108_d4",
+      "seed": 4108,
+      "load": 4,
+      "treatment": "single_isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 17,
+          "production_reference": 17,
+          "single_path_reference": 13
+        },
+        "completed": {
+          "candidate": 398,
+          "production_reference": 553,
+          "single_path_reference": 586
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": false
+        },
+        "teleports": {
+          "candidate": 4,
+          "production_reference": 4,
+          "single_path_reference": 2
+        },
+        "completed_delay_s": {
+          "candidate": 100.43080402010051,
+          "production_reference": 116.90998191681736,
+          "single_path_reference": 119.3851023890785
+        },
+        "peak_queue_pcu": {
+          "candidate": 183.5,
+          "production_reference": 149.29999999999998,
+          "single_path_reference": 143.7
+        }
+      },
+      "isro_collision_records": 1,
+      "control_matches": null
+    },
+    {
+      "id": "011_control_s4108_d4",
+      "seed": 4108,
+      "load": 4,
+      "treatment": "control",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 17,
+          "production_reference": 17,
+          "single_path_reference": 13
+        },
+        "completed": {
+          "candidate": 553,
+          "production_reference": 553,
+          "single_path_reference": 586
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": false
+        },
+        "teleports": {
+          "candidate": 4,
+          "production_reference": 4,
+          "single_path_reference": 2
+        },
+        "completed_delay_s": {
+          "candidate": 116.90998191681736,
+          "production_reference": 116.90998191681736,
+          "single_path_reference": 119.3851023890785
+        },
+        "peak_queue_pcu": {
+          "candidate": 149.29999999999998,
+          "production_reference": 149.29999999999998,
+          "single_path_reference": 143.7
+        }
+      },
+      "isro_collision_records": null,
+      "control_matches": true
+    },
+    {
+      "id": "012_isro_s4108_d8",
+      "seed": 4108,
+      "load": 8,
+      "treatment": "isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 18,
+          "production_reference": 18,
+          "single_path_reference": 21
+        },
+        "completed": {
+          "candidate": 473,
+          "production_reference": 610,
+          "single_path_reference": 554
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": false
+        },
+        "teleports": {
+          "candidate": 17,
+          "production_reference": 13,
+          "single_path_reference": 16
+        },
+        "completed_delay_s": {
+          "candidate": 144.34928118393233,
+          "production_reference": 158.74965573770493,
+          "single_path_reference": 144.38240072202166
+        },
+        "peak_queue_pcu": {
+          "candidate": 287.0,
+          "production_reference": 260.5,
+          "single_path_reference": 315.2
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "013_single_isro_s4108_d8",
+      "seed": 4108,
+      "load": 8,
+      "treatment": "single_isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 19,
+          "production_reference": 18,
+          "single_path_reference": 21
+        },
+        "completed": {
+          "candidate": 564,
+          "production_reference": 610,
+          "single_path_reference": 554
+        },
+        "fully_drained": {
+          "candidate": false,
+          "production_reference": false,
+          "single_path_reference": false
+        },
+        "teleports": {
+          "candidate": 15,
+          "production_reference": 13,
+          "single_path_reference": 16
+        },
+        "completed_delay_s": {
+          "candidate": 148.57195035460992,
+          "production_reference": 158.74965573770493,
+          "single_path_reference": 144.38240072202166
+        },
+        "peak_queue_pcu": {
+          "candidate": 292.7,
+          "production_reference": 260.5,
+          "single_path_reference": 315.2
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "014_isro_s4102_d1",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 1,
+          "production_reference": 1,
+          "single_path_reference": 1
+        },
+        "completed": {
+          "candidate": 236,
+          "production_reference": 236,
+          "single_path_reference": 236
+        },
+        "fully_drained": {
+          "candidate": true,
+          "production_reference": true,
+          "single_path_reference": true
+        },
+        "teleports": {
+          "candidate": 0,
+          "production_reference": 0,
+          "single_path_reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 56.89457627118644,
+          "production_reference": 56.71203389830509,
+          "single_path_reference": 57.492118644067794
+        },
+        "peak_queue_pcu": {
+          "candidate": 26.400000000000002,
+          "production_reference": 21.7,
+          "single_path_reference": 29.900000000000002
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    },
+    {
+      "id": "015_single_isro_s4102_d1",
+      "seed": 4102,
+      "load": 1,
+      "treatment": "single_isro",
+      "return_code": 0,
+      "software_passed": true,
+      "metrics": {
+        "collisions": {
+          "candidate": 1,
+          "production_reference": 1,
+          "single_path_reference": 1
+        },
+        "completed": {
+          "candidate": 236,
+          "production_reference": 236,
+          "single_path_reference": 236
+        },
+        "fully_drained": {
+          "candidate": true,
+          "production_reference": true,
+          "single_path_reference": true
+        },
+        "teleports": {
+          "candidate": 1,
+          "production_reference": 0,
+          "single_path_reference": 0
+        },
+        "completed_delay_s": {
+          "candidate": 82.34847457627119,
+          "production_reference": 56.71203389830509,
+          "single_path_reference": 57.492118644067794
+        },
+        "peak_queue_pcu": {
+          "candidate": 28.7,
+          "production_reference": 21.7,
+          "single_path_reference": 29.900000000000002
+        }
+      },
+      "isro_collision_records": 0,
+      "control_matches": null
+    }
+  ],
+  "candidates": {
+    "isro": {
+      "qualifies_for_further_promotion_checks": false,
+      "failures": [
+        "002_isro_s4107_d4: ISRO collision remains",
+        "002_isro_s4107_d4: corridor collision increase",
+        "002_isro_s4107_d4: fewer completed trips",
+        "004_isro_s4107_d8: ISRO collision remains",
+        "004_isro_s4107_d8: fewer completed trips",
+        "004_isro_s4107_d8: more teleports",
+        "009_isro_s4108_d4: ISRO collision remains",
+        "009_isro_s4108_d4: fewer completed trips",
+        "012_isro_s4108_d8: fewer completed trips",
+        "012_isro_s4108_d8: more teleports"
+      ]
+    },
+    "single_isro": {
+      "qualifies_for_further_promotion_checks": false,
+      "failures": [
+        "003_single_isro_s4107_d4: ISRO collision remains",
+        "003_single_isro_s4107_d4: corridor collision increase",
+        "003_single_isro_s4107_d4: fewer completed trips",
+        "005_single_isro_s4107_d8: ISRO collision remains",
+        "005_single_isro_s4107_d8: fewer completed trips",
+        "005_single_isro_s4107_d8: more teleports",
+        "010_single_isro_s4108_d4: ISRO collision remains",
+        "010_single_isro_s4108_d4: fewer completed trips",
+        "013_single_isro_s4108_d8: corridor collision increase",
+        "013_single_isro_s4108_d8: fewer completed trips",
+        "013_single_isro_s4108_d8: more teleports",
+        "015_single_isro_s4102_d1: more teleports"
+      ]
+    }
+  },
+  "turn_alignment": {
+    "directory": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\9c5586945e3e",
+    "integrity": {
+      "changed_inputs": []
+    },
+    "rows": [
+      {
+        "id": "000_wind_alignment_60_s4107_d1",
+        "seed": 4107,
+        "load": 1,
+        "treatment": "wind_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 1
+          },
+          "completed": {
+            "candidate": 208,
+            "production_reference": 208,
+            "single_path_reference": 208
+          },
+          "fully_drained": {
+            "candidate": true,
+            "production_reference": true,
+            "single_path_reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 58.48269230769231,
+            "production_reference": 57.35019230769231,
+            "single_path_reference": 58.38850961538461
+          },
+          "peak_queue_pcu": {
+            "candidate": 28.3,
+            "production_reference": 32.5,
+            "single_path_reference": 19.6
+          }
+        }
+      },
+      {
+        "id": "001_single_alignment_60_s4107_d1",
+        "seed": 4107,
+        "load": 1,
+        "treatment": "single_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 1
+          },
+          "completed": {
+            "candidate": 208,
+            "production_reference": 208,
+            "single_path_reference": 208
+          },
+          "fully_drained": {
+            "candidate": true,
+            "production_reference": true,
+            "single_path_reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 58.111346153846156,
+            "production_reference": 57.35019230769231,
+            "single_path_reference": 58.38850961538461
+          },
+          "peak_queue_pcu": {
+            "candidate": 23.1,
+            "production_reference": 32.5,
+            "single_path_reference": 19.6
+          }
+        }
+      },
+      {
+        "id": "002_alignment_sham_s4107_d1",
+        "seed": 4107,
+        "load": 1,
+        "treatment": "alignment_sham",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 1
+          },
+          "completed": {
+            "candidate": 208,
+            "production_reference": 208,
+            "single_path_reference": 208
+          },
+          "fully_drained": {
+            "candidate": true,
+            "production_reference": true,
+            "single_path_reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 57.35019230769231,
+            "production_reference": 57.35019230769231,
+            "single_path_reference": 58.38850961538461
+          },
+          "peak_queue_pcu": {
+            "candidate": 32.5,
+            "production_reference": 32.5,
+            "single_path_reference": 19.6
+          }
+        },
+        "matches_reference": true
+      },
+      {
+        "id": "003_wind_alignment_60_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "wind_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 1,
+        "metrics": {
+          "collisions": {
+            "candidate": 9,
+            "production_reference": 10,
+            "single_path_reference": null
+          },
+          "completed": {
+            "candidate": 442,
+            "production_reference": 481,
+            "single_path_reference": null
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": null
+          },
+          "teleports": {
+            "candidate": 4,
+            "production_reference": 4,
+            "single_path_reference": null
+          },
+          "completed_delay_s": {
+            "candidate": 96.55221719457013,
+            "production_reference": 107.6954261954262,
+            "single_path_reference": null
+          },
+          "peak_queue_pcu": {
+            "candidate": 178.0,
+            "production_reference": 141.3,
+            "single_path_reference": null
+          }
+        }
+      },
+      {
+        "id": "004_single_alignment_60_s4107_d4",
+        "seed": 4107,
+        "load": 4,
+        "treatment": "single_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 1,
+        "metrics": {
+          "collisions": {
+            "candidate": 13,
+            "production_reference": 10,
+            "single_path_reference": null
+          },
+          "completed": {
+            "candidate": 445,
+            "production_reference": 481,
+            "single_path_reference": null
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": null
+          },
+          "teleports": {
+            "candidate": 6,
+            "production_reference": 4,
+            "single_path_reference": null
+          },
+          "completed_delay_s": {
+            "candidate": 105.11797752808988,
+            "production_reference": 107.6954261954262,
+            "single_path_reference": null
+          },
+          "peak_queue_pcu": {
+            "candidate": 136.9,
+            "production_reference": 141.3,
+            "single_path_reference": null
+          }
+        }
+      },
+      {
+        "id": "005_wind_alignment_60_s4107_d8",
+        "seed": 4107,
+        "load": 8,
+        "treatment": "wind_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 1,
+        "metrics": {
+          "collisions": {
+            "candidate": 22,
+            "production_reference": 30,
+            "single_path_reference": null
+          },
+          "completed": {
+            "candidate": 594,
+            "production_reference": 607,
+            "single_path_reference": null
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": null
+          },
+          "teleports": {
+            "candidate": 9,
+            "production_reference": 7,
+            "single_path_reference": null
+          },
+          "completed_delay_s": {
+            "candidate": 154.40151515151516,
+            "production_reference": 168.55125205930807,
+            "single_path_reference": null
+          },
+          "peak_queue_pcu": {
+            "candidate": 312.9,
+            "production_reference": 297.29999999999995,
+            "single_path_reference": null
+          }
+        }
+      },
+      {
+        "id": "006_single_alignment_60_s4107_d8",
+        "seed": 4107,
+        "load": 8,
+        "treatment": "single_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 22,
+            "production_reference": 30,
+            "single_path_reference": null
+          },
+          "completed": {
+            "candidate": 602,
+            "production_reference": 607,
+            "single_path_reference": null
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": null
+          },
+          "teleports": {
+            "candidate": 8,
+            "production_reference": 7,
+            "single_path_reference": null
+          },
+          "completed_delay_s": {
+            "candidate": 152.02513289036546,
+            "production_reference": 168.55125205930807,
+            "single_path_reference": null
+          },
+          "peak_queue_pcu": {
+            "candidate": 303.59999999999997,
+            "production_reference": 297.29999999999995,
+            "single_path_reference": null
+          }
+        }
+      },
+      {
+        "id": "007_wind_alignment_60_s4108_d1",
+        "seed": 4108,
+        "load": 1,
+        "treatment": "wind_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 2,
+            "production_reference": 2,
+            "single_path_reference": 1
+          },
+          "completed": {
+            "candidate": 237,
+            "production_reference": 237,
+            "single_path_reference": 237
+          },
+          "fully_drained": {
+            "candidate": true,
+            "production_reference": true,
+            "single_path_reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 56.38620253164557,
+            "production_reference": 57.05848101265823,
+            "single_path_reference": 56.662911392405064
+          },
+          "peak_queue_pcu": {
+            "candidate": 16.2,
+            "production_reference": 20.4,
+            "single_path_reference": 19.9
+          }
+        }
+      },
+      {
+        "id": "008_single_alignment_60_s4108_d1",
+        "seed": 4108,
+        "load": 1,
+        "treatment": "single_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 1,
+            "production_reference": 2,
+            "single_path_reference": 1
+          },
+          "completed": {
+            "candidate": 237,
+            "production_reference": 237,
+            "single_path_reference": 237
+          },
+          "fully_drained": {
+            "candidate": true,
+            "production_reference": true,
+            "single_path_reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 56.04337552742616,
+            "production_reference": 57.05848101265823,
+            "single_path_reference": 56.662911392405064
+          },
+          "peak_queue_pcu": {
+            "candidate": 18.6,
+            "production_reference": 20.4,
+            "single_path_reference": 19.9
+          }
+        }
+      },
+      {
+        "id": "009_wind_alignment_60_s4108_d4",
+        "seed": 4108,
+        "load": 4,
+        "treatment": "wind_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 3,
+        "metrics": {
+          "collisions": {
+            "candidate": 18,
+            "production_reference": 17,
+            "single_path_reference": 13
+          },
+          "completed": {
+            "candidate": 553,
+            "production_reference": 553,
+            "single_path_reference": 586
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": false
+          },
+          "teleports": {
+            "candidate": 1,
+            "production_reference": 4,
+            "single_path_reference": 2
+          },
+          "completed_delay_s": {
+            "candidate": 105.47806509945751,
+            "production_reference": 116.90998191681736,
+            "single_path_reference": 119.3851023890785
+          },
+          "peak_queue_pcu": {
+            "candidate": 141.4,
+            "production_reference": 149.29999999999998,
+            "single_path_reference": 143.7
+          }
+        }
+      },
+      {
+        "id": "010_single_alignment_60_s4108_d4",
+        "seed": 4108,
+        "load": 4,
+        "treatment": "single_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 3,
+        "metrics": {
+          "collisions": {
+            "candidate": 19,
+            "production_reference": 17,
+            "single_path_reference": 13
+          },
+          "completed": {
+            "candidate": 585,
+            "production_reference": 553,
+            "single_path_reference": 586
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": false
+          },
+          "teleports": {
+            "candidate": 1,
+            "production_reference": 4,
+            "single_path_reference": 2
+          },
+          "completed_delay_s": {
+            "candidate": 114.29070085470086,
+            "production_reference": 116.90998191681736,
+            "single_path_reference": 119.3851023890785
+          },
+          "peak_queue_pcu": {
+            "candidate": 174.0,
+            "production_reference": 149.29999999999998,
+            "single_path_reference": 143.7
+          }
+        }
+      },
+      {
+        "id": "011_alignment_sham_s4108_d4",
+        "seed": 4108,
+        "load": 4,
+        "treatment": "alignment_sham",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 4,
+        "metrics": {
+          "collisions": {
+            "candidate": 17,
+            "production_reference": 17,
+            "single_path_reference": 13
+          },
+          "completed": {
+            "candidate": 553,
+            "production_reference": 553,
+            "single_path_reference": 586
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": false
+          },
+          "teleports": {
+            "candidate": 4,
+            "production_reference": 4,
+            "single_path_reference": 2
+          },
+          "completed_delay_s": {
+            "candidate": 116.90998191681736,
+            "production_reference": 116.90998191681736,
+            "single_path_reference": 119.3851023890785
+          },
+          "peak_queue_pcu": {
+            "candidate": 149.29999999999998,
+            "production_reference": 149.29999999999998,
+            "single_path_reference": 143.7
+          }
+        },
+        "matches_reference": true
+      },
+      {
+        "id": "012_wind_alignment_60_s4108_d8",
+        "seed": 4108,
+        "load": 8,
+        "treatment": "wind_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 20,
+            "production_reference": 18,
+            "single_path_reference": 21
+          },
+          "completed": {
+            "candidate": 502,
+            "production_reference": 610,
+            "single_path_reference": 554
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": false
+          },
+          "teleports": {
+            "candidate": 13,
+            "production_reference": 13,
+            "single_path_reference": 16
+          },
+          "completed_delay_s": {
+            "candidate": 146.7500796812749,
+            "production_reference": 158.74965573770493,
+            "single_path_reference": 144.38240072202166
+          },
+          "peak_queue_pcu": {
+            "candidate": 268.0,
+            "production_reference": 260.5,
+            "single_path_reference": 315.2
+          }
+        }
+      },
+      {
+        "id": "013_single_alignment_60_s4108_d8",
+        "seed": 4108,
+        "load": 8,
+        "treatment": "single_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 1,
+        "metrics": {
+          "collisions": {
+            "candidate": 22,
+            "production_reference": 18,
+            "single_path_reference": 21
+          },
+          "completed": {
+            "candidate": 657,
+            "production_reference": 610,
+            "single_path_reference": 554
+          },
+          "fully_drained": {
+            "candidate": false,
+            "production_reference": false,
+            "single_path_reference": false
+          },
+          "teleports": {
+            "candidate": 10,
+            "production_reference": 13,
+            "single_path_reference": 16
+          },
+          "completed_delay_s": {
+            "candidate": 163.95867579908676,
+            "production_reference": 158.74965573770493,
+            "single_path_reference": 144.38240072202166
+          },
+          "peak_queue_pcu": {
+            "candidate": 248.2,
+            "production_reference": 260.5,
+            "single_path_reference": 315.2
+          }
+        }
+      },
+      {
+        "id": "014_wind_alignment_60_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "treatment": "wind_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 4,
+            "production_reference": 1,
+            "single_path_reference": 1
+          },
+          "completed": {
+            "candidate": 236,
+            "production_reference": 236,
+            "single_path_reference": 236
+          },
+          "fully_drained": {
+            "candidate": true,
+            "production_reference": true,
+            "single_path_reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 58.0510593220339,
+            "production_reference": 56.71203389830509,
+            "single_path_reference": 57.492118644067794
+          },
+          "peak_queue_pcu": {
+            "candidate": 26.7,
+            "production_reference": 21.7,
+            "single_path_reference": 29.900000000000002
+          }
+        }
+      },
+      {
+        "id": "015_single_alignment_60_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "treatment": "single_alignment_60",
+        "return_code": 0,
+        "software_passed": true,
+        "isro_collision_records": 0,
+        "metrics": {
+          "collisions": {
+            "candidate": 0,
+            "production_reference": 1,
+            "single_path_reference": 1
+          },
+          "completed": {
+            "candidate": 236,
+            "production_reference": 236,
+            "single_path_reference": 236
+          },
+          "fully_drained": {
+            "candidate": true,
+            "production_reference": true,
+            "single_path_reference": true
+          },
+          "teleports": {
+            "candidate": 0,
+            "production_reference": 0,
+            "single_path_reference": 0
+          },
+          "completed_delay_s": {
+            "candidate": 56.51546610169491,
+            "production_reference": 56.71203389830509,
+            "single_path_reference": 57.492118644067794
+          },
+          "peak_queue_pcu": {
+            "candidate": 21.0,
+            "production_reference": 21.7,
+            "single_path_reference": 29.900000000000002
+          }
+        }
+      }
+    ]
+  },
+  "runtime_alignment_probes": [
+    {
+      "treatment": "turn_alignment_sham",
+      "return_code": 1,
+      "error": "vtypes.add.xml' ... done (3ms).\nLoading route-files incrementally from 'E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\routes\\old_airport_road_s4107_d1.xml'\nLoading done.\nSimulation version 1.29.0 started via libsumo with time: 0.00.\nSimulation ended at time: 674.00.\nReason: Libsumo requested termination.\nPerformance:\n Duration: 6.32s\n Real time factor: 106.595\n UPS: 14052.664874\nVehicles:\n Inserted: 208\n Running: 111\n Waiting: 0\nStatistics (avg of 208):\n RouteLength: 5276.98\n Speed: 12.62\n Duration: 427.19\n WaitingTime: 8.73\n TimeLoss: 49.02\n DepartDelay: 0.39\n DepartDelayWaiting: 0.00\nTraceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\turn_alignment_replay_worker.py\", line 19, in <module>\n    import merge_collision_worker\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\merge_collision_worker.py\", line 24, in <module>\n    elif worker.mode=='continue':worker.continue_from_origin()\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\full_state_replay_worker.py\", line 172, in continue_from_origin\n    treatment_audit=apply(traci,spec['pair'],spec['treatment'])\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\turn_alignment_replay_worker.py\", line 10, in apply\n    old=float(api.vehicle.getParameter(vehicle,key));target=old if treatment=='turn_alignment_sham' else 60.\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py\", line 5410, in getParameter\n    return _libsumo.vehicle_getParameter(objectID, key)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nlibsumo.libsumo.TraCIException: Vehicle 'h8_172' does not support laneChangeModel parameter 'laneChangeModel.lcTurnAlignmentDistance' (Parameter 'lcTurnAlignmentDistance' is not supported for laneChangeModel of type 'SL2015').\n"
+    },
+    {
+      "treatment": "turn_alignment_60",
+      "return_code": 1,
+      "error": "vtypes.add.xml' ... done (1ms).\nLoading route-files incrementally from 'E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\hotspot_validation\\2576ef4034b7\\routes\\old_airport_road_s4107_d1.xml'\nLoading done.\nSimulation version 1.29.0 started via libsumo with time: 0.00.\nSimulation ended at time: 674.00.\nReason: Libsumo requested termination.\nPerformance:\n Duration: 6.84s\n Real time factor: 98.4948\n UPS: 12984.801987\nVehicles:\n Inserted: 208\n Running: 111\n Waiting: 0\nStatistics (avg of 208):\n RouteLength: 5276.98\n Speed: 12.62\n Duration: 427.19\n WaitingTime: 8.73\n TimeLoss: 49.02\n DepartDelay: 0.39\n DepartDelayWaiting: 0.00\nTraceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\turn_alignment_replay_worker.py\", line 19, in <module>\n    import merge_collision_worker\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\merge_collision_worker.py\", line 24, in <module>\n    elif worker.mode=='continue':worker.continue_from_origin()\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\full_state_replay_worker.py\", line 172, in continue_from_origin\n    treatment_audit=apply(traci,spec['pair'],spec['treatment'])\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\turn_alignment_replay_worker.py\", line 10, in apply\n    old=float(api.vehicle.getParameter(vehicle,key));target=old if treatment=='turn_alignment_sham' else 60.\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\.venv\\Lib\\site-packages\\libsumo\\libsumo.py\", line 5410, in getParameter\n    return _libsumo.vehicle_getParameter(objectID, key)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nlibsumo.libsumo.TraCIException: Vehicle 'h8_172' does not support laneChangeModel parameter 'laneChangeModel.lcTurnAlignmentDistance' (Parameter 'lcTurnAlignmentDistance' is not supported for laneChangeModel of type 'SL2015').\n"
+    }
+  ],
+  "unit_tests_passed": 77,
+  "decision": "The isolated link-8 green removes the reproduced ISRO divergence conflict in the nominal regression. Neither signal nor alignment candidates qualify for default activation because the full-corridor heavy-load regressions remain. Production stays unchanged.",
+  "engineering_validation": {
+    "path": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\engineering_checks\\20261207T053935813325Z\\report.json",
+    "passed": true,
+    "checks": 27
+  },
+  "final_input_comparison": {
+    "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\eb009b9988ab": [],
+    "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\9c5586945e3e": []
+  }
+}

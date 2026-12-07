@@ -1,0 +1,46 @@
+{
+  "records": [
+    {
+      "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ppo_ambulance\\c70e8f6b9037\\results.json",
+      "seed": 207,
+      "model_sha256": "eb106f09fe7ff6c0354039d2295665792afb91a08bb60417a8d84df752203cc3",
+      "routes_sha256": "d8cea498b19ab632ef65a51f04966f7d48a894f0bfde9724a18f9d138ae16ab5",
+      "safety_clean": true,
+      "fully_drained": true,
+      "regular_populations_match": true,
+      "ambulance_arrived_both": true,
+      "acceptance_passed": true,
+      "ambulance_time_off_s": 476.0,
+      "ambulance_time_on_s": 117.0,
+      "extra_time_loss_s": -873.4600000000003,
+      "recovery_s": 151.0,
+      "choices": [
+        [
+          608,
+          0
+        ],
+        [
+          544,
+          0
+        ]
+      ],
+      "priority_request_samples": [
+        0,
+        91
+      ],
+      "collisions": [
+        0,
+        0
+      ],
+      "junction_collisions": [
+        0,
+        0
+      ],
+      "teleports": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Paired saved-policy integration checks; no evidence of PPO superiority is implied"
+}

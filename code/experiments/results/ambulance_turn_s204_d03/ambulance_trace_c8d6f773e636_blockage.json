@@ -1,0 +1,15 @@
+{
+  "source": "experiments\\results\\ambulance_turn_s204_d03\\ambulance_trace_c8d6f773e636.json",
+  "horizon_s": 260,
+  "routes_sha256": "de0b700ea3ae940dca6d2dbe28c3afdb2dd626f350135f4378752f1d93e75f86",
+  "request_samples": 140,
+  "state_samples": {
+    "other_green": 20,
+    "yellow": 9,
+    "allred": 6,
+    "target_active": 105
+  },
+  "stopped_with_target_active_samples": 100,
+  "most_frequent_clearing_vehicles": [],
+  "interpretation": "Per-step request samples; active green does not imply an unobstructed approach"
+}

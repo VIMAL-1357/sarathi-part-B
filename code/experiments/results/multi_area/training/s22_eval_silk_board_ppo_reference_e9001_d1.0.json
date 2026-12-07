@@ -1,0 +1,22 @@
+{
+  "area": "silk_board",
+  "mode": "forgetting_runtime_check",
+  "seed": 22,
+  "seconds": 700.0,
+  "choices": [
+    0,
+    128
+  ],
+  "reward": -5.865999999999998,
+  "controller": "ppo",
+  "eval_seed": 9001,
+  "demand": 1.0,
+  "routes_sha256": "3e71a511bd0115e191918e757acb1ee14be58eb895b8e5cad3edf03dbe6263d9",
+  "completed": 616,
+  "completed_delay_s": 30.775933830584258,
+  "running": 257,
+  "insertion_backlog": 0,
+  "collision_events": 3,
+  "limitation": "Short fixed horizon, no drain period; completed delay excludes final simulation step",
+  "communication_paths": 0
+}

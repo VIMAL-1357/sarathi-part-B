@@ -1,0 +1,17 @@
+{
+  "id": "011_s4106_d8_foes_entry_yield",
+  "area": "old_airport_road",
+  "load": 8,
+  "seed": 4106,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\conflict_validation\\e35aa7bdc67b\\routes\\old_airport_road_s4106_d8.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s33.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\conflict_validation\\e35aa7bdc67b\\011_s4106_d8_foes_entry_yield\\spec.json",
+  "scenario_manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\6b71a52db835\\scenarios\\foes_entry_yield\\corridor.yaml",
+  "request_treatment": "foes_entry_yield",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\014_load_old_airport_road\\spec.json"
+}

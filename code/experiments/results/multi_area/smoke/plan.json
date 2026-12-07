@@ -1,0 +1,21 @@
+{
+  "training_areas": [
+    "old_airport_road",
+    "trinity",
+    "silk_board"
+  ],
+  "held_out_area": "domlur",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "steps_per_area": 32,
+  "smoke": true,
+  "method": "Sequential transfer through three areas; fixed 16-feature local policy",
+  "gaps": [
+    "Trinity and Domlur communication paths not configured",
+    "Silk Board has one signal",
+    "Paired held-out baseline evaluation still required"
+  ]
+}

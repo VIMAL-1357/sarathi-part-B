@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-06T20:57:09.757326+05:30 by Eclipse SUMO libsumo 1.29.0
+<libsumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="E:\final yr project\zorvik-plume-7q\code\scenarios\corridor4\corridor.net.xml"/>
+        <route-files value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\5cb997f1344c\routes\corridor4_d0_s4001_c300_blocker.xml"/>
+        <additional-files value="E:\final yr project\zorvik-plume-7q\code\scenarios\corridor4\vtypes.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="E:\final yr project\zorvik-plume-7q\code\experiments\results\brutal_part_b\5cb997f1344c\005_blocker_corridor4\trips_0.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+    </output>
+
+    <time>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <lateral-resolution value="0.4"/>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <collision.mingap-factor value="0"/>
+        <time-to-teleport value="600"/>
+    </processing>
+
+    <report>
+        <no-warnings value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="4001"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+    </gui_only>
+
+</libsumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="stress_blocker" depart="80.00" departLane="W0_J1_0" departPos="12.10" departPosLat="0.00" departSpeed="11.06" departDelay="0.00" arrival="624.00" arrivalLane="J4_E5_0" arrivalPos="292.80" arrivalPosLat="0.00" arrivalSpeed="11.01" duration="544.00" routeLength="1487.90" waitingTime="188.00" waitingCount="4" stopTime="180.00" timeLoss="224.05" rerouteNo="0" devices="tripinfo_stress_blocker" vType="bus" speedFactor="0.80" vaporized=""/>
+</tripinfos>

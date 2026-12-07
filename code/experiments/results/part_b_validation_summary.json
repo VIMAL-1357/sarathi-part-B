@@ -1,0 +1,604 @@
+{
+  "completed_stages": 117,
+  "held_out_runs": 90,
+  "paired_results": [
+    {
+      "demand": 0.6,
+      "baseline": "maxp",
+      "direction": "PPO minus baseline",
+      "metrics": {
+        "completed": {
+          "traffic_seeds": 5,
+          "differences": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.2,
+          "exploratory_95_t_interval": [
+            -0.3551999999999999,
+            0.7551999999999999
+          ]
+        },
+        "completed_delay_s": {
+          "traffic_seeds": 5,
+          "differences": [
+            -0.09244856960420123,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": -0.018489713920840246,
+          "exploratory_95_t_interval": [
+            -0.06981715976509277,
+            0.03283773192341227
+          ]
+        },
+        "running": {
+          "traffic_seeds": 5,
+          "differences": [
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": -0.2,
+          "exploratory_95_t_interval": [
+            -0.7551999999999999,
+            0.3551999999999999
+          ]
+        },
+        "insertion_backlog": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "collision_events": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "demand": 0.6,
+      "baseline": "message_maxp",
+      "direction": "PPO minus baseline",
+      "metrics": {
+        "completed": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "completed_delay_s": {
+          "traffic_seeds": 5,
+          "differences": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "running": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "insertion_backlog": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "collision_events": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "demand": 1.0,
+      "baseline": "maxp",
+      "direction": "PPO minus baseline",
+      "metrics": {
+        "completed": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0.6666666666666288,
+            2.6666666666666856,
+            2,
+            0
+          ],
+          "mean": 1.0666666666666629,
+          "exploratory_95_t_interval": [
+            -0.43682204075131037,
+            2.570155374084636
+          ]
+        },
+        "completed_delay_s": {
+          "traffic_seeds": 5,
+          "differences": [
+            0.0,
+            -0.016972055682479947,
+            -0.11095290206656472,
+            -0.053279675910140156,
+            0.127858689602661
+          ],
+          "mean": -0.010669188811304764,
+          "exploratory_95_t_interval": [
+            -0.12034052699491705,
+            0.09900214937230752
+          ]
+        },
+        "running": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            -0.6666666666666856,
+            -2.6666666666666856,
+            -2,
+            0
+          ],
+          "mean": -1.0666666666666742,
+          "exploratory_95_t_interval": [
+            -2.5701553740846417,
+            0.4368220407512933
+          ]
+        },
+        "insertion_backlog": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "collision_events": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            3.333333333333334
+          ],
+          "mean": 0.6666666666666667,
+          "exploratory_95_t_interval": [
+            -1.1839999999999997,
+            2.517333333333333
+          ]
+        }
+      }
+    },
+    {
+      "demand": 1.0,
+      "baseline": "message_maxp",
+      "direction": "PPO minus baseline",
+      "metrics": {
+        "completed": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            -0.33333333333337123,
+            -1.3333333333333144,
+            -1,
+            0
+          ],
+          "mean": -0.5333333333333371,
+          "exploratory_95_t_interval": [
+            -1.2850776870423062,
+            0.21841102037563198
+          ]
+        },
+        "completed_delay_s": {
+          "traffic_seeds": 5,
+          "differences": [
+            0.0,
+            0.008486027841236421,
+            0.05547645103328591,
+            0.02663983795507363,
+            -0.0639293448013305
+          ],
+          "mean": 0.0053345944056530925,
+          "exploratory_95_t_interval": [
+            -0.04950107468615476,
+            0.06017026349746094
+          ]
+        },
+        "running": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0.3333333333333144,
+            1.3333333333333144,
+            1,
+            0
+          ],
+          "mean": 0.5333333333333258,
+          "exploratory_95_t_interval": [
+            -0.21841102037564908,
+            1.2850776870423006
+          ]
+        },
+        "insertion_backlog": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0,
+          "exploratory_95_t_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "collision_events": {
+          "traffic_seeds": 5,
+          "differences": [
+            0,
+            0,
+            0,
+            0,
+            -1.666666666666666
+          ],
+          "mean": -0.3333333333333332,
+          "exploratory_95_t_interval": [
+            -1.2586666666666662,
+            0.5919999999999996
+          ]
+        }
+      }
+    }
+  ],
+  "forgetting_checks": [
+    {
+      "seed": 11,
+      "area": "old_airport_road",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.5791410672251516,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 11,
+      "area": "trinity",
+      "changes": {
+        "completed": 116,
+        "completed_delay_s": 26.023961381951942,
+        "collision_events": 7
+      }
+    },
+    {
+      "seed": 11,
+      "area": "silk_board",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.0,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 22,
+      "area": "old_airport_road",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.0,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 22,
+      "area": "trinity",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.0,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 22,
+      "area": "silk_board",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.0,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 33,
+      "area": "old_airport_road",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.0,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 33,
+      "area": "trinity",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.0,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 33,
+      "area": "silk_board",
+      "changes": {
+        "completed": 0,
+        "completed_delay_s": 0.0,
+        "collision_events": 0
+      }
+    }
+  ],
+  "ambulance_cases": [
+    {
+      "seed": 201,
+      "demand": 0.3,
+      "departure": 120,
+      "ambulance_time_off_s": 194.0,
+      "ambulance_time_on_s": 127.0,
+      "ambulance_off_censored": false,
+      "ambulance_on_censored": false,
+      "regular_off_unfinished": 0,
+      "regular_on_unfinished": 0,
+      "regular_common_trips": 160,
+      "extra_time_loss_s": -981.1400000000001,
+      "recovery_s": 32.0,
+      "recovery_censored": false,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": false
+    },
+    {
+      "seed": 201,
+      "demand": 0.3,
+      "departure": 580,
+      "ambulance_time_off_s": null,
+      "ambulance_time_on_s": null,
+      "ambulance_off_censored": true,
+      "ambulance_on_censored": true,
+      "regular_off_unfinished": 0,
+      "regular_on_unfinished": 0,
+      "regular_common_trips": 160,
+      "extra_time_loss_s": 0.0,
+      "recovery_s": null,
+      "recovery_censored": true,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": false
+    },
+    {
+      "seed": 201,
+      "demand": 0.6,
+      "departure": 120,
+      "ambulance_time_off_s": 217.0,
+      "ambulance_time_on_s": 129.0,
+      "ambulance_off_censored": false,
+      "ambulance_on_censored": false,
+      "regular_off_unfinished": 6,
+      "regular_on_unfinished": 3,
+      "regular_common_trips": 264,
+      "extra_time_loss_s": -196.55999999999992,
+      "recovery_s": 5.0,
+      "recovery_censored": false,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": true
+    },
+    {
+      "seed": 201,
+      "demand": 0.6,
+      "departure": 580,
+      "ambulance_time_off_s": null,
+      "ambulance_time_on_s": null,
+      "ambulance_off_censored": true,
+      "ambulance_on_censored": true,
+      "regular_off_unfinished": 3,
+      "regular_on_unfinished": 3,
+      "regular_common_trips": 264,
+      "extra_time_loss_s": 0.0,
+      "recovery_s": null,
+      "recovery_censored": true,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": true
+    },
+    {
+      "seed": 202,
+      "demand": 0.3,
+      "departure": 120,
+      "ambulance_time_off_s": 207.0,
+      "ambulance_time_on_s": 124.0,
+      "ambulance_off_censored": false,
+      "ambulance_on_censored": false,
+      "regular_off_unfinished": 23,
+      "regular_on_unfinished": 24,
+      "regular_common_trips": 160,
+      "extra_time_loss_s": -1137.0,
+      "recovery_s": 31.0,
+      "recovery_censored": false,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": true
+    },
+    {
+      "seed": 202,
+      "demand": 0.3,
+      "departure": 580,
+      "ambulance_time_off_s": null,
+      "ambulance_time_on_s": null,
+      "ambulance_off_censored": true,
+      "ambulance_on_censored": true,
+      "regular_off_unfinished": 25,
+      "regular_on_unfinished": 25,
+      "regular_common_trips": 160,
+      "extra_time_loss_s": 0.0,
+      "recovery_s": null,
+      "recovery_censored": true,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": true
+    },
+    {
+      "seed": 202,
+      "demand": 0.6,
+      "departure": 120,
+      "ambulance_time_off_s": 271.0,
+      "ambulance_time_on_s": 133.0,
+      "ambulance_off_censored": false,
+      "ambulance_on_censored": false,
+      "regular_off_unfinished": 21,
+      "regular_on_unfinished": 10,
+      "regular_common_trips": 264,
+      "extra_time_loss_s": -5047.37,
+      "recovery_s": 35.0,
+      "recovery_censored": false,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": true
+    },
+    {
+      "seed": 202,
+      "demand": 0.6,
+      "departure": 580,
+      "ambulance_time_off_s": null,
+      "ambulance_time_on_s": null,
+      "ambulance_off_censored": true,
+      "ambulance_on_censored": true,
+      "regular_off_unfinished": 28,
+      "regular_on_unfinished": 28,
+      "regular_common_trips": 264,
+      "extra_time_loss_s": 0.0,
+      "recovery_s": null,
+      "recovery_censored": true,
+      "recovery_definition": "Corridor queue within 10% + 1 PCU of paired no-priority queue for 30 consecutive seconds",
+      "limitation": "Single-seed synthetic pilot; loss for unfinished trips is censored",
+      "collision_events": [
+        0,
+        0
+      ],
+      "ordinary_delay_comparison_censored": true
+    }
+  ],
+  "limitations": [
+    "Five paired traffic seeds; training-seed averages are not 15 independent observations",
+    "Exploratory intervals, uncorrected for multiple comparisons",
+    "Fixed 700-second evaluation without demand cutoff/drain",
+    "Held-out collisions unresolved; timing shell does not guarantee collision-free driving",
+    "Sequential training/evaluation distribution differs; 1024 steps per area is preliminary",
+    "Ambulance recovery uses a provisional corridor-wide 30-second stability criterion",
+    "Ordinary-traffic loss includes truncated unfinished trips where flagged"
+  ]
+}

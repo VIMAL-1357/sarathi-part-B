@@ -1,0 +1,19 @@
+{
+  "area": "trinity",
+  "mode": "train",
+  "seed": 33,
+  "steps": 1024,
+  "visits": {
+    "GS_12144693926": 2,
+    "GS_cluster_10075533183_11432437448_11432458994_11432458996": 2,
+    "GS_cluster_10076140416_11432437452_12632082427_7697940571": 2,
+    "GS_cluster_10123938477_1837783518_4772576249_4772576254": 2,
+    "GS_cluster_12452722450_12452722458": 2,
+    "GS_cluster_12460840938_12460840939": 2,
+    "GS_cluster_1434179298_1592757557": 2,
+    "cluster_10012687829_12550783786_12550783792_12550784915_#1more": 2,
+    "cluster_10784153212_11707402967_11707460669_2999494951": 1
+  },
+  "checkpoint": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\multi_area\\training\\s33_train_trinity_ppo_stage_e9001_d1.0",
+  "communication_paths": 8
+}

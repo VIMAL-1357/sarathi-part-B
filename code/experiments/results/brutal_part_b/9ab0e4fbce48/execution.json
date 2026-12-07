@@ -1,0 +1,20 @@
+{
+  "batch_timings": {
+    "main": {
+      "new_jobs": 12,
+      "workers": 3,
+      "wall_seconds": 200.49853700000676
+    },
+    "perf_sequential": {
+      "new_jobs": 0,
+      "workers": 1,
+      "wall_seconds": 6.089999806135893e-05
+    },
+    "perf_parallel": {
+      "new_jobs": 0,
+      "workers": 3,
+      "wall_seconds": 1.3300013961270452e-05
+    }
+  },
+  "changed_inputs": []
+}

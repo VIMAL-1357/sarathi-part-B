@@ -1,0 +1,16 @@
+{
+  "id": "018_regression",
+  "area": "corridor4",
+  "load": 3,
+  "seed": 4502,
+  "controller": "ppo",
+  "category": "ambulance",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "mixed",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\corridor4_d3_s4502_c300_mixed.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s33.zip",
+  "priority": false,
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\clearance_snapshot\\de490cb76815\\018_regression\\spec.json",
+  "source_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\203_ambulance_corridor4\\spec.json"
+}

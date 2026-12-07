@@ -1,0 +1,29 @@
+{
+  "spec": {
+    "id": "001_smoke_old_airport_road",
+    "area": "old_airport_road",
+    "load": 1,
+    "seed": 4001,
+    "controller": "ppo",
+    "category": "smoke",
+    "cutoff": 300,
+    "horizon": 900,
+    "pattern": "normal",
+    "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\ea1b4098a673\\routes\\old_airport_road_d1_s4001_c300_normal.xml",
+    "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\ea1b4098a673\\models\\s33.zip"
+  },
+  "software_passed": false,
+  "cycles": [],
+  "error": {
+    "type": "AssertionError",
+    "message": "13392231547: maximum green exceeded",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py\", line 147, in main\n    obs, reward, terminated, truncated, _ = env.step(action)\n                                            ^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\local_env.py\", line 69, in step\n    _, reward, terminated, truncated, info = self.corridor.step(self.choices)\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\src\\saarathi\\env.py\", line 181, in step\n    self._sim_step()\n  File \"E:\\final yr project\\zorvik-plume-7q\\code\\brutal_part_b_worker.py\", line 86, in monitored\n    raise AssertionError(f'{tls}: maximum green exceeded')\nAssertionError: 13392231547: maximum green exceeded\n"
+  },
+  "wall_seconds": 8.305189400009112,
+  "cpu_seconds": 4.78125,
+  "memory": {
+    "rss_mb": 318.75,
+    "peak_rss_mb": 318.7578125
+  },
+  "simulation_passed": false
+}

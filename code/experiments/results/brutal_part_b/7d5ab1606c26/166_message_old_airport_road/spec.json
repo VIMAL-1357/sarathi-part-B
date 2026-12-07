@@ -1,0 +1,14 @@
+{
+  "id": "166_message_old_airport_road",
+  "area": "old_airport_road",
+  "load": 2,
+  "seed": 4401,
+  "controller": "message_maxp",
+  "category": "message",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\old_airport_road_d2_s4401_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip",
+  "message_fault": "stale"
+}

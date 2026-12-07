@@ -1,0 +1,684 @@
+{
+  "enabled_default": true,
+  "target_tls": "GS_cluster_11155831177_11228965364_11228965365_11228965373",
+  "protected_link": 5,
+  "default_matches_tested_network": true,
+  "all_other_network_semantics_unchanged": true,
+  "default_verification": {
+    "expected": 8,
+    "completed": 8,
+    "passed": true,
+    "changed_inputs": [],
+    "records": [
+      {
+        "id": "001_s4102_d1",
+        "seed": 4102,
+        "load": 1,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\001_s4102_d1\\spec.json"
+      },
+      {
+        "id": "000_s4101_d1",
+        "seed": 4101,
+        "load": 1,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\000_s4101_d1\\spec.json"
+      },
+      {
+        "id": "002_s4105_d4",
+        "seed": 4105,
+        "load": 4,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\002_s4105_d4\\spec.json"
+      },
+      {
+        "id": "004_s4106_d4",
+        "seed": 4106,
+        "load": 4,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\004_s4106_d4\\spec.json"
+      },
+      {
+        "id": "006_s4105_d1",
+        "seed": 4105,
+        "load": 1,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\006_s4105_d1\\spec.json"
+      },
+      {
+        "id": "003_s4105_d8",
+        "seed": 4105,
+        "load": 8,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\003_s4105_d8\\spec.json"
+      },
+      {
+        "id": "007_s4106_d1",
+        "seed": 4106,
+        "load": 1,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\007_s4106_d1\\spec.json"
+      },
+      {
+        "id": "005_s4106_d8",
+        "seed": 4106,
+        "load": 8,
+        "return_code": 0,
+        "software_passed": true,
+        "differences": [],
+        "passed": true,
+        "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\005_s4106_d8\\spec.json"
+      }
+    ]
+  },
+  "source_changes_since_verification": [],
+  "engineering": {
+    "started_utc": "20261207T003942123472Z",
+    "live": true,
+    "checks": [
+      {
+        "name": "unit_tests",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "area_preflight",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "width_transitions",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "short_junction_links",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "behavior_safety_audit",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "osm_sources",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "paths_old_airport_road",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "paths_trinity",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "paths_domlur",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "paths_silk_board",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "collision_triage",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "domlur_driving_models",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "domlur_rear_clearance",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "domlur_gap1",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "domlur_wait",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "domlur_local_wait",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "reduced_junction_probe",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "localized_wait_probe",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "localized_sham_control",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "junction_probes",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "ambulance_route_coverage",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "ambulance_traces",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "ppo_ambulance",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "calibration_packet",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "remaining_collision_cases",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "locked_scope_acceptance",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "name": "status",
+        "exit_code": 0,
+        "passed": true
+      }
+    ],
+    "requested_backend": "libsumo",
+    "interpretation": "Passing engineering checks does not establish collision-free operation or PPO benefit.",
+    "passed": true
+  },
+  "comparisons": [
+    {
+      "seed": 4101,
+      "load": 1,
+      "horizon_s": 1800,
+      "before": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.4,
+        "conditional_completed_delay_s": 59.00184331797235,
+        "recorded_departed_loss_s": 12803.4
+      },
+      "after": {
+        "scheduled": 217,
+        "completed": 217,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 24.2,
+        "conditional_completed_delay_s": 60.61562211981567,
+        "recorded_departed_loss_s": 13153.59
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 1.0,
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 350.1900000000005,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4102,
+      "load": 1,
+      "horizon_s": 1800,
+      "before": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 2,
+        "teleports": 0,
+        "peak_queue_pcu": 18.8,
+        "conditional_completed_delay_s": 56.56572033898305,
+        "recorded_departed_loss_s": 13349.51
+      },
+      "after": {
+        "scheduled": 236,
+        "completed": 236,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 21.7,
+        "conditional_completed_delay_s": 56.71203389830509,
+        "recorded_departed_loss_s": 13384.04
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 1.0,
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 34.530000000000655,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4105,
+      "load": 4,
+      "horizon_s": 900,
+      "before": {
+        "scheduled": 946,
+        "completed": 657,
+        "running": 289,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 21,
+        "teleports": 0,
+        "peak_queue_pcu": 181.1,
+        "conditional_completed_delay_s": 114.34217656012177,
+        "recorded_departed_loss_s": 136513.76
+      },
+      "after": {
+        "scheduled": 946,
+        "completed": 589,
+        "running": 357,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 13,
+        "teleports": 3,
+        "peak_queue_pcu": 160.2,
+        "conditional_completed_delay_s": 117.07378607809848,
+        "recorded_departed_loss_s": 176628.92
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 0.8964992389649924,
+      "collision_delta": -8,
+      "completed_delta": -68,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4105,
+      "load": 8,
+      "horizon_s": 900,
+      "before": {
+        "scheduled": 1674,
+        "completed": 654,
+        "running": 1014,
+        "pending": 6,
+        "fully_drained": false,
+        "collisions": 40,
+        "teleports": 8,
+        "peak_queue_pcu": 249.39999999999998,
+        "conditional_completed_delay_s": 164.39989296636085,
+        "recorded_departed_loss_s": 512826.1
+      },
+      "after": {
+        "scheduled": 1674,
+        "completed": 539,
+        "running": 1130,
+        "pending": 5,
+        "fully_drained": false,
+        "collisions": 33,
+        "teleports": 10,
+        "peak_queue_pcu": 309.9,
+        "conditional_completed_delay_s": 149.20610389610388,
+        "recorded_departed_loss_s": 574052.56
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 0.8241590214067278,
+      "collision_delta": -7,
+      "completed_delta": -115,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4106,
+      "load": 4,
+      "horizon_s": 900,
+      "before": {
+        "scheduled": 902,
+        "completed": 638,
+        "running": 264,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 15,
+        "teleports": 0,
+        "peak_queue_pcu": 149.4,
+        "conditional_completed_delay_s": 96.51995297805642,
+        "recorded_departed_loss_s": 112887.69
+      },
+      "after": {
+        "scheduled": 902,
+        "completed": 636,
+        "running": 266,
+        "pending": 0,
+        "fully_drained": false,
+        "collisions": 15,
+        "teleports": 0,
+        "peak_queue_pcu": 157.1,
+        "conditional_completed_delay_s": 102.374606918239,
+        "recorded_departed_loss_s": 118867.68
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 0.9968652037617555,
+      "collision_delta": 0,
+      "completed_delta": -2,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4106,
+      "load": 8,
+      "horizon_s": 900,
+      "before": {
+        "scheduled": 1814,
+        "completed": 555,
+        "running": 1249,
+        "pending": 8,
+        "fully_drained": false,
+        "collisions": 39,
+        "teleports": 7,
+        "peak_queue_pcu": 270.2,
+        "conditional_completed_delay_s": 128.4993873873874,
+        "recorded_departed_loss_s": 621839.17
+      },
+      "after": {
+        "scheduled": 1814,
+        "completed": 543,
+        "running": 1264,
+        "pending": 7,
+        "fully_drained": false,
+        "collisions": 37,
+        "teleports": 10,
+        "peak_queue_pcu": 297.9,
+        "conditional_completed_delay_s": 144.5096685082873,
+        "recorded_departed_loss_s": 636056.03
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 0.9783783783783784,
+      "collision_delta": -2,
+      "completed_delta": -12,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": true,
+      "uncensored_ordinary_extra_loss_s": null,
+      "fully_drained_before_after": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 4105,
+      "load": 1,
+      "horizon_s": 1800,
+      "before": {
+        "scheduled": 186,
+        "completed": 186,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 18.2,
+        "conditional_completed_delay_s": 53.12016129032258,
+        "recorded_departed_loss_s": 9880.35
+      },
+      "after": {
+        "scheduled": 186,
+        "completed": 186,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 19.7,
+        "conditional_completed_delay_s": 55.5260752688172,
+        "recorded_departed_loss_s": 10327.85
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 1.0,
+      "collision_delta": 0,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 447.5,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4106,
+      "load": 1,
+      "horizon_s": 1800,
+      "before": {
+        "scheduled": 205,
+        "completed": 205,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 1,
+        "teleports": 0,
+        "peak_queue_pcu": 15.0,
+        "conditional_completed_delay_s": 55.14448780487805,
+        "recorded_departed_loss_s": 11304.62
+      },
+      "after": {
+        "scheduled": 205,
+        "completed": 205,
+        "running": 0,
+        "pending": 0,
+        "fully_drained": true,
+        "collisions": 0,
+        "teleports": 0,
+        "peak_queue_pcu": 15.2,
+        "conditional_completed_delay_s": 55.467268292682924,
+        "recorded_departed_loss_s": 11370.79
+      },
+      "target_junction_collisions": 0,
+      "completion_fraction_of_baseline": 1.0,
+      "collision_delta": -1,
+      "completed_delta": 0,
+      "scheduled_populations_match": true,
+      "ordinary_cost_censored": false,
+      "uncensored_ordinary_extra_loss_s": 66.17000000000007,
+      "fully_drained_before_after": [
+        true,
+        true
+      ]
+    }
+  ],
+  "time_resolution": [
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "step_s": 1.0,
+      "collisions": 0,
+      "completed": 217,
+      "fully_drained": true,
+      "wall_s": 6.01848020000034
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "step_s": 1.0,
+      "collisions": 2,
+      "completed": 236,
+      "fully_drained": true,
+      "wall_s": 6.155702399992151
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "step_s": 0.5,
+      "collisions": 1,
+      "completed": 217,
+      "fully_drained": true,
+      "wall_s": 8.661383099999512
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "step_s": 0.5,
+      "collisions": 0,
+      "completed": 236,
+      "fully_drained": true,
+      "wall_s": 8.78043750001234
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4101,
+      "step_s": 0.2,
+      "collisions": 1,
+      "completed": 217,
+      "fully_drained": true,
+      "wall_s": 15.846369300008519
+    },
+    {
+      "area": "old_airport_road",
+      "seed": 4102,
+      "step_s": 0.2,
+      "collisions": 0,
+      "completed": 236,
+      "fully_drained": true,
+      "wall_s": 17.85422269999981
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "step_s": 1.0,
+      "collisions": 7,
+      "completed": 419,
+      "fully_drained": true,
+      "wall_s": 11.334055800019996
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "step_s": 1.0,
+      "collisions": 6,
+      "completed": 450,
+      "fully_drained": true,
+      "wall_s": 7.915149099979317
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "step_s": 0.5,
+      "collisions": 5,
+      "completed": 419,
+      "fully_drained": true,
+      "wall_s": 12.130196899990551
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "step_s": 0.5,
+      "collisions": 5,
+      "completed": 450,
+      "fully_drained": true,
+      "wall_s": 13.577142299996922
+    },
+    {
+      "area": "trinity",
+      "seed": 4101,
+      "step_s": 0.2,
+      "collisions": 6,
+      "completed": 419,
+      "fully_drained": true,
+      "wall_s": 24.249691800010623
+    },
+    {
+      "area": "trinity",
+      "seed": 4102,
+      "step_s": 0.2,
+      "collisions": 5,
+      "completed": 450,
+      "fully_drained": true,
+      "wall_s": 28.720697899989318
+    }
+  ],
+  "target_zero_collision_cases": 8,
+  "target_cases": 8,
+  "whole_corridor_collision_free": false,
+  "warmup_fix": "Reset now advances ceil(60/step_length) ticks; 0.5-second and 0.2-second trials receive the same 60-second warmup",
+  "limits": [
+    "Targeted simulator signal-plan correction; not proof of real-road timing or whole-network vehicle safety",
+    "High-load throughput is lower than the old permissive plan; collision counts are exposure-dependent",
+    "Frozen local PPO has not been retrained for the added protected green",
+    "Other junction and unsignalized/ordinary-edge collisions remain unresolved",
+    "Physics-resolution sensitivity was tested before default activation; smaller steps did not universally eliminate collisions",
+    "Earlier reports remain historical and their source/scenario hashes differ from this enabled default"
+  ]
+}

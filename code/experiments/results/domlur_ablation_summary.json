@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "experiment": "domlur_drain_recheck",
+      "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+      "seconds": 1300.0,
+      "completed": 842,
+      "completed_delay_s": 117.43959444093029,
+      "running": 95,
+      "collision_events": 18,
+      "teleports": null,
+      "fully_drained": false,
+      "shell_clearance": null,
+      "locations": [
+        ":cluster_11337846009_11337846011_3_0",
+        ":11337845996_7_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_1282881320_287912297_1_1",
+        ":cluster_1282881320_287912297_1_0",
+        ":11337845995_1_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_1",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_0",
+        ":cluster_11337846009_11337846011_3_1",
+        ":287912215_2_0"
+      ],
+      "lane_collision_events": 0,
+      "junction_overlap_events": 18
+    },
+    {
+      "experiment": "domlur_width_drain",
+      "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+      "seconds": 1300.0,
+      "completed": 899,
+      "completed_delay_s": 49.471058243052546,
+      "running": 38,
+      "collision_events": 4,
+      "teleports": 1,
+      "fully_drained": false,
+      "shell_clearance": {
+        "GS_cluster_11337846009_11337846011": {
+          "extended_s": 0.0,
+          "stage": null,
+          "clearing": []
+        },
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+          "extended_s": 3.0,
+          "stage": null,
+          "clearing": []
+        }
+      },
+      "locations": [
+        ":cluster_1282881320_287912297_3_0",
+        ":287912215_3_0",
+        ":13392231547_0_1",
+        ":325156509_1_0"
+      ],
+      "lane_collision_events": 0,
+      "junction_overlap_events": 4
+    },
+    {
+      "experiment": "domlur_gap_drain",
+      "routes_sha256": "19b87f0ff08325837d46793e0e04cb8887e017b8eeec81a58fdf7c73cd4d6df5",
+      "seconds": 1300.0,
+      "completed": 861,
+      "completed_delay_s": 67.58015534117203,
+      "running": 76,
+      "collision_events": 3,
+      "teleports": 3,
+      "fully_drained": false,
+      "shell_clearance": {
+        "GS_cluster_11337846009_11337846011": {
+          "extended_s": 0.0,
+          "stage": null,
+          "clearing": []
+        },
+        "GS_cluster_1282881297_298815516_3677662641_6132913640_#1more": {
+          "extended_s": 1.0,
+          "stage": null,
+          "clearing": []
+        }
+      },
+      "locations": [
+        "128510750#0_1",
+        "1109947893#0_1",
+        ":287912215_3_0"
+      ],
+      "lane_collision_events": 2,
+      "junction_overlap_events": 1
+    }
+  ],
+  "conclusions": [
+    "Width-transition correction improved this one diagnostic case but remains uncalibrated",
+    "Larger minor-road gap introduced two lane collisions and worsened remaining vehicles, teleports and delay; reject as default",
+    "Neither variant is adopted; original held-out results remain unchanged",
+    "Post-evaluation experiments on Domlur are diagnostic tuning, not new unseen-area evidence"
+  ],
+  "required_evidence": [
+    "Road/lane width measurements or original OSM width/lane tags",
+    "Connection geometry at remaining priority junctions",
+    "Matched repetitions on independent traffic seeds before adopting a correction"
+  ]
+}

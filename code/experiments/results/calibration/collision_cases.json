@@ -1,0 +1,46 @@
+{
+  "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\domlur_remaining_junction_trace_complete.json",
+  "trace_preserved_baseline_outcomes": true,
+  "cases": [
+    {
+      "case_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\calibration\\cases\\t387\\case.json",
+      "junction": "cluster_1282881320_287912297",
+      "time_s": 387.0,
+      "overlap": true,
+      "minimum_axis_overlap_m": 0.75,
+      "front_internal_junctions": {
+        "h8_336": "cluster_1282881320_287912297",
+        "h8_420": "cluster_1282881320_287912297"
+      },
+      "involves_adjacent_junction_front": false,
+      "complete_current_poses": true
+    },
+    {
+      "case_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\calibration\\cases\\t515\\case.json",
+      "junction": "cluster_13392488509_347261831",
+      "time_s": 515.0,
+      "overlap": true,
+      "minimum_axis_overlap_m": 0.045375679011158354,
+      "front_internal_junctions": {
+        "h8_697": "13392488511",
+        "h8_618": "cluster_13392488509_347261831"
+      },
+      "involves_adjacent_junction_front": true,
+      "complete_current_poses": true
+    },
+    {
+      "case_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\calibration\\cases\\t537\\case.json",
+      "junction": "cluster_1282881320_287912297",
+      "time_s": 537.0,
+      "overlap": true,
+      "minimum_axis_overlap_m": 1.5902359343135686,
+      "front_internal_junctions": {
+        "h8_541": "cluster_1282881320_287912297",
+        "h8_590": "cluster_1282881320_287912297"
+      },
+      "involves_adjacent_junction_front": false,
+      "complete_current_poses": true
+    }
+  ],
+  "limitation": "Simulator poses and rectangle approximation support diagnosis; they do not replace measured lane geometry or calibrated behavior"
+}

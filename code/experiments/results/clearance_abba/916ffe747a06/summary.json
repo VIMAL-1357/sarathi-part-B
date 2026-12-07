@@ -1,0 +1,34 @@
+{
+  "order": [
+    "per_shell",
+    "shared",
+    "shared",
+    "per_shell"
+  ],
+  "outcomes_match": true,
+  "timings": {
+    "per_shell": {
+      "wall_s": [
+        30.99945520001347,
+        32.481367500004126
+      ],
+      "cpu_s": [
+        29.546875,
+        31.234375
+      ]
+    },
+    "shared": {
+      "wall_s": [
+        29.273912400007248,
+        28.524841800011927
+      ],
+      "cpu_s": [
+        28.1875,
+        27.46875
+      ]
+    }
+  },
+  "median_wall_speedup": 1.0983078022812565,
+  "median_cpu_speedup": 1.0920830993823694,
+  "limit": "Four same-host, instrumented 600-second episodes; direct-read control uses the same tuple-prefix shell implementation. Not a production SLA."
+}

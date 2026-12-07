@@ -1,0 +1,50 @@
+{
+  "scope": "Defects reproduced and fixed during the bounded Part B stress campaign",
+  "historical_results": "Earlier results remain tied to their original code hashes and are not rewritten as hardened-code evidence",
+  "findings": [
+    {
+      "id": "action-validation",
+      "before": "Fractional, string and wrongly shaped central PPO actions could be coerced into integer rule choices",
+      "fix": "Require a correctly shaped integer vector containing only rule 0 or 1",
+      "regression": "test_adversarial_inputs.AdversarialInputTests.test_malformed_actions_rejected_before_controller_access"
+    },
+    {
+      "id": "nonfinite-inputs",
+      "before": "Non-finite demand, drain, cutoff and message values could enter simulation or scoring",
+      "fix": "Reject non-finite values, reject invalid shell time steps and phase types, and produce truly empty zero-demand routes",
+      "regression": "tests/test_adversarial_inputs.py"
+    },
+    {
+      "id": "yellow-transition",
+      "before": "A stored yellow phase could retain a green movement before the shell forced all-red",
+      "fix": "Synthesize yellow for every currently served G/g movement before all-red",
+      "regression": "test_brutal_safety.BrutalSafetyTests.test_every_served_movement_gets_yellow_before_forced_allred"
+    },
+    {
+      "id": "single-green-maximum",
+      "before": "Signals with only one green phase could exceed maximum green; reproduced live in Old Airport Road and Trinity",
+      "fix": "Cycle through yellow and protected all-red before reopening the same green",
+      "regression": "test_brutal_safety.BrutalSafetyTests.test_single_green_program_still_has_a_hard_maximum"
+    },
+    {
+      "id": "recovery-nan",
+      "before": "NaN queue samples or infinite tolerances could be mistaken for successful queue recovery",
+      "fix": "Validate recovery parameters and queue samples before evaluating stability",
+      "regression": "tests/test_recovery.py"
+    }
+  ],
+  "before_evidence": [
+    "experiments/results/adversarial_before.log",
+    "experiments/results/brutal_part_b/ea1b4098a673/summary.json"
+  ],
+  "initial_repaired_smoke": "experiments/results/brutal_part_b/5cb997f1344c/summary.json",
+  "harness_findings": [
+    {
+      "id": "windows-live-observer-replacement",
+      "evidence": "experiments/results/brutal_part_b/7d5ab1606c26/retests/078_soak_trinity/result.json",
+      "before": "The added retry observer aborted a run when Windows denied replacement of live.json",
+      "fix": "Write immutable per-time progress snapshots and treat failure to replace the convenience live file as nonfatal",
+      "boundary": "This was an observer failure, not a reproduced controller invariant violation; original artifacts remain preserved"
+    }
+  ]
+}

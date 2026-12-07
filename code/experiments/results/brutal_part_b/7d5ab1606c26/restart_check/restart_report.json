@@ -1,0 +1,10 @@
+{
+  "interruption_after_start_exercised": true,
+  "interrupted_return_code": 1,
+  "at_least_one_cycle_finished_before_interruption": true,
+  "restart_return_code": 0,
+  "restart_software_passed": true,
+  "recovered_cycles": 30,
+  "outcomes_match_clean_run": true,
+  "scope": "Clean restart from immutable inputs, not continuation of an interrupted simulation state"
+}

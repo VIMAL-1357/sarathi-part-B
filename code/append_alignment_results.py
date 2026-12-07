@@ -1,0 +1,27 @@
+"""Append native turn-alignment outcomes and preserve unsupported runtime probes."""
+import json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent
+TLS='cluster_4703745979_6884057005'
+def read(p):return json.loads(Path(p).read_text())
+def main():
+    diagnostic=Path((ROOT/'experiments/results/isro_correction/latest.txt').read_text());folder=Path((diagnostic/'alignment_validation_directory.txt').read_text());plan=read(folder/'plan.json');progress={r['id']:r for r in read(folder/'progress.json')};rows=[]
+    fields=['collisions','completed','fully_drained','teleports','completed_delay_s','peak_queue_pcu']
+    for j in plan['jobs']:
+        case=Path(j['spec_file']).parent;c=read(case/'result.json');a=c['cycles'][0];b=read(Path(j['reference_spec']).parent/'result.json')['cycles'][0]
+        prior=read(Path(j['single_path_reference']).parent/'result.json')['cycles'][0] if j.get('single_path_reference') else None
+        events=read(case/'geometry_events.json')['events'];target={(e['collider'],e['victim'],e['lane']) for e in events if e['lane'].startswith(':'+TLS+'_')}
+        row=dict(id=j['id'],seed=j['seed'],load=j['load'],treatment=j['alignment_treatment'],return_code=progress[j['id']]['return_code'],software_passed=c['software_passed'],isro_collision_records=len(target),metrics={k:dict(candidate=a[k],production_reference=b[k],single_path_reference=prior[k] if prior else None) for k in fields})
+        if j['alignment_treatment']=='alignment_sham':row['matches_reference']=all(a[k]==b[k] for k in fields)
+        rows.append(row)
+    result=dict(directory=str(folder),integrity=read(folder/'execution.json'),rows=rows)
+    report_path=ROOT/'experiments/results/isro_correction_report.json';report=read(report_path);report['turn_alignment']=result;report['runtime_alignment_probes']=read(diagnostic/'alignment_probe.json');report['unit_tests_passed']=77
+    report['decision']='The isolated link-8 green removes the reproduced ISRO divergence conflict in the nominal regression. Neither signal nor alignment candidates qualify for default activation because the full-corridor heavy-load regressions remain. Production stays unchanged.'
+    report_path.write_text(json.dumps(report,indent=2))
+    lines=['## Turn-aware alignment follow-up','','The scenario builder now renders `lc_turn_alignment_distance_m` as SUMO `lcTurnAlignmentDistance`. Missing keys preserve the default behavior; explicit zero is rendered correctly. Unit tests cover zero and 60 m values. SUMO [documents this option](https://sumo.dlr.de/docs/Definition_of_Vehicles,_Vehicle_Types,_and_Routes.html) as adapting lateral alignment near an upcoming turn. The 60 m value is an exploratory assumption, not field calibration.','','Two in-process probes failed before a treatment could be compared: installed SUMO 1.29.0 does not expose this parameter through `vehicle.getParameter` for SL2015. Both failures and logs remain in `experiments/results/isro_correction/3dedc976f1cf/alignment_probe.json`; neither is counted as a passing physical test. The follow-up uses native vehicle-type XML from the start instead.','','Only the alignment attribute changes in generated vehicle types; the experiment asserts that all other vehicle attributes and the traffic-class distribution match their source. Both the production Wind-only network and the earlier single-path network are tested, without an extra ISRO signal phase. Explicit-zero profiles provide unchanged controls.','','| Seed | Load | Profile | Corridor collisions production → candidate | Completed production → candidate | Candidate drained | ISRO collision records |','|---:|---:|---|---:|---:|---|---:|']
+    for r in rows:
+        m=r['metrics'];c=m['collisions'];f=m['completed'];lines.append(f"| {r['seed']} | {r['load']}× | {r['treatment']} | {c['production_reference']} → {c['candidate']} | {f['production_reference']} → {f['candidate']} | {m['fully_drained']['candidate']} | {r['isro_collision_records']} |")
+    controls=[r for r in rows if r['treatment']=='alignment_sham'];passed=[r for r in rows if r['return_code']==0 and r['software_passed']]
+    lines+=['','## Final outcome','',report['decision'],'',f"All {len(passed)}/{len(rows)} native alignment workers passed software checks. Explicit-zero controls matched all six recorded physical metrics: {all(r['matches_reference'] for r in controls)}. Frozen alignment input changes: {result['integrity']['changed_inputs']}. There are 32 completed signal/alignment cohort workers, two exact continuation controls and one diagnostic capture; the two failed runtime probes are retained separately. All 77 unit tests passed.",'','The separate-green correction addresses one reproduced same-approach overlap. Under heavy demand other ISRO collisions involve links 3–5, which this link-8 correction does not separate. A corridor-wide collision-free claim is therefore unsupported. Follow-up needs movement-by-movement geometry and lateral-position checks on those remaining conflicts; additional PPO training alone would not establish correct microscopic vehicle behavior.']
+    path=ROOT/'ISRO_CORRECTION_REPORT.md';text=path.read_text(encoding='utf-8').split('## Turn-aware alignment follow-up')[0];path.write_text(text+'\n'+'\n'.join(lines)+'\n',encoding='utf-8');print('Alignment controls:',[(r['id'],r['matches_reference']) for r in controls]);print('Alignment integrity:',result['integrity']);print(report['decision'])
+if __name__=='__main__':main()

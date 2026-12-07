@@ -1,0 +1,5148 @@
+{
+  "source": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\ambulance_turn_s204_d03\\results.json",
+  "routes_sha256": "de0b700ea3ae940dca6d2dbe28c3afdb2dd626f350135f4378752f1d93e75f86",
+  "seed": 204,
+  "horizon_s": 260,
+  "priority": true,
+  "classic_lanes": false,
+  "limitation": "Targeted truncated replay for diagnosis, not a drained outcome comparison",
+  "metrics": {
+    "delay_p95_s": 233.2,
+    "delay_by_class": {
+      "bike": 67.31482142857143,
+      "auto": 88.36181818181818,
+      "car": 66.8403125,
+      "bus": 87.825,
+      "truck": 170.346,
+      "ambulance_pilot": 127.01
+    },
+    "co2_kg": 47.889772,
+    "fuel_l": 20.729891422818792,
+    "vehicles": 151,
+    "completed_trips": 53,
+    "depart_delay_s": 5.635496688741722,
+    "delay_incl_depart_s": 92.6746357615894,
+    "stops_per_veh": 1.6622516556291391,
+    "delay_s": 87.03913907284768,
+    "travel_time_s": 125.90728476821192,
+    "waiting_s": 70.64238410596026,
+    "bike_share": 0.3708609271523179,
+    "collisions": 0,
+    "teleports": 0,
+    "emergency_stops": 0,
+    "junction_collisions": 0,
+    "unfinished_vehicles": 106,
+    "seepage_events": 11,
+    "collision_details": [],
+    "seepage_per_bike": 0.19642857142857142,
+    "seepage_rate": 0.003372164316370325,
+    "insertion_backlog": 8,
+    "front_row_bike_share": 0.25963488843813387,
+    "queue_bike_share": 0.2974910394265233,
+    "seepage_index": 0.87274860089445,
+    "queue_series": [
+      {
+        "time_s": 1.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 2.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 3.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 4.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 5.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 6.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 7.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 8.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 9.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 10.0,
+        "queue_pcu": 0.5
+      },
+      {
+        "time_s": 11.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 12.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 13.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 14.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 15.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 16.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 17.0,
+        "queue_pcu": 0.0
+      },
+      {
+        "time_s": 18.0,
+        "queue_pcu": 1.0
+      },
+      {
+        "time_s": 19.0,
+        "queue_pcu": 1.5
+      },
+      {
+        "time_s": 20.0,
+        "queue_pcu": 3.0
+      },
+      {
+        "time_s": 21.0,
+        "queue_pcu": 5.2
+      },
+      {
+        "time_s": 22.0,
+        "queue_pcu": 7.6
+      },
+      {
+        "time_s": 23.0,
+        "queue_pcu": 12.0
+      },
+      {
+        "time_s": 24.0,
+        "queue_pcu": 16.400000000000002
+      },
+      {
+        "time_s": 25.0,
+        "queue_pcu": 20.6
+      },
+      {
+        "time_s": 26.0,
+        "queue_pcu": 25.6
+      },
+      {
+        "time_s": 27.0,
+        "queue_pcu": 23.3
+      },
+      {
+        "time_s": 28.0,
+        "queue_pcu": 23.7
+      },
+      {
+        "time_s": 29.0,
+        "queue_pcu": 21.9
+      },
+      {
+        "time_s": 30.0,
+        "queue_pcu": 13.4
+      },
+      {
+        "time_s": 31.0,
+        "queue_pcu": 15.1
+      },
+      {
+        "time_s": 32.0,
+        "queue_pcu": 15.1
+      },
+      {
+        "time_s": 33.0,
+        "queue_pcu": 14.4
+      },
+      {
+        "time_s": 34.0,
+        "queue_pcu": 17.6
+      },
+      {
+        "time_s": 35.0,
+        "queue_pcu": 17.6
+      },
+      {
+        "time_s": 36.0,
+        "queue_pcu": 21.6
+      },
+      {
+        "time_s": 37.0,
+        "queue_pcu": 24.599999999999998
+      },
+      {
+        "time_s": 38.0,
+        "queue_pcu": 24.599999999999998
+      },
+      {
+        "time_s": 39.0,
+        "queue_pcu": 30.599999999999998
+      },
+      {
+        "time_s": 40.0,
+        "queue_pcu": 42.3
+      },
+      {
+        "time_s": 41.0,
+        "queue_pcu": 47.699999999999996
+      },
+      {
+        "time_s": 42.0,
+        "queue_pcu": 45.8
+      },
+      {
+        "time_s": 43.0,
+        "queue_pcu": 39.7
+      },
+      {
+        "time_s": 44.0,
+        "queue_pcu": 46.2
+      },
+      {
+        "time_s": 45.0,
+        "queue_pcu": 53.199999999999996
+      },
+      {
+        "time_s": 46.0,
+        "queue_pcu": 59.8
+      },
+      {
+        "time_s": 47.0,
+        "queue_pcu": 58.8
+      },
+      {
+        "time_s": 48.0,
+        "queue_pcu": 58.8
+      },
+      {
+        "time_s": 49.0,
+        "queue_pcu": 55.8
+      },
+      {
+        "time_s": 50.0,
+        "queue_pcu": 55.8
+      },
+      {
+        "time_s": 51.0,
+        "queue_pcu": 55.8
+      },
+      {
+        "time_s": 52.0,
+        "queue_pcu": 55.8
+      },
+      {
+        "time_s": 53.0,
+        "queue_pcu": 57.5
+      },
+      {
+        "time_s": 54.0,
+        "queue_pcu": 58.0
+      },
+      {
+        "time_s": 55.0,
+        "queue_pcu": 59.0
+      },
+      {
+        "time_s": 56.0,
+        "queue_pcu": 63.199999999999996
+      },
+      {
+        "time_s": 57.0,
+        "queue_pcu": 64.5
+      },
+      {
+        "time_s": 58.0,
+        "queue_pcu": 65.7
+      },
+      {
+        "time_s": 59.0,
+        "queue_pcu": 62.699999999999996
+      },
+      {
+        "time_s": 60.0,
+        "queue_pcu": 59.699999999999996
+      },
+      {
+        "time_s": 61.0,
+        "queue_pcu": 65.7
+      },
+      {
+        "time_s": 62.0,
+        "queue_pcu": 68.69999999999999
+      },
+      {
+        "time_s": 63.0,
+        "queue_pcu": 69.89999999999999
+      },
+      {
+        "time_s": 64.0,
+        "queue_pcu": 69.89999999999999
+      },
+      {
+        "time_s": 65.0,
+        "queue_pcu": 77.39999999999999
+      },
+      {
+        "time_s": 66.0,
+        "queue_pcu": 81.39999999999999
+      },
+      {
+        "time_s": 67.0,
+        "queue_pcu": 82.39999999999999
+      },
+      {
+        "time_s": 68.0,
+        "queue_pcu": 82.39999999999999
+      },
+      {
+        "time_s": 69.0,
+        "queue_pcu": 82.39999999999999
+      },
+      {
+        "time_s": 70.0,
+        "queue_pcu": 85.89999999999999
+      },
+      {
+        "time_s": 71.0,
+        "queue_pcu": 85.89999999999999
+      },
+      {
+        "time_s": 72.0,
+        "queue_pcu": 83.69999999999999
+      },
+      {
+        "time_s": 73.0,
+        "queue_pcu": 84.39999999999999
+      },
+      {
+        "time_s": 74.0,
+        "queue_pcu": 80.7
+      },
+      {
+        "time_s": 75.0,
+        "queue_pcu": 79.2
+      },
+      {
+        "time_s": 76.0,
+        "queue_pcu": 79.2
+      },
+      {
+        "time_s": 77.0,
+        "queue_pcu": 73.2
+      },
+      {
+        "time_s": 78.0,
+        "queue_pcu": 73.0
+      },
+      {
+        "time_s": 79.0,
+        "queue_pcu": 68.5
+      },
+      {
+        "time_s": 80.0,
+        "queue_pcu": 66.0
+      },
+      {
+        "time_s": 81.0,
+        "queue_pcu": 66.0
+      },
+      {
+        "time_s": 82.0,
+        "queue_pcu": 69.5
+      },
+      {
+        "time_s": 83.0,
+        "queue_pcu": 69.5
+      },
+      {
+        "time_s": 84.0,
+        "queue_pcu": 69.5
+      },
+      {
+        "time_s": 85.0,
+        "queue_pcu": 73.0
+      },
+      {
+        "time_s": 86.0,
+        "queue_pcu": 78.2
+      },
+      {
+        "time_s": 87.0,
+        "queue_pcu": 82.4
+      },
+      {
+        "time_s": 88.0,
+        "queue_pcu": 82.4
+      },
+      {
+        "time_s": 89.0,
+        "queue_pcu": 88.39999999999999
+      },
+      {
+        "time_s": 90.0,
+        "queue_pcu": 92.89999999999999
+      },
+      {
+        "time_s": 91.0,
+        "queue_pcu": 92.89999999999999
+      },
+      {
+        "time_s": 92.0,
+        "queue_pcu": 89.0
+      },
+      {
+        "time_s": 93.0,
+        "queue_pcu": 80.0
+      },
+      {
+        "time_s": 94.0,
+        "queue_pcu": 78.0
+      },
+      {
+        "time_s": 95.0,
+        "queue_pcu": 77.3
+      },
+      {
+        "time_s": 96.0,
+        "queue_pcu": 76.3
+      },
+      {
+        "time_s": 97.0,
+        "queue_pcu": 74.3
+      },
+      {
+        "time_s": 98.0,
+        "queue_pcu": 74.3
+      },
+      {
+        "time_s": 99.0,
+        "queue_pcu": 74.3
+      },
+      {
+        "time_s": 100.0,
+        "queue_pcu": 74.3
+      },
+      {
+        "time_s": 101.0,
+        "queue_pcu": 74.3
+      },
+      {
+        "time_s": 102.0,
+        "queue_pcu": 67.8
+      },
+      {
+        "time_s": 103.0,
+        "queue_pcu": 62.8
+      },
+      {
+        "time_s": 104.0,
+        "queue_pcu": 62.8
+      },
+      {
+        "time_s": 105.0,
+        "queue_pcu": 61.3
+      },
+      {
+        "time_s": 106.0,
+        "queue_pcu": 61.3
+      },
+      {
+        "time_s": 107.0,
+        "queue_pcu": 58.5
+      },
+      {
+        "time_s": 108.0,
+        "queue_pcu": 60.199999999999996
+      },
+      {
+        "time_s": 109.0,
+        "queue_pcu": 61.199999999999996
+      },
+      {
+        "time_s": 110.0,
+        "queue_pcu": 61.199999999999996
+      },
+      {
+        "time_s": 111.0,
+        "queue_pcu": 64.2
+      },
+      {
+        "time_s": 112.0,
+        "queue_pcu": 64.2
+      },
+      {
+        "time_s": 113.0,
+        "queue_pcu": 65.2
+      },
+      {
+        "time_s": 114.0,
+        "queue_pcu": 65.7
+      },
+      {
+        "time_s": 115.0,
+        "queue_pcu": 68.7
+      },
+      {
+        "time_s": 116.0,
+        "queue_pcu": 72.2
+      },
+      {
+        "time_s": 117.0,
+        "queue_pcu": 74.2
+      },
+      {
+        "time_s": 118.0,
+        "queue_pcu": 74.7
+      },
+      {
+        "time_s": 119.0,
+        "queue_pcu": 74.7
+      },
+      {
+        "time_s": 120.0,
+        "queue_pcu": 74.7
+      },
+      {
+        "time_s": 121.0,
+        "queue_pcu": 76.2
+      },
+      {
+        "time_s": 122.0,
+        "queue_pcu": 72.5
+      },
+      {
+        "time_s": 123.0,
+        "queue_pcu": 68.8
+      },
+      {
+        "time_s": 124.0,
+        "queue_pcu": 67.3
+      },
+      {
+        "time_s": 125.0,
+        "queue_pcu": 67.8
+      },
+      {
+        "time_s": 126.0,
+        "queue_pcu": 69.0
+      },
+      {
+        "time_s": 127.0,
+        "queue_pcu": 70.2
+      },
+      {
+        "time_s": 128.0,
+        "queue_pcu": 73.2
+      },
+      {
+        "time_s": 129.0,
+        "queue_pcu": 73.2
+      },
+      {
+        "time_s": 130.0,
+        "queue_pcu": 73.2
+      },
+      {
+        "time_s": 131.0,
+        "queue_pcu": 73.2
+      },
+      {
+        "time_s": 132.0,
+        "queue_pcu": 65.2
+      },
+      {
+        "time_s": 133.0,
+        "queue_pcu": 64.2
+      },
+      {
+        "time_s": 134.0,
+        "queue_pcu": 62.5
+      },
+      {
+        "time_s": 135.0,
+        "queue_pcu": 63.0
+      },
+      {
+        "time_s": 136.0,
+        "queue_pcu": 63.0
+      },
+      {
+        "time_s": 137.0,
+        "queue_pcu": 67.0
+      },
+      {
+        "time_s": 138.0,
+        "queue_pcu": 68.0
+      },
+      {
+        "time_s": 139.0,
+        "queue_pcu": 78.0
+      },
+      {
+        "time_s": 140.0,
+        "queue_pcu": 78.0
+      },
+      {
+        "time_s": 141.0,
+        "queue_pcu": 80.2
+      },
+      {
+        "time_s": 142.0,
+        "queue_pcu": 80.7
+      },
+      {
+        "time_s": 143.0,
+        "queue_pcu": 78.2
+      },
+      {
+        "time_s": 144.0,
+        "queue_pcu": 78.2
+      },
+      {
+        "time_s": 145.0,
+        "queue_pcu": 78.2
+      },
+      {
+        "time_s": 146.0,
+        "queue_pcu": 78.2
+      },
+      {
+        "time_s": 147.0,
+        "queue_pcu": 82.2
+      },
+      {
+        "time_s": 148.0,
+        "queue_pcu": 82.2
+      },
+      {
+        "time_s": 149.0,
+        "queue_pcu": 83.4
+      },
+      {
+        "time_s": 150.0,
+        "queue_pcu": 86.6
+      },
+      {
+        "time_s": 151.0,
+        "queue_pcu": 87.1
+      },
+      {
+        "time_s": 152.0,
+        "queue_pcu": 87.1
+      },
+      {
+        "time_s": 153.0,
+        "queue_pcu": 88.1
+      },
+      {
+        "time_s": 154.0,
+        "queue_pcu": 89.3
+      },
+      {
+        "time_s": 155.0,
+        "queue_pcu": 95.8
+      },
+      {
+        "time_s": 156.0,
+        "queue_pcu": 96.3
+      },
+      {
+        "time_s": 157.0,
+        "queue_pcu": 94.6
+      },
+      {
+        "time_s": 158.0,
+        "queue_pcu": 89.6
+      },
+      {
+        "time_s": 159.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 160.0,
+        "queue_pcu": 86.89999999999999
+      },
+      {
+        "time_s": 161.0,
+        "queue_pcu": 85.39999999999999
+      },
+      {
+        "time_s": 162.0,
+        "queue_pcu": 84.2
+      },
+      {
+        "time_s": 163.0,
+        "queue_pcu": 88.7
+      },
+      {
+        "time_s": 164.0,
+        "queue_pcu": 92.2
+      },
+      {
+        "time_s": 165.0,
+        "queue_pcu": 93.4
+      },
+      {
+        "time_s": 166.0,
+        "queue_pcu": 93.4
+      },
+      {
+        "time_s": 167.0,
+        "queue_pcu": 96.4
+      },
+      {
+        "time_s": 168.0,
+        "queue_pcu": 96.4
+      },
+      {
+        "time_s": 169.0,
+        "queue_pcu": 96.4
+      },
+      {
+        "time_s": 170.0,
+        "queue_pcu": 97.6
+      },
+      {
+        "time_s": 171.0,
+        "queue_pcu": 100.6
+      },
+      {
+        "time_s": 172.0,
+        "queue_pcu": 100.6
+      },
+      {
+        "time_s": 173.0,
+        "queue_pcu": 100.6
+      },
+      {
+        "time_s": 174.0,
+        "queue_pcu": 103.6
+      },
+      {
+        "time_s": 175.0,
+        "queue_pcu": 103.6
+      },
+      {
+        "time_s": 176.0,
+        "queue_pcu": 103.6
+      },
+      {
+        "time_s": 177.0,
+        "queue_pcu": 100.1
+      },
+      {
+        "time_s": 178.0,
+        "queue_pcu": 95.89999999999999
+      },
+      {
+        "time_s": 179.0,
+        "queue_pcu": 95.39999999999999
+      },
+      {
+        "time_s": 180.0,
+        "queue_pcu": 92.39999999999999
+      },
+      {
+        "time_s": 181.0,
+        "queue_pcu": 87.89999999999999
+      },
+      {
+        "time_s": 182.0,
+        "queue_pcu": 83.89999999999999
+      },
+      {
+        "time_s": 183.0,
+        "queue_pcu": 82.7
+      },
+      {
+        "time_s": 184.0,
+        "queue_pcu": 82.7
+      },
+      {
+        "time_s": 185.0,
+        "queue_pcu": 82.7
+      },
+      {
+        "time_s": 186.0,
+        "queue_pcu": 82.7
+      },
+      {
+        "time_s": 187.0,
+        "queue_pcu": 78.0
+      },
+      {
+        "time_s": 188.0,
+        "queue_pcu": 69.0
+      },
+      {
+        "time_s": 189.0,
+        "queue_pcu": 70.2
+      },
+      {
+        "time_s": 190.0,
+        "queue_pcu": 74.2
+      },
+      {
+        "time_s": 191.0,
+        "queue_pcu": 77.7
+      },
+      {
+        "time_s": 192.0,
+        "queue_pcu": 84.7
+      },
+      {
+        "time_s": 193.0,
+        "queue_pcu": 86.2
+      },
+      {
+        "time_s": 194.0,
+        "queue_pcu": 84.89999999999999
+      },
+      {
+        "time_s": 195.0,
+        "queue_pcu": 86.1
+      },
+      {
+        "time_s": 196.0,
+        "queue_pcu": 86.1
+      },
+      {
+        "time_s": 197.0,
+        "queue_pcu": 86.1
+      },
+      {
+        "time_s": 198.0,
+        "queue_pcu": 86.1
+      },
+      {
+        "time_s": 199.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 200.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 201.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 202.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 203.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 204.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 205.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 206.0,
+        "queue_pcu": 89.1
+      },
+      {
+        "time_s": 207.0,
+        "queue_pcu": 84.6
+      },
+      {
+        "time_s": 208.0,
+        "queue_pcu": 80.1
+      },
+      {
+        "time_s": 209.0,
+        "queue_pcu": 78.89999999999999
+      },
+      {
+        "time_s": 210.0,
+        "queue_pcu": 80.6
+      },
+      {
+        "time_s": 211.0,
+        "queue_pcu": 83.6
+      },
+      {
+        "time_s": 212.0,
+        "queue_pcu": 87.1
+      },
+      {
+        "time_s": 213.0,
+        "queue_pcu": 90.1
+      },
+      {
+        "time_s": 214.0,
+        "queue_pcu": 93.1
+      },
+      {
+        "time_s": 215.0,
+        "queue_pcu": 93.1
+      },
+      {
+        "time_s": 216.0,
+        "queue_pcu": 93.1
+      },
+      {
+        "time_s": 217.0,
+        "queue_pcu": 90.1
+      },
+      {
+        "time_s": 218.0,
+        "queue_pcu": 89.6
+      },
+      {
+        "time_s": 219.0,
+        "queue_pcu": 90.1
+      },
+      {
+        "time_s": 220.0,
+        "queue_pcu": 90.1
+      },
+      {
+        "time_s": 221.0,
+        "queue_pcu": 90.1
+      },
+      {
+        "time_s": 222.0,
+        "queue_pcu": 93.6
+      },
+      {
+        "time_s": 223.0,
+        "queue_pcu": 94.8
+      },
+      {
+        "time_s": 224.0,
+        "queue_pcu": 94.8
+      },
+      {
+        "time_s": 225.0,
+        "queue_pcu": 94.8
+      },
+      {
+        "time_s": 226.0,
+        "queue_pcu": 96.8
+      },
+      {
+        "time_s": 227.0,
+        "queue_pcu": 96.8
+      },
+      {
+        "time_s": 228.0,
+        "queue_pcu": 96.8
+      },
+      {
+        "time_s": 229.0,
+        "queue_pcu": 98.5
+      },
+      {
+        "time_s": 230.0,
+        "queue_pcu": 98.5
+      },
+      {
+        "time_s": 231.0,
+        "queue_pcu": 98.5
+      },
+      {
+        "time_s": 232.0,
+        "queue_pcu": 95.5
+      },
+      {
+        "time_s": 233.0,
+        "queue_pcu": 95.0
+      },
+      {
+        "time_s": 234.0,
+        "queue_pcu": 95.0
+      },
+      {
+        "time_s": 235.0,
+        "queue_pcu": 96.0
+      },
+      {
+        "time_s": 236.0,
+        "queue_pcu": 96.5
+      },
+      {
+        "time_s": 237.0,
+        "queue_pcu": 97.0
+      },
+      {
+        "time_s": 238.0,
+        "queue_pcu": 99.5
+      },
+      {
+        "time_s": 239.0,
+        "queue_pcu": 103.0
+      },
+      {
+        "time_s": 240.0,
+        "queue_pcu": 104.5
+      },
+      {
+        "time_s": 241.0,
+        "queue_pcu": 105.0
+      },
+      {
+        "time_s": 242.0,
+        "queue_pcu": 106.2
+      },
+      {
+        "time_s": 243.0,
+        "queue_pcu": 106.2
+      },
+      {
+        "time_s": 244.0,
+        "queue_pcu": 107.2
+      },
+      {
+        "time_s": 245.0,
+        "queue_pcu": 107.2
+      },
+      {
+        "time_s": 246.0,
+        "queue_pcu": 107.2
+      },
+      {
+        "time_s": 247.0,
+        "queue_pcu": 102.7
+      },
+      {
+        "time_s": 248.0,
+        "queue_pcu": 101.5
+      },
+      {
+        "time_s": 249.0,
+        "queue_pcu": 101.5
+      },
+      {
+        "time_s": 250.0,
+        "queue_pcu": 101.5
+      },
+      {
+        "time_s": 251.0,
+        "queue_pcu": 102.0
+      },
+      {
+        "time_s": 252.0,
+        "queue_pcu": 98.3
+      },
+      {
+        "time_s": 253.0,
+        "queue_pcu": 93.1
+      },
+      {
+        "time_s": 254.0,
+        "queue_pcu": 90.1
+      },
+      {
+        "time_s": 255.0,
+        "queue_pcu": 88.6
+      },
+      {
+        "time_s": 256.0,
+        "queue_pcu": 88.1
+      },
+      {
+        "time_s": 257.0,
+        "queue_pcu": 83.9
+      },
+      {
+        "time_s": 258.0,
+        "queue_pcu": 80.9
+      },
+      {
+        "time_s": 259.0,
+        "queue_pcu": 80.9
+      },
+      {
+        "time_s": 260.0,
+        "queue_pcu": 83.9
+      }
+    ],
+    "priority_requests": [
+      {
+        "time_s": 121.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 1.5465679638613388,
+          "speed_mps": 9.046567963861339,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 178.45343203613865
+            }
+          ]
+        },
+        "distance_m": 184.5,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 1.2923668519801912,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 0.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 122.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 6.806407356136976,
+          "speed_mps": 8.566879134584628,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 169.886552901554
+            }
+          ]
+        },
+        "distance_m": 181.192960257691,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 3.3070397423089934,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 1.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 123.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 10.295225798291735,
+          "speed_mps": 8.115657929988988,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 161.77089497156504
+            }
+          ]
+        },
+        "distance_m": 176.56612076985678,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 4.626839487834228,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 2.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 124.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 11.935583010673255,
+          "speed_mps": 8.161650124547482,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 153.60924484701755
+            }
+          ]
+        },
+        "distance_m": 170.04482785769082,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 6.52129291216596,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 3.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 125.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 13.162184661294152,
+          "speed_mps": 9.058595749392584,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 144.55064909762496
+            }
+          ]
+        },
+        "distance_m": 162.21283375891912,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 7.83199409877169,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 4.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 126.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 11.143074433145742,
+          "speed_mps": 8.295000882545896,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 136.25564821507908
+            }
+          ]
+        },
+        "distance_m": 151.8987226482248,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 10.314111110694299,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 5.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 127.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 11.577204002847964,
+          "speed_mps": 8.916317418293506,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 127.33933079678557
+            }
+          ]
+        },
+        "distance_m": 143.41653479963355,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 8.482187848591282,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 6.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 128.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 10.500299880859444,
+          "speed_mps": 7.993621230434105,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 119.34570956635147
+            }
+          ]
+        },
+        "distance_m": 134.34600944721092,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 9.070525352422619,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 7.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 129.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 11.211088231991006,
+          "speed_mps": 8.962454965879619,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 110.38325460047186
+            }
+          ]
+        },
+        "distance_m": 126.09434283246287,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 8.251666614748054,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 8.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 130.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 10.242691359815737,
+          "speed_mps": 8.464378113701418,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 101.91887648677044
+            }
+          ]
+        },
+        "distance_m": 116.66156784658618,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 9.432774985876678,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 9.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 131.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 10.078450990391289,
+          "speed_mps": 8.680789137567803,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 93.23808734920264
+            }
+          ]
+        },
+        "distance_m": 107.81653833959393,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 8.845029506992248,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "yellow",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 132.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 9.277742375525506,
+          "speed_mps": 7.806239908054881,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 85.43184744114777
+            }
+          ]
+        },
+        "distance_m": 99.20958981667327,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 8.606948522920655,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "yellow",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 133.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 9.865453378590416,
+          "speed_mps": 8.394193105242625,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 77.03765433590515
+            }
+          ]
+        },
+        "distance_m": 91.40310771449556,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 7.806482102177705,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "yellow",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 134.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 9.908183684763856,
+          "speed_mps": 8.901691382128224,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 68.13596295377693
+            }
+          ]
+        },
+        "distance_m": 82.54414663854078,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 8.858961075954785,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "allred",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 135.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 9.879703651554166,
+          "speed_mps": 8.380337601021342,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 59.75562535275557
+            }
+          ]
+        },
+        "distance_m": 74.13532900430974,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 8.408817634231045,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "allred",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 136.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 9.371388568601006,
+          "speed_mps": 7.897822300079643,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 51.85780305267593
+            }
+          ]
+        },
+        "distance_m": 65.72919162127694,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 8.406137383032798,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 0.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 137.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 5.13519664380533,
+          "speed_mps": 3.5327604244767645,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 48.32504262819916
+            }
+          ]
+        },
+        "distance_m": 57.960239272004486,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 7.768952349272455,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 1.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 138.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 1.8860599641751605,
+          "speed_mps": 1.297322500553625,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 47.02772012764552
+            }
+          ]
+        },
+        "distance_m": 53.41378009182068,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 4.546459180183807,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 2.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 139.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.6883466911200742,
+          "speed_mps": 0.10525835231425168,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.92246177533127
+            }
+          ]
+        },
+        "distance_m": 52.110808466451346,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 1.302971625369329,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 3.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 140.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.07495814386851407,
+          "speed_mps": 0.014855929427265536,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.907605845904015
+            }
+          ]
+        },
+        "distance_m": 51.48256398977253,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.628244476678809,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 4.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 141.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.022813669911414536,
+          "speed_mps": 0.0011227707833022283,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.90648307512072
+            }
+          ]
+        },
+        "distance_m": 51.42929674503213,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.05326724474040012,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 5.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 142.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.0021107359879408705,
+          "speed_mps": 0.00022685960230044733,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.408366951506366,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.02092979352576784,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 6.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 143.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.0015532038484593613,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407809419366885,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.000557532139483608,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 7.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 144.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0005117062990431725,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 8.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 145.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 9.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 146.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 147.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 11.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 148.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 12.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 149.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 13.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 150.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 14.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 151.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 15.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 152.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 16.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 153.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 17.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 154.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 18.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 155.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 19.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 156.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 20.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 157.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 21.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 158.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 22.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 159.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 23.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 160.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 24.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 161.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 25.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 162.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 26.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 163.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 27.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 164.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 28.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 165.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 29.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 166.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 30.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 167.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 31.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 168.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 32.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 169.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 33.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 170.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 34.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 171.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 35.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 172.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 36.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 173.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 37.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 174.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 38.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 175.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 39.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 176.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 40.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 177.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 41.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 178.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 42.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 179.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 43.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 180.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 44.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 181.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 45.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 182.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 46.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 183.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 47.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 184.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 48.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 185.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 49.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 186.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 50.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 187.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 51.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 188.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 52.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 189.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 53.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 190.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 54.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 191.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 55.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 192.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 56.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 193.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 57.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 194.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 58.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 195.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 59.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 196.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": "yellow",
+        "pending_green": 15,
+        "time_in_green_s": 60.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 197.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": "yellow",
+        "pending_green": 15,
+        "time_in_green_s": 60.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 198.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": "yellow",
+        "pending_green": 15,
+        "time_in_green_s": 60.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 199.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": "allred",
+        "pending_green": 15,
+        "time_in_green_s": 60.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 200.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": "allred",
+        "pending_green": 15,
+        "time_in_green_s": 60.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 201.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 0.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 202.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 1.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 203.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 2.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 204.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 3.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 205.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 4.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 206.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 5.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 207.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 6.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 208.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 7.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 209.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 8.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 210.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 9.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 211.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "yellow",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 212.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "yellow",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 213.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "yellow",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 214.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "allred",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 215.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 15,
+        "transition_stage": "allred",
+        "pending_green": 12,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": false
+      },
+      {
+        "time_s": 216.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 0.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 217.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 1.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 218.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 2.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 219.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 3.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 220.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 4.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 221.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 5.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 222.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 6.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 223.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 7.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 224.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 8.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 225.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 9.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 226.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 10.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 227.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 11.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 228.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 12.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 229.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 13.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 230.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 14.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 231.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 15.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 232.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 16.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 233.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 17.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 234.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 18.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 235.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 19.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 236.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 20.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 237.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 21.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 238.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 22.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 239.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 23.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 240.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 24.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 241.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 25.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 242.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 26.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 243.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 27.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 244.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 28.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 245.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 29.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 246.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 30.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 247.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 31.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 248.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 32.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 249.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 33.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 250.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 34.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 251.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 35.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 252.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 36.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 253.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 37.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 254.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 38.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 255.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 39.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 256.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 40.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 257.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 41.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 258.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 42.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 259.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 43.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      },
+      {
+        "time_s": 260.0,
+        "vehicle": "ambulance_probe",
+        "tls": "J4",
+        "target": 12,
+        "leader": {
+          "vehicle": "f40_side_ns_4_bike_h8.1",
+          "gap_m": 0.001041497549408632,
+          "speed_mps": 0.0,
+          "next_signals": [
+            {
+              "tls": "J4",
+              "link_index": 1,
+              "distance_m": 46.906256215518425
+            }
+          ]
+        },
+        "distance_m": 51.407297713067834,
+        "link_index": 2,
+        "vehicle_road": "N4_J4",
+        "vehicle_speed_mps": 0.0,
+        "clearing_vehicle_ids": [],
+        "current_green": 12,
+        "transition_stage": null,
+        "pending_green": null,
+        "time_in_green_s": 44.0,
+        "clearing_vehicles": 0,
+        "target_active": true
+      }
+    ]
+  }
+}

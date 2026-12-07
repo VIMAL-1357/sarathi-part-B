@@ -1,0 +1,370 @@
+[
+  {
+    "junction_id": "cluster_1282881320_287912297",
+    "geometry": {
+      "source_reference": null,
+      "observed_at": null,
+      "approaches": [
+        {
+          "edge_id": "-28914086",
+          "lane_widths_m": []
+        },
+        {
+          "edge_id": "128510750#0",
+          "lane_widths_m": []
+        },
+        {
+          "edge_id": "26284196",
+          "lane_widths_m": []
+        },
+        {
+          "edge_id": "364688017#0",
+          "lane_widths_m": []
+        }
+      ],
+      "turning_path_reference": null
+    },
+    "control": {
+      "source_reference": null,
+      "observed_at": null,
+      "type": null,
+      "signal_plan_reference": null,
+      "right_of_way_description": null
+    },
+    "traffic": {
+      "source_reference": null,
+      "observed_at": null,
+      "interval_s": null,
+      "turning_counts": [
+        {
+          "from_edge": "-28914086",
+          "to_edge": "-105318887",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "-28914086",
+          "to_edge": "128510750#1",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "-28914086",
+          "to_edge": "364688017#1",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "128510750#0",
+          "to_edge": "-105318887",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "128510750#0",
+          "to_edge": "128510750#1",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "128510750#0",
+          "to_edge": "28914086",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "26284196",
+          "to_edge": "128510750#1",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "26284196",
+          "to_edge": "28914086",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "26284196",
+          "to_edge": "364688017#1",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "364688017#0",
+          "to_edge": "-105318887",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "364688017#0",
+          "to_edge": "28914086",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "364688017#0",
+          "to_edge": "364688017#1",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "junction_id": "cluster_13392488509_347261831",
+    "geometry": {
+      "source_reference": null,
+      "observed_at": null,
+      "approaches": [
+        {
+          "edge_id": "1460212279",
+          "lane_widths_m": []
+        },
+        {
+          "edge_id": "31231534",
+          "lane_widths_m": []
+        },
+        {
+          "edge_id": "464465168",
+          "lane_widths_m": []
+        },
+        {
+          "edge_id": "737232317",
+          "lane_widths_m": []
+        }
+      ],
+      "turning_path_reference": null
+    },
+    "control": {
+      "source_reference": null,
+      "observed_at": null,
+      "type": null,
+      "signal_plan_reference": null,
+      "right_of_way_description": null
+    },
+    "traffic": {
+      "source_reference": null,
+      "observed_at": null,
+      "interval_s": null,
+      "turning_counts": [
+        {
+          "from_edge": "1460212279",
+          "to_edge": "-31231534",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "1460212279",
+          "to_edge": "-737232317",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "1460212279",
+          "to_edge": "1474400869",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "31231534",
+          "to_edge": "-737232317",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "31231534",
+          "to_edge": "1474400869",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "31231534",
+          "to_edge": "1474400871#0",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "464465168",
+          "to_edge": "-31231534",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "464465168",
+          "to_edge": "-737232317",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "464465168",
+          "to_edge": "1474400871#0",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "737232317",
+          "to_edge": "-31231534",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "737232317",
+          "to_edge": "1474400869",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        },
+        {
+          "from_edge": "737232317",
+          "to_edge": "1474400871#0",
+          "counts_by_class": {
+            "bike": null,
+            "auto": null,
+            "car": null,
+            "lcv": null,
+            "bus": null,
+            "truck": null
+          }
+        }
+      ]
+    }
+  }
+]

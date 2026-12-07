@@ -1,0 +1,18 @@
+{
+  "seed": 9101,
+  "seconds": 700.0,
+  "events": [
+    {
+      "time": 319.0,
+      "collider": "f60_turn_in_2_bike_h8.4",
+      "victim": "f25_side_sn_2_bike_h8.8",
+      "lane": ":J2_2_0"
+    }
+  ],
+  "clearance_extension_s": {
+    "J1": 11.0,
+    "J2": 9.0,
+    "J3": 3.0,
+    "J4": 14.0
+  }
+}

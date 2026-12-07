@@ -1,0 +1,21 @@
+{
+  "training_areas": [
+    "old_airport_road",
+    "trinity",
+    "silk_board"
+  ],
+  "held_out_area": "domlur",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "steps_per_area": 1024,
+  "smoke": false,
+  "method": "Sequential transfer through three areas; fixed 16-feature local policy",
+  "gaps": [
+    "Topology-derived paths need traffic-volume validation",
+    "Silk Board has one signal",
+    "Fixed-horizon pilot lacks cutoff/drain protocol"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "network": "E:\\final yr project\\zorvik-plume-7q\\code\\scenarios\\domlur\\corridor.net.xml",
+  "network_sha256": "f8d7a417c14a99cd5337c02be8b062e6a35caadb881438bcd0a5a196c91fbbab",
+  "source_scope": "Current OSM API snapshot, not original area.osm or field measurement",
+  "ways": [
+    {
+      "way_id": "638531682",
+      "source_available": true,
+      "edges": [
+        {
+          "id": "638531682",
+          "lane_count": 2,
+          "lane_widths_m": [
+            7.5,
+            7.5
+          ],
+          "total_lane_width_m": 15.0
+        }
+      ],
+      "tags": {
+        "alt_name": "HAL Airport Road",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "30",
+        "maxspeed:type": "IN:urban",
+        "name": "HAL Old Airport Road",
+        "name:etymology:wikidata": "Q4520104",
+        "name:kn": "\u0cb9\u0cb3\u0cc6 \u0c8f\u0cb0\u0ccd\u0caa\u0ccb\u0cb0\u0ccd\u0c9f\u0ccd \u0cb0\u0cb8\u0ccd\u0ca4\u0cc6",
+        "oneway": "yes",
+        "sidewalk": "separate",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "15"
+      },
+      "osm_timestamp": "2026-10-28T01:12:40Z",
+      "osm_version": "19",
+      "source_sha256": "f27dcf58bdbfd62f2c8b3c3e86eb5bafe5c81fb4fcdb051ca0a6200d555d528b",
+      "conclusion": "Review tag units, direction and import semantics before any correction; current tags do not prove the historical import or physical dimensions."
+    },
+    {
+      "way_id": "1199674749",
+      "source_available": true,
+      "edges": [
+        {
+          "id": "1199674749#0",
+          "lane_count": 2,
+          "lane_widths_m": [
+            7.5,
+            7.5
+          ],
+          "total_lane_width_m": 15.0
+        }
+      ],
+      "tags": {
+        "alt_name": "HAL Airport Road",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed:type": "IN:urban",
+        "name": "HAL Old Airport Road",
+        "name:etymology:wikidata": "Q4520104",
+        "name:kn": "\u0cb9\u0cb3\u0cc6 \u0c8f\u0cb0\u0ccd\u0caa\u0ccb\u0cb0\u0ccd\u0c9f\u0ccd \u0cb0\u0cb8\u0ccd\u0ca4\u0cc6",
+        "oneway": "yes",
+        "sidewalk": "separate",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "15"
+      },
+      "osm_timestamp": "2025-08-24T08:23:40Z",
+      "osm_version": "4",
+      "source_sha256": "b3cbc56a13193c3724044e774b123f4c3419bd229f037b019b1f4fc9a8024de7",
+      "conclusion": "Review tag units, direction and import semantics before any correction; current tags do not prove the historical import or physical dimensions."
+    },
+    {
+      "way_id": "1202767853",
+      "source_available": true,
+      "edges": [
+        {
+          "id": "1202767853",
+          "lane_count": 2,
+          "lane_widths_m": [
+            3.2,
+            3.2
+          ],
+          "total_lane_width_m": 6.4
+        }
+      ],
+      "tags": {
+        "alt_name": "Madiwala Machideva Road",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed:type": "IN:urban",
+        "name": "HAL Old Airport Road",
+        "name:etymology:wikidata": "Q4520104",
+        "name:kn": "\u0cb9\u0cb3\u0cc6 \u0c8f\u0cb0\u0ccd\u0caa\u0ccb\u0cb0\u0ccd\u0c9f\u0ccd \u0cb0\u0cb8\u0ccd\u0ca4\u0cc6",
+        "oneway": "yes",
+        "sidewalk": "separate",
+        "surface": "asphalt"
+      },
+      "osm_timestamp": "2025-08-24T08:23:40Z",
+      "osm_version": "5",
+      "source_sha256": "c02baea0a2588a5bf5a52baa4ea6cbc7e76d788b4e6787231365a879231d0dac",
+      "conclusion": "Review tag units, direction and import semantics before any correction; current tags do not prove the historical import or physical dimensions."
+    }
+  ]
+}

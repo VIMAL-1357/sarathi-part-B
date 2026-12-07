@@ -1,0 +1,22 @@
+{
+  "area": "trinity",
+  "mode": "forgetting_runtime_check",
+  "seed": 11,
+  "seconds": 700.0,
+  "choices": [
+    692,
+    460
+  ],
+  "reward": -205.45999999999998,
+  "controller": "ppo",
+  "eval_seed": 9001,
+  "demand": 1.0,
+  "routes_sha256": "bec3611398624f72f9abb80219a31fb252b160b021a6cd5d2f12350b344bda1f",
+  "completed": 464,
+  "completed_delay_s": 79.6968740750111,
+  "running": 559,
+  "insertion_backlog": 2,
+  "collision_events": 13,
+  "limitation": "Short fixed horizon, no drain period; completed delay excludes final simulation step",
+  "communication_paths": 8
+}

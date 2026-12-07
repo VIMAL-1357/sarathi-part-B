@@ -1,0 +1,59 @@
+{
+  "manifest": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\e964f6d6e2fa\\scenarios\\combined\\corridor.yaml",
+  "events": [
+    {
+      "time_s": 315.0,
+      "collider": "h8_378",
+      "victim": "h8_70",
+      "lane": ":cluster_4703745979_6884057005_5_0"
+    },
+    {
+      "time_s": 316.0,
+      "collider": "h8_378",
+      "victim": "h8_70",
+      "lane": ":cluster_4703745979_6884057005_5_0"
+    },
+    {
+      "time_s": 393.0,
+      "collider": "h8_399",
+      "victim": "h8_322",
+      "lane": ":11399572672_1_0"
+    },
+    {
+      "time_s": 394.0,
+      "collider": "h8_399",
+      "victim": "h8_322",
+      "lane": ":11399572672_1_0"
+    },
+    {
+      "time_s": 395.0,
+      "collider": "h8_399",
+      "victim": "h8_322",
+      "lane": ":11399572672_1_0"
+    },
+    {
+      "time_s": 520.0,
+      "collider": "h8_250",
+      "victim": "h8_323",
+      "lane": ":11399572672_1_0"
+    },
+    {
+      "time_s": 521.0,
+      "collider": "h8_250",
+      "victim": "h8_323",
+      "lane": ":11399572672_1_0"
+    },
+    {
+      "time_s": 662.0,
+      "collider": "h8_230",
+      "victim": "h8_160",
+      "lane": ":cluster_253180008_298830842_2_0"
+    },
+    {
+      "time_s": 663.0,
+      "collider": "h8_230",
+      "victim": "h8_160",
+      "lane": ":cluster_253180008_298830842_2_0"
+    }
+  ]
+}

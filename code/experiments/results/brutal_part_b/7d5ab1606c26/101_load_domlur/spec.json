@@ -1,0 +1,13 @@
+{
+  "id": "101_load_domlur",
+  "area": "domlur",
+  "load": 2,
+  "seed": 4101,
+  "controller": "message_maxp",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 900,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\routes\\domlur_d2_s4101_c300_normal.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s11.zip"
+}

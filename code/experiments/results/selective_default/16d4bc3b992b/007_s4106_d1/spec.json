@@ -1,0 +1,19 @@
+{
+  "id": "007_s4106_d1",
+  "area": "old_airport_road",
+  "load": 1,
+  "seed": 4106,
+  "controller": "ppo",
+  "category": "load",
+  "cutoff": 300,
+  "horizon": 1800,
+  "pattern": "normal",
+  "routes": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\conflict_validation\\e35aa7bdc67b\\routes\\old_airport_road_s4106_d1.xml",
+  "model": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\models\\s33.zip",
+  "spec_file": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\selective_default\\16d4bc3b992b\\007_s4106_d1\\spec.json",
+  "request_treatment": "sham",
+  "original_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\brutal_part_b\\7d5ab1606c26\\014_load_old_airport_road\\spec.json",
+  "prefix_reference": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\conflict_validation\\e35aa7bdc67b\\006_s4106_d1_sham\\spec.json",
+  "reference_spec": "E:\\final yr project\\zorvik-plume-7q\\code\\experiments\\results\\path_geometry\\d957aa2c512b\\007_s4106_d1\\spec.json",
+  "phase_treatment": "selective_protected_turn"
+}
